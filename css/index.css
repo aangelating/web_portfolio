@@ -298,7 +298,7 @@ textarea {
 
 /* Enlaces del menú */
 
-.menu__link {
+.menu-link {
     color: var(--color-text-second);
     transition: color 0.3s ease;
 
