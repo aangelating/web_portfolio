@@ -890,21 +890,21 @@ textarea {
 
 /**************** WEB NAV ***********/
 
-.work__nav__block {
+.work-nav__block {
   display: flex;
   flex-direction: column;
   padding: var(--size-s);
   color: var(--color-text);
 }
 
-.work__nav__list {
+.work-nav__list {
   display: flex;
   flex-direction: column;
   gap: var(--size-s);
   padding: var(--size-s);
 }
 
-.work__nav__categories{
+.work-nav__link{
   display: flex;
   color: var(--color-text-second);
   transition: color 0.2s ease;
@@ -914,32 +914,32 @@ textarea {
   }
 }
 
-.work__nav__web{
+.work-nav__link--web{
   color: var(--color-text);
   font: var(--font-h3);
 }
 
-.work__nav__animation{
+.work-nav__link--animation{
     color: var(--color-text);
   font: var(--font-h3);
 }
 
-.work__nav__ilustrations{
+.work-nav__link--illustrations{
     color: var(--color-text);
   font: var(--font-h3);
 }
 
-.work__nav__game{
-    color: var(--color-text);
+.work-nav__link--game{
+color: var(--color-text);
   font: var(--font-h3);
 }
 
 @media (max-width: 40rem) {
-  .work__nav__block {
+  .work-nav__block {
     gap: var(--size-l);
   }
 
-  .work__nav__list {
+  .work-nav__list {
     gap: var(--size-xs);
   }
 }
@@ -947,13 +947,13 @@ textarea {
 
 /**************** WEB PROJECTS ***********/
 
-.web__projects__works {
+.web-projects__works {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: var(--size-md);
 }
 
-.web__projects__card {
+.web-projects__card {
   min-width: 0;
   border: 1px solid rgb(255 252 246 / 100%);
   border-radius: var(--radius-md);
@@ -974,13 +974,19 @@ textarea {
 
 }
 
-.work__card__title{
+.work-projects__title{
     padding: var(--size-sm) var(--size-sm) var(--size-xs);
     color: var(--color-text);
     font: var(--font-work-card-title);
   }
 
-.work__card__info{ 
+.web-projects__jomo{
+    display: flex;
+    align-items: center;
+    gap: var(--size-xs);
+}
+
+.work-projects__info{ 
     padding: var(--size-sm) var(--size-sm) var(--size-xs);
     color: var(--color-text);
     font: var(--font-link);
@@ -988,13 +994,13 @@ textarea {
 
 
 @media (max-width: 64rem) {
-  .web__projects__works {
+  .web-projects__works {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 40rem) {
-  .web__projects__works {
+  .web-projects__works {
     grid-template-columns: 1fr;
   }
 }
@@ -1002,7 +1008,7 @@ textarea {
 
 /********** ILLUSTRATIONS **********/
 
-.illustrations__projects__block {
+.illustrations-projects__block {
   display: grid;
   grid-template-columns: repeat(42, 1fr);
   grid-auto-rows: 12px;
@@ -1011,12 +1017,12 @@ textarea {
   margin-inline: auto;
 }
 
-.illustrations__projects__card {
+.illustrations-projects__card {
   display: block;
   padding: 12px; 
 }
 
-.illustrations__projects__card img {
+.illustrations-projects__card img {
   display: block;
   width: 100%;
   height: 100%;
@@ -1030,56 +1036,71 @@ textarea {
 }
 
 
-/* columna inicio / fin  ·  fila inicio / fin   (entre paréntesis, la imagen del frame) */
-.illustrations__projects__card:nth-child(1)  { 
-    grid-column: 1 / 13;  grid-row: 1 / 32;    
+/* Orden del grid WORK ILLUSTRATION */
+.illustrations-projects__card:nth-child(1)  { 
+    grid-column: 1 / 13;  
+    grid-row: 1 / 32;    
 } 
-.illustrations__projects__card:nth-child(2)  { 
-    grid-column: 13 / 31; grid-row: 1 / 30;    
+.illustrations-projects__card:nth-child(2)  { 
+    grid-column: 13 / 31; 
+    grid-row: 1 / 30;    
 } 
-.illustrations__projects__card:nth-child(3)  { 
-    grid-column: 31 / 43; grid-row: 1 / 31;    
+.illustrations-projects__card:nth-child(3)  { 
+    grid-column: 31 / 43; 
+    grid-row: 1 / 31;    
 } 
-.illustrations__projects__card:nth-child(4)  { 
-    grid-column: 1 / 11;  grid-row: 33 / 70;   
+.illustrations-projects__card:nth-child(4)  { 
+    grid-column: 1 / 11;  
+    grid-row: 33 / 70;   
 } 
-.illustrations__projects__card:nth-child(5)  { 
-    grid-column: 11 / 21; grid-row: 41 / 84;   
+.illustrations-projects__card:nth-child(5)  { 
+    grid-column: 11 / 21; 
+    grid-row: 41 / 84;   
 }
-.illustrations__projects__card:nth-child(6)  { 
-    grid-column: 21 / 30; grid-row: 30 / 64;   
+.illustrations-projects__card:nth-child(6)  { 
+    grid-column: 21 / 30; 
+    grid-row: 30 / 64;   
 } 
-.illustrations__projects__card:nth-child(7)  { 
-    grid-column: 30 / 43; grid-row: 34 / 67;   
+.illustrations-projects__card:nth-child(7)  { 
+    grid-column: 30 / 43; 
+    grid-row: 34 / 67;   
 } 
-.illustrations__projects__card:nth-child(8)  { 
-    grid-column: 1 / 11;  grid-row: 70 / 113;  
+.illustrations-projects__card:nth-child(8)  { 
+    grid-column: 1 / 11;  
+    grid-row: 70 / 113;  
 } 
-.illustrations__projects__card:nth-child(9)  { 
-    grid-column: 12 / 20; grid-row: 84 / 113;  
+.illustrations-projects__card:nth-child(9)  { 
+    grid-column: 12 / 20; 
+    grid-row: 84 / 113;  
 } 
-.illustrations__projects__card:nth-child(10) { 
-    grid-column: 21 / 43; grid-row: 67 / 101;  
+.illustrations-projects__card:nth-child(10) { 
+    grid-column: 21 / 43; 
+    grid-row: 67 / 101;  
 } 
-.illustrations__projects__card:nth-child(11) { 
-    grid-column: 1 / 28;  grid-row: 113 / 161; 
+.illustrations-projects__card:nth-child(11) { 
+    grid-column: 1 / 28;  
+    grid-row: 113 / 161; 
 } 
-.illustrations__projects__card:nth-child(12) { 
-    grid-column: 29 / 43; grid-row: 102 / 157; 
+.illustrations-projects__card:nth-child(12) { 
+    grid-column: 29 / 43; 
+    grid-row: 102 / 157; 
 } 
-.illustrations__projects__card:nth-child(13) { 
-    grid-column: 1 / 22;  grid-row: 161 / 194; 
+.illustrations-projects__card:nth-child(13) { 
+    grid-column: 1 / 22;  
+    grid-row: 161 / 194; 
 } 
-.illustrations__projects__card:nth-child(14) { 
-    grid-column: 23 / 32; grid-row: 164 / 194; 
+.illustrations-projects__card:nth-child(14) { 
+    grid-column: 23 / 32; 
+    grid-row: 164 / 194; 
 } 
-.illustrations__projects__card:nth-child(15) { 
-    grid-column: 32 / 43; grid-row: 157 / 194; 
+.illustrations-projects__card:nth-child(15) { 
+    grid-column: 32 / 43; 
+    grid-row: 157 / 194; 
 } 
 
 
 @media (max-width: 64rem) {
-  .illustrations__projects__block {
+  .illustrations-projects__block {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1087,7 +1108,7 @@ textarea {
     max-width: 80%;
   }
 
-  .illustrations__projects__card {
+  .illustrations-projects__card {
     flex: none;
     padding: 0;
   }
@@ -1139,7 +1160,7 @@ textarea {
 
 /*******GAME*******/
 
-.game_block {
+.game__block {
   width: 100%;
   max-width: 25rem;
   
@@ -1168,7 +1189,7 @@ textarea {
   }
 }
 
-.game__card h2 {
+.game__title {
   padding: var(--size-sm) var(--size-sm) var(--size-xs);
   color: var(--color-text);
   font: var(--font-work-card-title);

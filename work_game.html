@@ -13,28 +13,30 @@
 </head>
 
 <body>
-    <!------------------------ HEADER ------------------------>
+
+    <!------------------------ HEADER ✅------------------------>
     <header class="header">
-        <span class="header__logo font__angela-logo">Ángela Ting</span>
-        <nav class="header__nav">
+        <span class="header__logo">Ángela Ting</span>
+        <nav class="header__nav nav">
             <ul class="nav__menu">
-                <li><a class="menu__link heading-h4" href="index.html" title="Home">HOME</a></li>
-                <li><a class="menu__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
-                <li><a class="menu__link heading-h4" href="work.html" title="Work">WORK</a></li>
-                <li><a class="menu__link heading-h4" href="interactive.html" title="Interactive work">INTERACTIVE</a>
+                <li><a class="nav__link heading-h4" href="index.html" title="Home">HOME</a></li>
+                <li><a class="nav__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
+                <li><a class="nav__link heading-h4" href="work.html" title="Work">WORK</a></li>
+                <li><a class="nav__link heading-h4" href="interactive.html" title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
-            <a class="open__menu" href="#popup-menu" title="open__menu"><i class="ri-menu-line"></i></a>
+            <a class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></a>
 
-            <!------------------------ NAV POP UP ------------------------>
+            <!------------------------ NAV POP UP ✅------------------------>
 
-            <div id="popup-menu">
-                <a class="close__popup" href="#"><i class="ri-close-line"></i></a>
-                <ul class="popup__menu-nav anim-appear">
-                    <li><a class="popup__link" href="index.html" title="Home">HOME</a></li>
-                    <li><a class="popup__link" href="about.html" title="About me">ABOUT ME</a></li>
-                    <li><a class="popup__link" href="work.html" title="Work">WORK</a></li>
-                    <li><a class="popup__link" href="interactive.html" title="Interactive work">INTERACTIVE</a></li>
+            <div class="popup-menu" id="nav-popup">
+                <a class="popup-menu__close" href="#"><i class="ri-close-line"></i></a>
+                <ul class="popup-menu__nav anim-appear">
+                    <li><a class="popup-menu__link" href="index.html" title="Home">HOME</a></li>
+                    <li><a class="popup-menu__link" href="about.html" title="About me">ABOUT ME</a></li>
+                    <li><a class="popup-menu__link" href="work.html" title="Work">WORK</a></li>
+                    <li><a class="popup-menu__link" href="interactive.html" title="Interactive work">INTERACTIVE</a>
+                    </li>
                 </ul>
             </div>
 
@@ -42,44 +44,51 @@
 
     </header>
 
-  <!------------------------ WEB NAV ------------------------>
+    <!------------------------ WEB NAV ✅ ------------------------>
 
     <main>
-        <section class="work__nav section">
-            <div class="work__nav__block block">
-                 <a class="heading-h1" href="work.html">WORKS</a>
+
+        <nav class="work-nav section">
+            <div class="work-nav__block block">
+                <h1 class="work-nav__title"><a class="heading-h1" href="work.html">WORKS</a></h1>
             </div>
-            <ul class="work__nav__list">
-                <li><a class=" work__nav__categories" href="work_web.html">Web desing and frontend</a></li>
-                <li><a class="work__nav__categories" href="work_animation.html">2D animation and DemoReel</a></li>
-                <li><a class="work__nav__categories" href="work_illustration.html">Illustrations</a></li>
-                <li ><a class="work__nav__game" href="work_game.html">Game</a></li>
+            <ul class="work-nav__list">
+                <li><a class="work-nav__link" href="work_web.html">Web design and frontend</a></li>
+                <li><a class="work-nav__link" href="work_animation.html">2D animation and DemoReel</a></li>
+                <li><a class="work-nav__link" href="work_illustration.html">Illustrations</a></li>
+                <li><a class="work-nav__link work-nav__link--game" href="work_game.html">Game</a></li>
             </ul>
-        </section>
+        </nav>
 
-   <!------------------------ WEB PROJECTS ------------------------>
+        <!------------------------ GAME PROJECTS  ------------------>
+
         <section class="game section">
-            <div class="game_block block">
-                <div class="game__card">
-                   <a class="game__link" href="work_game.html"><img src="media/catch_fish.jpg" alt="Catch the fish game"></a> 
-                   <h2>Catch the fish</h2>
-                    <p class="game__info">Design and development of a six-level mini-game, covering the entire creative process, from initial concept development and visual design to programming and final implementation.</p>
-                </div> 
+            <div class="game__block block">
+                <div class="game-project__card">
+                    <a class="game__link" href="work_game.html"><img src="media/catch_fish.jpg"
+                            alt="Catch the fish game"></a>
+                    <h2 class="game__title">Catch the fish</h2>
+                    <p class="game__info">Design and development of a six-level mini-game, covering the entire creative
+                        process, from initial concept development and visual design to programming and final
+                        implementation.</p>
+                </div>
             </div>
         </section>
-
 
     </main>
 
-    <!------------------------ FOOTER ------------------------>
+    <!------------------------ FOOTER ✅ ------------------------>
     <footer class="footer section">
-        <span class="footer__logo font__angela-footer"> Ángela Ting</span>
+        <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="font_footer"> <a href="https://www.instagram.com/ting24fps/">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
-                <li class="font_footer"> <a href="https://www.linkedin.com/in/tingangela">Linkedin<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/">Instagram<i
+                            class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela">LinkedIn<i
+                            class="ri-arrow-right-up-line"></i></a></li>
             </ul>
-            <a class="footer__email" href="mailto:angelatingsintor@gmail.com" title="Email Ángela Ting">angelatingsintor@gmail.com</a>
+            <a class="footer__email" href="mailto:angelatingsintor@gmail.com"
+                title="Email Ángela Ting">angelatingsintor@gmail.com</a>
         </div>
     </footer>
 

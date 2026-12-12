@@ -13,28 +13,30 @@
 </head>
 
 <body>
-    <!------------------------ HEADER ------------------------>
+
+    <!------------------------ HEADER ✅------------------------>
     <header class="header">
-        <span class="header__logo font__angela-logo">Ángela Ting</span>
-        <nav class="header__nav">
+        <span class="header__logo">Ángela Ting</span>
+        <nav class="header__nav nav">
             <ul class="nav__menu">
-                <li><a class="menu__link heading-h4" href="index.html" title="Home">HOME</a></li>
-                <li><a class="menu__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
-                <li><a class="menu__link heading-h4" href="work.html" title="Work">WORK</a></li>
-                <li><a class="menu__link heading-h4" href="interactive.html" title="Interactive work">INTERACTIVE</a>
+                <li><a class="nav__link heading-h4" href="index.html" title="Home">HOME</a></li>
+                <li><a class="nav__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
+                <li><a class="nav__link heading-h4" href="work.html" title="Work">WORK</a></li>
+                <li><a class="nav__link heading-h4" href="interactive.html" title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
-            <a class="open__menu" href="#popup-menu" title="open__menu"><i class="ri-menu-line"></i></a>
+            <a class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></a>
 
-            <!------------------------ NAV POP UP ------------------------>
+            <!------------------------ NAV POP UP ✅------------------------>
 
-            <div id="popup-menu">
-                <a class="close__popup" href="#"><i class="ri-close-line"></i></a>
-                <ul class="popup__menu-nav anim-appear">
-                    <li><a class="popup__link" href="index.html" title="Home">HOME</a></li>
-                    <li><a class="popup__link" href="about.html" title="About me">ABOUT ME</a></li>
-                    <li><a class="popup__link" href="work.html" title="Work">WORK</a></li>
-                    <li><a class="popup__link" href="interactive.html" title="Interactive work">INTERACTIVE</a></li>
+            <div class="popup-menu" id="nav-popup">
+                <a class="popup-menu__close" href="#"><i class="ri-close-line"></i></a>
+                <ul class="popup-menu__nav anim-appear">
+                    <li><a class="popup-menu__link" href="index.html" title="Home">HOME</a></li>
+                    <li><a class="popup-menu__link" href="about.html" title="About me">ABOUT ME</a></li>
+                    <li><a class="popup-menu__link" href="work.html" title="Work">WORK</a></li>
+                    <li><a class="popup-menu__link" href="interactive.html" title="Interactive work">INTERACTIVE</a>
+                    </li>
                 </ul>
             </div>
 
@@ -42,53 +44,58 @@
 
     </header>
 
-    <!------------------------ WEB NAV ------------------------>
+    <!------------------------ WEB NAV ✅ ------------------------>
 
     <main>
-        <section class="work__nav section">
-            <div class="work__nav__block block">
-               <a class="heading-h1" href="work.html">WORKS</a>
-            </div>
-            <ul class="work__nav__list">
-                <li><a class=" work__nav__categories" href="work_web.html">Web desing and frontend</a></li>
-                <li><a class="work__nav__categories" href="work_animation.html">2D animation and DemoReel</a></li>
-                <li><a class="work__nav__ilustrations" href="work_illustration.html">Illustrations</a></li>
-                <li ><a class="work__nav__categories" href="work_game.html">Game</a></li>
-            </ul>
-        </section>
 
-   <!------------------------ ILLUSTRATIONS PROJECTS ------------------------>
-        <section class="illustrations__projects section">
-            <div class="illustrations__projects__block block">
-                <a class="illustrations__projects__card" href="illus_cake.html"><img src="media/illustration/illustration1.jpg" alt="Watercolor cake"></a>
-                <a class="illustrations__projects__card" href="illus_amsterdam_a.html"><img src="media/illustration/amsterdam_a.jpg" alt="Amsterdam 01 2025"></a>
-                <a class="illustrations__projects__card" href="illus_cupcake.html"><img src="media/illustration/illustration4.jpg" alt="Watercolor cupcake"></a>
-                <a class="illustrations__projects__card" href="illus_bear.html"><img src="media/illustration/bear.jpg" alt="Watercolor bear"></a>  
-                <a class="illustrations__projects__card" href="illus_iris.html"><img src="media/illustration/illustration12.jpg" alt="Watercolor iris"></a>
-                <a class="illustrations__projects__card" href="illus_tulips.html"><img src="media/illustration/illustration5.jpg" alt="Watercolor tulips"></a>
-                <a class="illustrations__projects__card" href="illus_motorbike.html"><img src="media/illustration/illustration16.jpg" alt="Motorbike"></a>
-                <a class="illustrations__projects__card" href="illus_tulip.html"><img src="media/illustration/illustration14.jpg" alt="Watercolor tulip"></a>
-                <a class="illustrations__projects__card" 
-                href="illus_bird_paradise.html"><img src="media/illustration/illustration6.jpg" alt="Orange bird in paradise"></a>
-                <a class="illustrations__projects__card" href="illus_background.html"><img src="media/illustration/background.jpg" alt="Background"></a>
-                <a class="illustrations__projects__card" href="illus_abstract.html"><img src="media/illustration/abstract_city.jpg" alt="Abstract cityscape"></a>
-                <a class="illustrations__projects__card" href="illus_guard.html"><img src="media/illustration/illustration10.jpg" alt="Security guard"></a>             
-                <a class="illustrations__projects__card" href="illus_amsterdam_b.html"><img src="media/illustration/amsterdam_b.jpg" alt="Amsterdar 02 2025"></a>
-                <a class="illustrations__projects__card" href="illus_christmas_tree.html"><img src="media/illustration/illustration13.jpg" alt="Christmas tree"></a>
-                <a class="illustrations__projects__card" href="illus_carousel.html"><img src="media/illustration/illustration15.jpg" alt="Carousel"></a>
-                
+        <nav class="work-nav section">
+            <div class="work-nav__block block">
+                <h1 class="work-nav__title"><a class="heading-h1" href="work.html">WORKS</a></h1>
             </div>
-        </section>
+            <ul class="work-nav__list">
+                <li><a class="work-nav__link" href="work_web.html">Web design and frontend</a></li>
+                <li><a class="work-nav__link" href="work_animation.html">2D animation and DemoReel</a></li>
+                <li><a class="work-nav__link work-nav__link--illustrations"
+                        href="work_illustration.html">Illustrations</a></li>
+                <li><a class="work-nav__link" href="work_game.html">Game</a></li>
+            </ul>
+        </nav>
+        <!------------------------ ILLUSTRATIONS PROJECTS  ✅ ------>
+
+        <div class="illustrations-projects section">
+            <div class="illustrations-projects__block block">
+                <a class="illustrations-projects__card" href="illus_cake.html"><img src="media/illustration/cake.jpg" alt="Watercolor cake"></a>
+                <a class="illustrations-projects__card" href="illus_amsterdam_a.html"><img src="media/illustration/amsterdam_a.jpg" alt="Amsterdam 01 2025"></a>
+                <a class="illustrations-projects__card" href="illus_cupcake.html"><img src="media/illustration/cupcake.jpg" alt="Watercolor cupcake"></a>
+                <a class="illustrations-projects__card" href="illus_bear.html"><img src="media/illustration/bear.jpg" alt="Watercolor bear"></a>
+                <a class="illustrations-projects__card" href="illus_iris.html"><img src="media/illustration/iris.jpg" alt="Watercolor iris"></a>
+                <a class="illustrations-projects__card" href="illus_tulips.html"><img src="media/illustration/tulips.jpg" alt="Watercolor tulips"></a>
+                <a class="illustrations-projects__card" href="illus_motorbike.html"><img src="media/illustration/motorbike.jpg" alt="Motorbike"></a>
+                <a class="illustrations-projects__card" href="illus_tulip.html"><img src="media/illustration/tulip.jpg" alt="Watercolor tulip"></a>
+                <a class="illustrations-projects__card" href="illus_bird_paradise.html"><img src="media/illustration/bird_paradise.jpg" alt="Orange bird in paradise"></a>
+                <a class="illustrations-projects__card" href="illus_background.html"><img src="media/illustration/background.jpg" alt="Background"></a>
+                <a class="illustrations-projects__card" href="illus_abstract.html"><img src="media/illustration/abstract_city.jpg" alt="Abstract cityscape"></a>
+                <a class="illustrations-projects__card" href="illus_guard.html"><img src="media/illustration/guard.jpg" alt="Security guard"></a>
+                <a class="illustrations-projects__card" href="illus_amsterdam_b.html"><img src="media/illustration/amsterdam_b.jpg" alt="Amsterdam 02 2025"></a>
+                <a class="illustrations-projects__card" href="illus_christmas_tree.html"><img src="media/illustration/christmas_tree.jpg" alt="Christmas tree"></a>
+                <a class="illustrations-projects__card" href="illus_carousel.html"><img src="media/illustration/carousel.jpg" alt="Carousel"></a>
+            </div>
+        </div>
+
     </main>
-    <!------------------------ FOOTER ------------------------>
+
+    <!------------------------ FOOTER ✅ ------------------------>
     <footer class="footer section">
-        <span class="footer__logo font__angela-footer"> Ángela Ting</span>
+        <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="font_footer"> <a href="https://www.instagram.com/ting24fps/">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
-                <li class="font_footer"> <a href="https://www.linkedin.com/in/tingangela">Linkedin<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/">Instagram<i
+                            class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela">LinkedIn<i
+                            class="ri-arrow-right-up-line"></i></a></li>
             </ul>
-            <a class="footer__email" href="mailto:angelatingsintor@gmail.com" title="Email Ángela Ting">angelatingsintor@gmail.com</a>
+            <a class="footer__email" href="mailto:angelatingsintor@gmail.com"
+                title="Email Ángela Ting">angelatingsintor@gmail.com</a>
         </div>
     </footer>
 
