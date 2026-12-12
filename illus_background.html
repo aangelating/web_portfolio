@@ -12,77 +12,80 @@
 
 </head>
 
+
 <body>
-    <!------------------------ HEADER ------------------------>
+
+    <!------------------------ HEADER ✅------------------------>
     <header class="header">
-        <span class="header__logo font__angela-logo">Ángela Ting</span>
+        <span class="header__logo">Ángela Ting</span>
         <nav class="header__nav">
             <ul class="nav__menu">
-                <li><a class="menu__link heading-h4" href="index.html" title="Home">HOME</a></li>
-                <li><a class="menu__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
-                <li><a class="menu__link heading-h4" href="work.html" title="Work">WORK</a></li>
-                <li><a class="menu__link heading-h4" href="interactive.html" title="Interactive work">INTERACTIVE</a>
-                </li>
+                <li><a class="nav__link heading-h4" href="index.html" title="Home">HOME</a></li>
+                <li><a class="nav__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
+                <li><a class="nav__link heading-h4" href="work.html" title="Work">WORK</a></li>
+                <li><a class="nav__link heading-h4" href="interactive.html" title="Interactive work">INTERACTIVE</a></li>
             </ul>
-            <a class="open__menu" href="#popup-menu" title="open__menu"><i class="ri-menu-line"></i></a>
+            <a class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></a>
 
-            <!------------------------ NAV POP UP ------------------------>
+            <!------------------------ NAV POP UP ✅------------------------>
 
-            <div id="popup-menu">
-                <a class="close__popup" href="#"><i class="ri-close-line"></i></a>
-                <ul class="popup__menu-nav anim-appear">
-                    <li><a class="popup__link" href="index.html" title="Home">HOME</a></li>
-                    <li><a class="popup__link" href="about.html" title="About me">ABOUT ME</a></li>
-                    <li><a class="popup__link" href="work.html" title="Work">WORK</a></li>
-                    <li><a class="popup__link" href="interactive.html" title="Interactive work">INTERACTIVE</a></li>
+            <div class="popup-menu" id="nav-popup">
+                <a class="popup-menu__close" href="#"><i class="ri-close-line"></i></a>
+                <ul class="popup-menu__nav anim-appear">
+                    <li><a class="popup-menu__link" href="index.html" title="Home">HOME</a></li>
+                    <li><a class="popup-menu__link" href="about.html" title="About me">ABOUT ME</a></li>
+                    <li><a class="popup-menu__link" href="work.html" title="Work">WORK</a></li>
+                    <li><a class="popup-menu__link" href="interactive.html" title="Interactive work">INTERACTIVE</a></li>
                 </ul>
             </div>
 
         </nav>
 
     </header>
-
-    <!------------------------ ILLUSTRATIONS NAV ------------------------>
-
+    
     <main>
-        <section class="illus__nav section">
-            <div class="illus__nav__block block">
-               <a class="menu__link" href="work.html">Works</a>
-               <a class="menu__link" href="work_illustration.html">&gt; Illustrations &gt;</a>
-               <a class="menu__link" href="illus_background.html">Background</a>
-            </div>
-        </section>
 
-   <!------------------------ ILLUSTRATIONS PROJECTS ------------------------>
-<section class="illustrations__projects section">
-            <div class="illustrations__project__block block">
-                <div class="illus__img">
+        <!------------------------ ILLUSTRATIONS NAV ✅------------------------>
+
+        <nav class="breadcrumb section">
+            <div class="breadcrumb__list block">
+                <a class="breadcrumb__link" href="work.html">Works</a>
+                <a class="breadcrumb__link" href="work_illustration.html">&gt; Illustrations &gt;</a>
+                <a class="breadcrumb__link" href="illus_background.html">Background</a>
+            </div>
+        </nav>
+
+        <!------------------------ ILLUSTRATIONS CARD ✅ ------------------------>
+
+        <section class="illustrations-card section">
+            <div class="illustrations-card__block block">
+                <div class="illustrations-card__picture">
                     <picture>
-                        <source>
-                        <source>
-                        <img src="media/illustration/illustration11.jpg" alt="Background">
+                        <source srcset="media/illustration/background.avif" type="image/avif">
+                        <source srcset="media/illustration/background.webp" type="image/webp">
+                        <img src="media/illustration/background.jpg" alt="Background">
                     </picture>
                 </div>
-                <div class="illust__info">
-                    <span class="illust__info__artist">Ángela Ting</span>
-                    <h2 class="illust__info__tittle heading-h1">Background</h2>
-                    <span class="illust__info__year">Year 2026</span>
-                    <span class="illust__info__medium">Medium: Digital illustration / Procreate.</span>
-                    <p class="illust__info__description">Background illustration for a personal contact card design.</p>
+                <div class="illustrations-card__info">
+                    <span class="illustrations-card__artist">Ángela Ting</span>
+                    <h1 class="illustrations-card__title">Background</h1>
+                    <ul class="illustrations-card__technique">
+                        <li>Year: 2025</li>
+                        <li>Medium: Digital illustration / Procreate.</li>
+                    </ul>
+                    <p>Background illustration for a personal contact card design.</p>
                 </div>
-                
             </div>
-    </section>
+        </section>
     </main>
 
-
-    <!------------------------ FOOTER ------------------------>
+    <!------------------------ FOOTER ✅ ------------------------>
     <footer class="footer section">
-        <span class="footer__logo font__angela-footer"> Ángela Ting</span>
+        <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="font_footer"> <a href="https://www.instagram.com/ting24fps/">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
-                <li class="font_footer"> <a href="https://www.linkedin.com/in/tingangela">Linkedin<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela">LinkedIn<i class="ri-arrow-right-up-line"></i></a></li>
             </ul>
             <a class="footer__email" href="mailto:angelatingsintor@gmail.com" title="Email Ángela Ting">angelatingsintor@gmail.com</a>
         </div>

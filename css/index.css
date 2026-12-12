@@ -130,7 +130,7 @@ ol {
 
 /* Textos para el logo */
 
-.font__angela-logo {
+.header__logo {
     font: var(--font-angela-logo);
     color: var(--color-text);
 }
@@ -140,7 +140,7 @@ ol {
     color: var(--color-text);
 }
 
-.font__angela-footer {
+.footer__logo {
     font: var(--font-angela-footer);
     color: var(--color-text-accent);
 }
@@ -298,7 +298,7 @@ textarea {
 
 /* Enlaces del menú */
 
-.menu-link {
+.nav__link {
     color: var(--color-text-second);
     transition: color 0.3s ease;
 
@@ -307,7 +307,7 @@ textarea {
     }
 }
 
-.popup__link {
+.popup-menu__link, .breadcrumb__link {
     opacity: 50%;
 
     &:hover {
@@ -354,7 +354,7 @@ textarea {
     gap: var(--size-md);
 }
 
-.open__menu {
+.nav__open {
     display: none;
 }
 
@@ -363,7 +363,7 @@ textarea {
         display: none;
     }
 
-    .open__menu {
+    .nav__open {
         display: inline-flex;
         align-items: center;
         font-size: 1.2rem;
@@ -372,7 +372,7 @@ textarea {
 
 /**********POPUP***********/
 
-#popup-menu {
+#nav-popup {
     position: fixed;
     inset: 0;
     /*equivale a poner los cuatro bordes en cero: top, right, bottom y left*/
@@ -392,19 +392,19 @@ textarea {
 }
 
 
-.popup__menu-nav {
+.popup-menu__nav {
     display: flex;
     flex-direction: column;
     align-items: start;
     gap: var(--size-md);
 }
 
-.popup__link {
+.popup-menu__link{
     color: var(--color-text);
     font: var(--font-h2);
 }
 
-.close__popup {
+.popup-menu__close{
     position: absolute;
     top: 1rem;
     right: 1rem;
@@ -493,9 +493,7 @@ textarea {
     display: flex;
     align-items: center;
     gap: var(--size-s);
-}
 
-.footer__social {
     color: var(--color-text);
     font: var(--font-footer);
     display: inline-flex;
@@ -507,9 +505,13 @@ textarea {
     }
 }
 
+.footer__media {
+    font: var(--font-footer);
+}
+
 .footer__email {
     color: var(--color-text);
-    font: var(--font-footer-mail);
+    font: var(--font-footer);
 
     &:hover {
         color: var(--color-text-accent);
@@ -1091,29 +1093,34 @@ textarea {
   }
 }
 
-/**************ILLUSTRATIONS PROJECTS CARDS *************/
-.illustrations__project__block {
+/**************ILLUSTRATIONS CARDS *************/
+.illustrations-card__block {
   display: flex;
+  justify-content: center;
   gap: var(--size-xl);
 }
 
-.illust__info {
+.illustrations-card__picture{
+    max-width: 40%;
+}
+
+.illustrations-card__info {
   display: flex;
   flex-direction: column;
   gap: var(--size-xs);
   
 }
 
-.illus__img{
-    max-width: 40%;
+.illustrations-card__artist {
+    color: var(--color-text-accent);
 }
 
-.illust__info__artist {
+.illustrations-card__technique{
     color: var(--color-text-accent);
 }
 
 @media (max-width: 40rem) {
-  .illustrations__project__block {
+  .illustrations-card__block{
     display: flex;
     flex-direction: column;
     gap: var(--size-md);
@@ -1122,18 +1129,10 @@ textarea {
     max-width: 24rem;
   }
 
-  .illust__info__artist {
-    color: var(--color-text-accent);
-}
-
-  .illus__img {
+  .illustrations-card__picture{
     width: 100%;
     max-width: 100%;
-  }
-
-  .illus__img picture {
     display: block;
-    width: 100%;
   }
 
 }
