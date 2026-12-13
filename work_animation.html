@@ -16,26 +16,28 @@
 <body>
 
     <!------------------------ HEADER ✅------------------------>
-       <header class="header">
+    <header class="header">
         <span class="header__logo">Ángela Ting</span>
         <nav class="header__nav nav">
             <ul class="nav__menu">
                 <li><a class="nav__link heading-h4" href="index.html" title="Home">HOME</a></li>
                 <li><a class="nav__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
                 <li><a class="nav__link heading-h4" href="work.html" title="Work">WORK</a></li>
-                <li><a class="nav__link heading-h4" href="interactive/interactive.html" title="Interactive work">INTERACTIVE</a>
+                <li><a class="nav__link heading-h4" href="interactive/interactive.html"
+                        title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
             <a class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></a>
 
             <!------------------------ NAV POP UP ✅------------------------>
- <div class="popup-menu" id="nav-popup">
+            <div class="popup-menu" id="nav-popup">
                 <a class="popup-menu__close" href="#"><i class="ri-close-line"></i></a>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="about.html" title="About me">ABOUT ME</a></li>
                     <li><a class="popup-menu__link" href="work.html" title="Work">WORK</a></li>
-                    <li><a class="popup-menu__link" href="interactive/interactive.html" title="Interactive work">INTERACTIVE</a>
+                    <li><a class="popup-menu__link" href="interactive/interactive.html"
+                            title="Interactive work">INTERACTIVE</a>
                     </li>
                 </ul>
             </div>
@@ -54,45 +56,109 @@
             </div>
             <ul class="work-nav__list">
                 <li><a class="work-nav__link" href="work_web.html">Web design and frontend</a></li>
-                <li><a class="work-nav__link work-nav__link--animation" href="work_animation.html">2D animation and DemoReel</a></li>
-                <li><a class="work-nav__link"
-                        href="work_illustration.html">Illustrations</a></li>
+                <li><a class="work-nav__link work-nav__link--active" href="work_animation.html">2D animation and
+                        DemoReel</a></li>
+                <li><a class="work-nav__link" href="work_illustration.html">Illustrations</a></li>
                 <li><a class="work-nav__link" href="work_game.html">Game</a></li>
             </ul>
         </nav>
 
-   <!------------------------ ANIMATION PROJECTS ------------------------>
+        <!------------------------ ANIMATION PROJECTS ------------------------>
 
-
-        <section class="animation-projects section">
-            <div class="animation-projects__block block">
-                <div class="animation-projects__demoreel">
-                   añadir video como el picture 
-                    <h2>DemoReel 2026</h2>
-                    <p>Un recorrido por proyectos de distintos formatos y estilos: cortometrajes de animación 2D, tráilers para videojuegos y vídeos musicales. Incluye “Know My Name” with True Damage, el vídeo musical oficial y himno de League of Legends Worlds 2026, y League of Legends: Pandemonium, Season 2, entre otros trabajos.</p>
-                </div>
-                <div class="animation-projects__works">
-                    <h2>Proyectos en los que he trabajado</h2>
-                    
-            <article class="animation-projects__card">
+    <section class="animation-projects section">
+    <div class="animation-projects__block block">
+        <div class="animation-projects__demoreel">
+            <video class="animation-projects__video" controls preload="metadata">
+                <source src="media/animation/demoreel.mp4" type="video/mp4">
+            </video>
+            <div class="animation-projects__text">
+                <h2 class="animation-projects__title">DemoReel 2026</h2>
+                <p class="animation-projects__info">A showcase of projects spanning a range of formats and styles, from 2D animated short films to video game trailers and music videos. Highlights include “Know My Name” with True Damage, the official music video and anthem for League of Legends Worlds 2026, and League of Legends: Pandemonium, Season 2, among others.</p>
+            </div>
+        </div>
+        <div class="animation-projects__works">
+            <div class="animation-projects__card">
                 <picture>
-                    <source>
-                <source> 
-                <img src="" alt="">
-                           </picture>
-            </article>
+                    <source srcset="media/animation/marvel.avif" type="image/avif">
+                    <source srcset="media/animation/marvel.webp" type="image/webp">
+                    <img class="animation-projects__cover" src="media/animation/marvel.jpg" alt="Marvel Cosmic Invasion, by Dotemu">
+                </picture>
+            </div>
+
+            <div class="animation-projects__card">
+                <picture>
+                    <source srcset="media/animation/pandemonium.avif" type="image/avif">
+                    <source srcset="media/animation/pandemonium.webp" type="image/webp">
+                    <img class="animation-projects__cover" src="media/animation/pandemonium.jpg" alt="League of Legends: Pandemonium, Season 2">
+                </picture>
+            </div>
+
+            <div class="animation-projects__card">
+                <picture>
+                    <source srcset="media/animation/world.avif" type="image/avif">
+                    <source srcset="media/animation/world.webp" type="image/webp">
+                    <img class="animation-projects__cover" src="media/animation/world.jpg" alt="Know My Name, anthem for League of Legends Worlds 2026">
+                </picture>
+            </div>
+
+            <div class="animation-projects__card">
+                <picture>
+                    <source srcset="media/animation/porsche.avif" type="image/avif">
+                    <source srcset="media/animation/porsche.webp" type="image/webp">
+                    <img class="animation-projects__cover" src="media/animation/porsche.jpg" alt="League of Legends: Wild Rift x Porsche">
+                </picture>
+            </div>
+
+            <div class="animation-projects__card">
+                <picture>
+                    <source srcset="media/animation/master_animation.avif" type="image/avif">
+                    <source srcset="media/animation/master_animation.webp" type="image/webp">
+                    <img class="animation-projects__cover" src="media/animation/master_animation.jpg" alt="UPV Master's promotional video, 16th edition">
+                </picture>
+            </div>
+
+            <div class="animation-projects__card">
+                <picture>
+                    <source srcset="media/animation/safo.avif" type="image/avif">
+                    <source srcset="media/animation/safo.webp" type="image/webp">
+                    <img class="animation-projects__cover" src="media/animation/safo.jpg" alt="Safo, Shortfilm 2D">
+                </picture>
+            </div>
+
+            <div class="animation-projects__card">
+                <picture>
+                    <source srcset="media/animation/tina.avif" type="image/avif">
+                    <source srcset="media/animation/tina.webp" type="image/webp">
+                    <img class="animation-projects__cover" src="media/animation/tina.jpg" alt="Tina, Shortfilm 2D">
+                </picture>
+            </div>
+
+            <div class="animation-projects__card">
+                <picture>
+                    <source srcset="media/animation/sweet.avif" type="image/avif">
+                    <source srcset="media/animation/sweet.webp" type="image/webp">
+                    <img class="animation-projects__cover" src="media/animation/sweet.jpg" alt="Sweet on you, Shortfilm 2D">
+                </picture>
+            </div>
+
+            <div class="animation-projects__card">
+                <picture>
+                    <source srcset="media/animation/love.avif" type="image/avif">
+                    <source srcset="media/animation/love.webp" type="image/webp">
+                    <img class="animation-projects__cover" src="media/animation/love.jpg" alt="Love and Strife, film 2D">
+                </picture>
+            </div>
         </div>
     </div>
 </section>
-
     </main>
-    <!------------------------ FOOTER ------------------------>
+   <!------------------------ FOOTER ✅ ------------------------>
     <footer class="footer section">
-        <span class="footer__logo font__angela-footer"> Ángela Ting</span>
+        <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="font_footer"> <a href="https://www.instagram.com/ting24fps/">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
-                <li class="font_footer"> <a href="https://www.linkedin.com/in/tingangela">Linkedin<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela">LinkedIn<i class="ri-arrow-right-up-line"></i></a></li>
             </ul>
             <a class="footer__email" href="mailto:angelatingsintor@gmail.com" title="Email Ángela Ting">angelatingsintor@gmail.com</a>
         </div>

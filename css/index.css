@@ -760,12 +760,7 @@ textarea {
     font-size: var(--size-l);
 }
 
-.about__tool-img {
-    display: block;
-    width: var(--size-l);
-    height: var(--size-s);
-    object-fit: contain;
-}
+
 
 .about__social-link {
     display: flex;
@@ -1066,24 +1061,8 @@ textarea {
     color: var(--color-text);
   }
 }
-
-.work-nav__link--web{
-  color: var(--color-text);
-  font: var(--font-h3);
-}
-
-.work-nav__link--animation{
+.work-nav__link--active{
     color: var(--color-text);
-  font: var(--font-h3);
-}
-
-.work-nav__link--illustrations{
-    color: var(--color-text);
-  font: var(--font-h3);
-}
-
-.work-nav__link--game{
-color: var(--color-text);
   font: var(--font-h3);
 }
 
@@ -1355,6 +1334,124 @@ color: var(--color-text);
   font: var(--font-link);
 }
 
+/********** ANIMATION PROJECTS **********/
+
+.animation-projects__block {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-l);
+    color: var(--color-text);
+}
+
+.animation-projects__demoreel {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: center;
+    gap: var(--size-l);
+}
+
+.animation-projects__video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.animation-projects__text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--size-s);
+}
+
+.animation-projects__title {
+    font-size: 2.5rem;
+}
+
+
+/* Mosaico */
+.animation-projects__works {
+    display: grid;
+    grid-template-columns: repeat(39, minmax(0, 1fr));
+    grid-template-rows: repeat(39, minmax(0, 1fr));
+    aspect-ratio: 1;
+    width: 100%;
+    max-width: 81.75rem;
+    margin-inline: auto;
+}
+
+.animation-projects__card {
+    min-width: 0;
+    min-height: 0;
+    padding: 0.375rem;
+}
+
+.animation-projects__card picture {
+    display: block;
+    height: 100%;
+}
+
+.animation-projects__cover {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Marvel */
+.animation-projects__card:nth-child(1) { grid-column: 1 / 16; grid-row: 1 / 10; }
+/* Pandemonium */
+.animation-projects__card:nth-child(2) { grid-column: 16 / 28; grid-row: 1 / 10; }
+/* Know My Name */
+.animation-projects__card:nth-child(3) { grid-column: 28 / 40; grid-row: 1 / 16; }
+/* Porsche */
+.animation-projects__card:nth-child(4) { grid-column: 1 / 29; grid-row: 24 / 40; }
+/* Máster */
+.animation-projects__card:nth-child(5) { grid-column: 29 / 40; grid-row: 25 / 40; }
+/* Safo */
+.animation-projects__card:nth-child(6) { grid-column: 20 / 28; grid-row: 13 / 24; }
+/* Tina */
+.animation-projects__card:nth-child(7) { grid-column: 11 / 20; grid-row: 11 / 24; }
+/* Sweet on you */
+.animation-projects__card:nth-child(8) { grid-column: 29 / 40; grid-row: 16 / 25; }
+/* Love and Strife */
+.animation-projects__card:nth-child(9) { grid-column: 1 / 11; grid-row: 10 / 24; }
+
+/* Nombres ocultos a la vista */
+.animation-projects__name {
+    position: absolute;
+    width: 0.0625rem;
+    height: 0.0625rem;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/********** TABLET **********/
+
+@media (max-width: 1024px) {
+    .animation-projects__demoreel {
+        grid-template-columns: 1fr;
+    }
+}
+
+/********** MÓVIL **********/
+
+@media (max-width: 767px) {
+    .animation-projects__works {
+        display: flex;
+        flex-direction: column;
+        gap: var(--size-md);
+        aspect-ratio: auto;
+    }
+
+    .animation-projects__card {
+        padding: 0;
+    }
+
+    .animation-projects__card picture,
+    .animation-projects__cover {
+        height: auto;
+    }
+}
 
 /*COSAS A REVISAR 
 ROOT
