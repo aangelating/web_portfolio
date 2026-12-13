@@ -1415,25 +1415,12 @@ textarea {
 /* Love and Strife */
 .animation-projects__card:nth-child(9) { grid-column: 1 / 11; grid-row: 10 / 24; }
 
-/* Nombres ocultos a la vista */
-.animation-projects__name {
-    position: absolute;
-    width: 0.0625rem;
-    height: 0.0625rem;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-}
-
-/********** TABLET **********/
 
 @media (max-width: 1024px) {
     .animation-projects__demoreel {
         grid-template-columns: 1fr;
     }
 }
-
-/********** MÓVIL **********/
 
 @media (max-width: 767px) {
     .animation-projects__works {
