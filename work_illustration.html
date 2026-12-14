@@ -10,32 +10,34 @@
     <link rel="icon" href="#" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <script defer src="js/index.js"></script>
-    
+
 </head>
 
 <body>
 
     <!------------------------ HEADER ✅------------------------>
-       <header class="header">
+    <header class="header">
         <span class="header__logo">Ángela Ting</span>
         <nav class="header__nav nav">
             <ul class="nav__menu">
                 <li><a class="nav__link heading-h4" href="index.html" title="Home">HOME</a></li>
                 <li><a class="nav__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
                 <li><a class="nav__link heading-h4" href="work.html" title="Work">WORK</a></li>
-                <li><a class="nav__link heading-h4" href="interactive/interactive.html" title="Interactive work">INTERACTIVE</a>
+                <li><a class="nav__link heading-h4" href="interactive/interactive.html"
+                        title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
             <a class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></a>
 
             <!------------------------ NAV POP UP ✅------------------------>
- <div class="popup-menu" id="nav-popup">
+            <div class="popup-menu" id="nav-popup">
                 <a class="popup-menu__close" href="#"><i class="ri-close-line"></i></a>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="about.html" title="About me">ABOUT ME</a></li>
                     <li><a class="popup-menu__link" href="work.html" title="Work">WORK</a></li>
-                    <li><a class="popup-menu__link" href="interactive/interactive.html" title="Interactive work">INTERACTIVE</a>
+                    <li><a class="popup-menu__link" href="interactive/interactive.html"
+                            title="Interactive work">INTERACTIVE</a>
                     </li>
                 </ul>
             </div>
@@ -55,32 +57,189 @@
             <ul class="work-nav__list">
                 <li><a class="work-nav__link" href="work_web.html">Web design and frontend</a></li>
                 <li><a class="work-nav__link" href="work_animation.html">2D animation and DemoReel</a></li>
-                <li><a class="work-nav__link work-nav__link--active"
-                        href="work_illustration.html">Illustrations</a></li>
+                <li><a class="work-nav__link work-nav__link--active" href="work_illustration.html">Illustrations</a>
+                </li>
                 <li><a class="work-nav__link" href="work_game.html">Game</a></li>
             </ul>
         </nav>
-        <!------------------------ ILLUSTRATIONS PROJECTS  ✅ ------>
+        <!------------------------ ILLUSTRATIONS PROJECTS ul ✅ ------>
 
         <div class="illustrations-projects section">
-            <div class="illustrations-projects__block block">
-                <a class="illustrations-projects__card" href="cards_illustration/illus_cake.html"><img src="media/illustration/cake.jpg" alt="Watercolor cake"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_amsterdam_a.html"><img src="media/illustration/amsterdam_a.jpg" alt="Amsterdam 01 2025"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_cupcake.html"><img src="media/illustration/cupcake.jpg" alt="Watercolor cupcake"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_bear.html"><img src="media/illustration/bear.jpg" alt="Watercolor bear"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_iris.html"><img src="media/illustration/iris.jpg" alt="Watercolor iris"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_tulips.html"><img src="media/illustration/tulips.jpg" alt="Watercolor tulips"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_motorbike.html"><img src="media/illustration/motorbike.jpg" alt="Motorbike"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_tulip.html"><img src="media/illustration/tulip.jpg" alt="Watercolor tulip"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_bird_paradise.html"><img src="media/illustration/bird_paradise.jpg" alt="Orange bird in paradise"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_background.html"><img src="media/illustration/background.jpg" alt="Background"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_abstract.html"><img src="media/illustration/abstract_city.jpg" alt="Abstract cityscape"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_guard.html"><img src="media/illustration/guard.jpg" alt="Security guard"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_amsterdam_b.html"><img src="media/illustration/amsterdam_b.jpg" alt="Amsterdam 02 2025"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_christmas_tree.html"><img src="media/illustration/christmas_tree.jpg" alt="Christmas tree"></a>
-                <a class="illustrations-projects__card" href="cards_illustration/illus_carousel.html"><img src="media/illustration/carousel.jpg" alt="Carousel"></a>
-            </div>
+            <ul class="illustrations-projects__block block">
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_cake.html">
+                        <picture>
+                            <source srcset="media/illustration/cake.avif" type="image/avif">
+                            <source srcset="media/illustration/cake.webp" type="image/webp">
+                            <img src="media/illustration/cake.jpg" alt="Watercolor cake">
+                        </picture>
+                    </a>
+                </li>
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_amsterdam_a.html">
+                    <picture>
+                        <source srcset="media/illustration/amsterdam_a.avif" type="image/avif">
+                        <source srcset="media/illustration/amsterdam_a.webp" type="image/webp">
+                        <img src="media/illustration/amsterdam_a.jpg" alt="Amsterdar 01 2025">
+                    </picture>
+                </a>
+                </li>
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_cupcake.html">
+                    <picture>
+                        <source srcset="media/illustration/cupcake.avif" type="image/avif">
+                        <source srcset="media/illustration/cupcake.webp" type="image/webp">
+                        <img src="media/illustration/cupcake.jpg" alt="Cupcake">
+                    </picture>
+                </a>
+                </li>
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_bear.html">
+                    <picture>
+                        <source srcset="media/illustration/bear.avif" type="image/avif">
+                        <source srcset="media/illustration/bear.webp" type="image/webp">
+                        <img src="media/illustration/bear.jpg" alt="Watercolor bear">
+                    </picture>
+                </a>
+                </li>
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_iris.html">
+                    <picture>
+                        <source srcset="media/illustration/iris.avif" type="image/avif">
+                        <source srcset="media/illustration/iris.webp" type="image/webp">
+                        <img src="media/illustration/iris.jpg" alt="Watercolor Iris">
+                    </picture>
+                </a>
+                </li>
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_tulips.html">
+                    <picture>
+                        <source srcset="media/illustration/tulips.avif" type="image/avif">
+                        <source srcset="media/illustration/tulips.webp" type="image/webp">
+                        <img src="media/illustration/tulips.jpg" alt="Watercolor Tulips">
+                    </picture>
+                </a>
+                </li>
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_motorbike.html">
+                    <picture>
+                        <source srcset="media/illustration/motorbike.avif" type="image/avif">
+                        <source srcset="media/illustration/motorbike.webp" type="image/webp">
+                        <img src="media/illustration/motorbike.jpg" alt="Motorbike">
+                    </picture>
+                </a>
+                </li>
+                <li class="illustrations-projects__card">
+                   <a href="cards_illustration/illus_tulip.html">
+                    <picture>
+                        <source srcset="media/illustration/tulip.avif" type="image/avif">
+                        <source srcset="media/illustration/tulip.webp" type="image/webp">
+                        <img src="media/illustration/tulip.jpg" alt="Watercolor Tulip">
+                    </picture>
+                </a> 
+                </li>
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_bird_paradise.html">
+                    <picture>
+                        <source srcset="media/illustration/bird_paradise.avif" type="image/avif">
+                        <source srcset="media/illustration/bird_paradise.webp" type="image/webp">
+                        <img src="media/illustration/bird_paradise.jpg" alt="Orange bird in paradise">
+                    </picture>
+                </a> 
+                </li>
+               <li class="illustrations-projects__card">
+                <a href="cards_illustration/illus_background.html">
+                    <picture>
+                        <source srcset="media/illustration/background.avif" type="image/avif">
+                        <source srcset="media/illustration/background.webp" type="image/webp">
+                        <img src="media/illustration/background.jpg" alt="Background">
+                    </picture>
+                </a>
+               </li>
+                <li class="illustrations-projects__card">
+                   <a href="cards_illustration/illus_abstract.html">
+                    <picture>
+                        <source srcset="media/illustration/abstract_city.avif" type="image/avif">
+                        <source srcset="media/illustration/abstract_city.webp" type="image/webp">
+                        <img src="media/illustration/abstract_city.jpg" alt="Abstract cityscape">
+                    </picture>
+                </a> 
+                </li>
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_guard.html">
+                    <picture>
+                        <source srcset="media/illustration/guard.avif" type="image/avif">
+                        <source srcset="media/illustration/guard.webp" type="image/webp">
+                        <img src="media/illustration/guard.jpg" alt="Security guard">
+                    </picture>
+                </a>
+                </li>
+                <li class="illustrations-projects__card"> 
+                     <a href="cards_illustration/illus_amsterdam_b.html">
+                    <picture>
+                        <source srcset="media/illustration/amsterdam_b.avif" type="image/avif">
+                        <source srcset="media/illustration/amsterdam_b.webp" type="image/webp">
+                        <img src="media/illustration/amsterdam_b.jpg" alt="Amsterdar 02 2025">
+                    </picture>
+                </a>
+                </li>
+               <li class="illustrations-projects__card">
+                <a href="cards_illustration/illus_christmas_tree.html">
+                    <picture>
+                        <source srcset="media/illustration/christmas_tree.avif" type="image/avif">
+                        <source srcset="media/illustration/christmas_tree.webp" type="image/webp">
+                        <img src="media/illustration/christmas_tree.jpg" alt="Christmas tree">
+                    </picture>
+                </a>
+               </li>
+                <li class="illustrations-projects__card">
+                    <a href="cards_illustration/illus_carousel.html">
+                    <picture>
+                        <source srcset="media/illustration/carousel.avif" type="image/avif">
+                        <source srcset="media/illustration/carousel.webp" type="image/webp">
+                        <img src="media/illustration/carousel.jpg" alt="Carousel">
+                    </picture>
+                </a>
+                </li>
+                
+            </ul>
+           
         </div>
+
+        <!------------------------ ILLUSTRATIONS PROJECTS 
+        <div class="illustrations-projects section">
+            <div class="illustrations-projects__block block">
+                <a class="illustrations-projects__card" href="cards_illustration/illus_cake.html"><img
+                        src="media/illustration/cake.jpg" alt="Watercolor cake"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_amsterdam_a.html"><img
+                        src="media/illustration/amsterdam_a.jpg" alt="Amsterdam 01 2025"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_cupcake.html"><img
+                        src="media/illustration/cupcake.jpg" alt="Watercolor cupcake"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_bear.html"><img
+                        src="media/illustration/bear.jpg" alt="Watercolor bear"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_iris.html"><img
+                        src="media/illustration/iris.jpg" alt="Watercolor iris"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_tulips.html"><img
+                        src="media/illustration/tulips.jpg" alt="Watercolor tulips"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_motorbike.html"><img
+                        src="media/illustration/motorbike.jpg" alt="Motorbike"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_tulip.html"><img
+                        src="media/illustration/tulip.jpg" alt="Watercolor tulip"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_bird_paradise.html"><img
+                        src="media/illustration/bird_paradise.jpg" alt="Orange bird in paradise"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_background.html"><img
+                        src="media/illustration/background.jpg" alt="Background"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_abstract.html"><img
+                        src="media/illustration/abstract_city.jpg" alt="Abstract cityscape"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_guard.html"><img
+                        src="media/illustration/guard.jpg" alt="Security guard"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_amsterdam_b.html"><img
+                        src="media/illustration/amsterdam_b.jpg" alt="Amsterdam 02 2025"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_christmas_tree.html"><img
+                        src="media/illustration/christmas_tree.jpg" alt="Christmas tree"></a>
+                <a class="illustrations-projects__card" href="cards_illustration/illus_carousel.html"><img
+                        src="media/illustration/carousel.jpg" alt="Carousel"></a>
+            </div> ------>
 
     </main>
 
