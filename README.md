@@ -56,3 +56,38 @@ Open `index.html` in a browser to view the site. The Google Fonts and Remix Icon
 - Email: [angelatingsintor@gmail.com](mailto:angelatingsintor@gmail.com)
 - [Instagram](https://www.instagram.com/ting24fps/)
 - [LinkedIn](https://www.linkedin.com/in/tingangela)
+
+## Page map and navigation
+
+```mermaid
+flowchart TD
+    header["Header nav<br>(on every page)"]
+    header --> index
+    header --> about
+    header --> work
+    header --> interactive
+
+    index["index.html<br>Home"]
+    about["about.html<br>About me"]
+    work["work.html<br>Works"]
+    interactive["interactive/<br>Interactive (PEC 5)"]
+
+    index -- "hero buttons" --> about
+    index -- "hero buttons" --> work
+
+    work -- "work cards" --> web
+    work -- "work cards" --> animation
+    work -- "work cards" --> illustration
+    work -- "work cards" --> game
+
+    subgraph works["Works pages (linked to each other by work-nav)"]
+        web["work_web.html"]
+        animation["work_animation.html"]
+        illustration["work_illustration.html"]
+        game["work_game.html"]
+    end
+
+    illustration -- "click on an image" --> cards["15 illustration pages<br>cards_illustration/illus_*.html"]
+    cards -- "breadcrumb" --> illustration
+    cards -- "breadcrumb" --> work
+```
