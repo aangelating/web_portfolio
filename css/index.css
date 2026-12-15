@@ -520,6 +520,9 @@ textarea {
     justify-content: space-between;
     align-items: center;
     gap: var(--size-md);
+    width: 100%;
+    max-width: var(--size-canvas);
+    margin: 0 auto;
     padding: var(--size-s);
 }
 
