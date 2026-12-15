@@ -85,14 +85,6 @@ The layout follows the PEC 3 design. The changes below were made to adapt it for
 - **Illustration pages:** Each illustration has its own page and breadcrumb, making the gallery easier to navigate and giving each piece its own address and social preview.
 - **Page metadata:** The PEC 4 pages include a title, meta description, Open Graph and Twitter tags, and a favicon.
 
-## Interactive work planned for PEC 5
-
-- Rebuild the mobile menu with JavaScript.
-- Develop the “Catch the Fish” mini-game for `work_game.html`.
-- Complete the interactive portfolio experience in `interactive/`.
-
-The contact form in `about.html` is visual only and does not send data.
-
 ## Project structure
 
 ```text
