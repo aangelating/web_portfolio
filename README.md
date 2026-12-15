@@ -2,27 +2,29 @@
 
 A multidisciplinary portfolio showcasing my work in web design, front-end development, 2D animation and illustration.
 
-- Live site: https://angelatingportfolio.vercel.app/
-- GitHub: https://github.com/aangelating/web_portfolio
-- Figma: https://www.figma.com/design/9RrNb4P8AtAL7apk1HcG2B/angela_ting_potfolio_vo02?node-id=106-454
+- **Live site:** [angelatingportfolio.vercel.app](https://angelatingportfolio.vercel.app/)
+- **GitHub:** [aangelating/web_portfolio](https://github.com/aangelating/web_portfolio)
+- **Figma:** [Portfolio design](https://www.figma.com/design/9RrNb4P8AtAL7apk1HcG2B/angela_ting_potfolio_vo02?node-id=106-454)
 
 ## Project overview
 
-This website brings together my selected projects, creative background and areas of work. Its visual direction was developed in Figma (PEC 3) and translated into a multi-page HTML and CSS layout (PEC 4). The layout is built to be solid on desktop, with responsive adjustments for tablet and mobile. The interactive behaviour will be completed with JavaScript in PEC 5.
+This website brings together my selected projects, creative background and areas of work. Its visual direction was developed in Figma for PEC 3 and translated into a multi-page HTML and CSS layout for PEC 4.
+
+The layout is designed for desktop, with responsive adjustments for tablet and mobile. Additional interactive behaviour will be developed with JavaScript in PEC 5.
 
 ## Pages
 
 | Page | Description |
 |---|---|
 | `index.html` | Home: introduction and links to About and Works |
-| `about.html` | About me: background, tools, social links and contact form |
+| `about.html` | About me: background, tools, social links and a visual-only contact form |
 | `work.html` | Works overview with links to each category |
 | `work_web.html` | Web design and front-end projects |
 | `work_animation.html` | 2D animation: DemoReel and project mosaic |
 | `work_illustration.html` | Illustration gallery |
-| `work_game.html` | Game project (to be completed) |
-| `cards_illustration/illus_*.html` | One page per illustration (15 pages) |
-| `interactive/` | Interactive work (to be completed in PEC 5) |
+| `work_game.html` | Game project presentation; the playable mini-game is planned for PEC 5 |
+| `cards_illustration/illus_*.html` | One page for each of the 15 illustrations |
+| `interactive/` | Interactive work planned for PEC 5 |
 
 ## Page map and navigation
 
@@ -63,38 +65,37 @@ flowchart TD
 
 | Component | BEM block | Used in |
 |---|---|---|
-| Header with navigation and mobile menu | `header`, `nav`, `popup-menu` | All pages |
-| Footer with social links and email | `footer` | All pages |
+| Header with navigation and mobile menu | `header`, `nav`, `popup-menu` | Portfolio pages |
+| Footer with social links and email | `footer` | Portfolio pages |
 | Works navigation | `work-nav` | The four Works pages |
-| Project card | `work-card`, `web-projects__card`, `game__card` | Works, Web and Game pages |
-| Illustration card | `illustrations-card` | The 15 illustration pages |
+| Project cards | `work-card`, `web-projects__card`, `game__card` | Works, Web and Game pages |
+| Illustration details | `illustrations-card` | The 15 illustration pages |
 | Breadcrumb | `breadcrumb` | The 15 illustration pages |
 
-Utility classes shared across pages: `section`, `block`, `heading-h1` to `heading-h4` and `font-link`. They are not part of any BEM block and only set layout width or typography.
+Utility classes shared across pages: `section`, `block`, `heading-h1` to `heading-h4` and `font-link`. They are not part of a BEM block and set layout width or typography.
 
 ## Changes from Figma
 
-The layout follows the PEC 3 design. The changes below were needed to make it work in the browser:
+The layout follows the PEC 3 design. The changes below were made to adapt it for the browser:
 
-- **Mobile menu:** the Figma design shows the menu but not how it opens. In this version it is a full-screen popup opened with the CSS `:target` selector, because JavaScript is not part of this PEC. It will be rebuilt with JavaScript in PEC 5.
-- **Works cards:** the description of each card is revealed on hover and keyboard focus. On touch screens (no hover) the description is always visible, so the content is never hidden.
-- **Responsive behaviour:** the design only covers desktop. Below 1024px the Works cards go to two columns and the illustration mosaic becomes a single column. Below 768px the animation mosaic, the project cards and the footer also stack in a single column, and the header navigation is replaced by the menu button.
-- **Fluid typography:** headings and text use `clamp()` so they scale between mobile and desktop instead of using fixed sizes.
-- **Illustration pages:** each illustration has its own page with a breadcrumb, which was added to make the gallery navigable and to give each work its own address and social preview.
-- **Page metadata:** every page has a title, meta description, Open Graph and Twitter tags and a favicon.
+- **Mobile menu:** The Figma design shows the menu but not how it opens. In this version, a full-screen popup opens with the CSS `:target` selector. It will be rebuilt with JavaScript in PEC 5.
+- **Works cards:** Each card description appears on hover or keyboard focus. On touch screens without hover, the descriptions remain visible.
+- **Responsive behaviour:** The design focuses on desktop. Below 1024px, the Works cards switch to two columns and the illustration mosaic becomes a single column. Below 768px, the animation mosaic, project cards and footer stack in one column, and the header navigation is replaced by the menu button.
+- **Fluid typography:** Headings and text use `clamp()` to scale between mobile and desktop sizes.
+- **Illustration pages:** Each illustration has its own page and breadcrumb, making the gallery easier to navigate and giving each piece its own address and social preview.
+- **Page metadata:** The PEC 4 pages include a title, meta description, Open Graph and Twitter tags, and a favicon.
 
-## Interactive blocks
+## Interactive work planned for PEC 5
 
-- Mobile menu: will open and close with JavaScript instead of `:target`.
-- Contact form (`about.html`): validation and sending.
-- Game (`work_game.html`): "Catch the Fish" mini-game.
-- Interactive section (`interactive/`): to be completed.
+- Rebuild the mobile menu with JavaScript.
+- Develop the “Catch the Fish” mini-game for `work_game.html`.
+- Complete the interactive portfolio experience in `interactive/`.
 
-Each of these blocks is marked in the HTML with a comment that starts with `PEC 5`.
+The contact form in `about.html` is visual only and does not send data.
 
 ## Project structure
 
-```
+```text
 ├── index.html
 ├── about.html
 ├── work.html
@@ -103,7 +104,7 @@ Each of these blocks is marked in the HTML with a comment that starts with `PEC 
 ├── work_illustration.html
 ├── work_game.html
 ├── cards_illustration/   one page per illustration
-├── interactive/
+├── interactive/          work planned for PEC 5
 ├── css/
 │   └── index.css
 ├── js/
@@ -117,13 +118,12 @@ Each of these blocks is marked in the HTML with a comment that starts with `PEC 
 
 ## Code conventions
 
-- Semantic HTML with a single `h1` per page.
-- BEM naming (`block__element--modifier`).
-- All colours defined as CSS custom properties in `:root`.
-- Measurements in `rem`; `px` is used only in media queries.
-- No `!important`.
-- Images served with `<picture>` (AVIF, WebP and JPG).
-- Every page includes its own title, meta description, Open Graph and Twitter tags, and favicon.
+- Semantic HTML with one `h1` per page.
+- BEM naming: `block__element--modifier`.
+- All colours are defined as CSS custom properties in `:root`.
+- Measurements use `rem`, `em`, `vh`, `vw` or percentages; `px` is used for media query breakpoints.
+- No `!important` declarations.
+- Illustration galleries and detail pages use `<picture>` with AVIF, WebP and JPG sources where available.
 
 ## Technologies and resources
 
@@ -132,7 +132,7 @@ Each of these blocks is marked in the HTML with a comment that starts with `PEC 
 - Remix Icon
 - Afacad Flux via Google Fonts
 - LTCosmetic as a local font file
-- Figma for the visual design
+- Figma for visual design
 - Vercel for hosting
 
 ## Preview locally
