@@ -2,7 +2,7 @@
 
 @font-face {
     font-family: 'LTCosmetic';
-    src: url("../font/LTCosmetic/LT_Cosmetic-v3.ttf") format("truetype");
+    src: url("../font/lt_cosmetic.ttf") format("truetype");
     font-weight: 400;
     font-style: normal;
     font-display: swap; /*controla cómo se muestra la fuente mientras carga.*/
@@ -300,13 +300,10 @@ textarea {
 }
 
 /**********POPUP***********/
-#nav-popup {
+.popup-menu {
     position: fixed;
     inset: 0;
-    /*equivale a poner los cuatro bordes en cero: top, right, bottom y left*/
     z-index: 10;
-    width: 100%;
-    height: 100vh;
     display: none;
     align-items: center;
     justify-content: center;
@@ -317,7 +314,6 @@ textarea {
         display: flex;
     }
 }
-
 .popup-menu__nav {
     display: flex;
     flex-direction: column;
