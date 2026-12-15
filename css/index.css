@@ -536,13 +536,11 @@ textarea {
 
 .footer__social {
     display: flex;
-    align-items: center;
     gap: var(--size-s);
-
+    align-items: center;
     color: var(--color-text);
     font: var(--font-footer);
-    align-items: center;
-
+    
     &:hover {
         color: var(--color-text-accent);
     }
@@ -572,7 +570,6 @@ textarea {
     }
 
     .footer__contact {
-        display: flex;
         align-items: center;
         width: 100%;
 
@@ -667,6 +664,12 @@ textarea {
 .about__tool {
     color: var(--color-text);
     font-size: var(--size-l);
+}
+
+.about__tool img {
+    width: var(--size-l);
+    height: var(--size-l);
+    object-fit: contain;
 }
 
 .about__social-link {
