@@ -46,12 +46,12 @@
                         title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
-            <a class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></a>
+           <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></button>
 
-            <!------------------------ NAV POP UP ✅------------------------>
-
-            <div class="popup-menu" id="nav-popup">
-                <a class="popup-menu__close" href="#"><i class="ri-close-line"></i></a>
+            <!------------------------ NAV POP UP con JavaScript ✅------------------------>
+            
+            <div class="nav-popup" id="nav-popup">
+                <button id="close-menu" class="popup-menu__close" href="#"><i class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
@@ -66,61 +66,31 @@
 
     </header>
     <!------------------------ BOARD -------------------->
+<main class="board">
+    <section class="board__scene" id="board" aria-label="Interactive board">
+        <img class="board__background" src="../media/interactive/board.PNG"
+            alt="Hand-drawn board with notes, photos and travel memories">
+        <a class="board__hotspot board__hotspot--cerezo" href="#popup-cards">
+            <img class="board__hotspot__image" src="../media/interactive/cerezo.png" alt="Card">
+        </a>
+        <a class="board__hotspot board__hotspot--hello" href="#popup-about">
+            <img class="board__hotspot__image" src="../media/interactive/hello.png" alt="About me">
+        </a>
+        <a class="board__hotspot board__hotspot--tira-fotos" href="#popup-yuna">
+            <img class="board__hotspot__image" src="../media/interactive/tira-fotos.png" alt="Yuna">
+        </a>
+        <a class="board__hotspot board__hotspot--kraft" href="#popup-kraft">
+            <img class="board__hotspot__image" src="../media/interactive/kraft.png" alt="Kraft">
+        </a>
+        <a class="board__hotspot board__hotspot--tenerife" href="#popup-tenerife">
+            <img class="board__hotspot__image" src="../media/interactive/tenerife.png" alt="Tenerife">
+        </a>
+        <a class="board__hotspot board__hotspot--japan" href="#popup-japan" >
+            <img class="board__hotspot__image" src="../media/interactive/japan.png" alt="Japan trip">
+        </a>
 
-    <main class="board">
-        <section class="board__scene" id="board" aria-label="Interactive board">
-            <img class="board__background" src="../media/interactive/board.JPG"
-                alt="Hand-drawn board with notes, photos and travel memories">
-
-            <a class="board__hotspot board__hotspot--cards" href="#popup-cards"
-                aria-label="Contact and illustration cards">
-                <img class="board__hotspot-social" src="../media/interactive/card.JPG" alt="">
-            </a>
-
-            <a class="board__hotspot board__hotspot--about" href="#popup-about" aria-label="About Ángela">
-                <img src="../media/interactive/about.PNG" alt="">
-            </a>
-
-            <a class="board__hotspot board__hotspot--japan" href="#popup-japan" aria-label="Japan trip">
-                <img src="../media/interactive/japan.PNG" alt="">
-            </a>
-
-            <a class="board__hotspot board__hotspot--tenerife" href="#popup-tenerife"
-                aria-label="Tenerife and animation work">
-                <img src="../media/interactive/tenerife.PNG" alt="">
-            </a>
-
-            <a class="board__hotspot board__hotspot--kraft" href="#popup-kraft" aria-label="Kraft project">
-                <img src="../media/interactive/kraft.PNG" alt="">
-            </a>
-
-            <a class="board__hotspot board__hotspot--yuna" href="#popup-yuna" aria-label="Yuna the cat">
-                <img src="../media/interactive/yuna.PNG" alt="">
-            </a>
-
-            <!-- Popup de tarjetas -->
-            <div class="board__popup board__popup--cards" id="popup-cards">
-                <a class="board__popup-backdrop" href="#board" aria-label="Close popup"></a>
-                <div class="board__cards">
-                    <a class="board__close" href="#board" aria-label="Close popup">&times;</a>
-                    <picture class="board__front">
-                        <source srcset="../media/interactive/card_front.avif" type="image.avif">
-                        <source srcset="../media/interactive/card_front.webp" type="image.webp">
-                        <img src="../media/interactive/card_front.jpg" alt="Ángela Ting contact card">
-                    </picture>
-                    <picture class="board__back">
-                        <source srcset="../media/interactive/card_back.avif" type="image.avif">
-                        <source srcset="../media/interactive/card_back.webp" type="image.webp">
-                        <img src="../media/interactive/card_back.jpg" alt="Ángela Ting contact card back">
-                    </picture>
-
-
-                </div>
-            </div>
-        </section>
-
-    </main>
-
+    </section>
+</main>
     <!------------------------ FOOTER ✅ ------------------------>
     <footer class="footer section">
         <span class="footer__logo">Ángela Ting</span>
