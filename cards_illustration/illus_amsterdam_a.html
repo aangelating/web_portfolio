@@ -44,11 +44,12 @@
                         title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
-            <a class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></a>
+            <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></button>
 
-            <!------------------------ NAV POP UP ✅------------------------>
-            <div class="popup-menu" id="nav-popup">
-                <a class="popup-menu__close" href="#"><i class="ri-close-line"></i></a>
+            <!------------------------ NAV POP UP con JavaScript ✅------------------------>
+            
+            <div class="nav-popup" id="nav-popup">
+                <button id="close-menu" class="popup-menu__close" href="#"><i class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
@@ -62,7 +63,7 @@
     </header>
     <main>
 
-        <!------------------------ ILLUSTRATIONS NAV ✅------------------------>
+        <!------------------------ ILLUSTRATIONS NAV ------------------------>
         <nav class="breadcrumb section">
             <div class="breadcrumb__list block">
                 <a class="breadcrumb__link" href="../work.html">Works</a>
@@ -71,7 +72,7 @@
             </div>
         </nav>
 
-        <!------------------------ ILLUSTRATIONS CARD ✅ ------------------------>
+        <!------------------------ ILLUSTRATIONS CARD ------------------------>
         <article class="illustrations-card section">
             <div class="illustrations-card__block block">
                 <div class="illustrations-card__picture">
@@ -94,7 +95,7 @@
         </article>
     </main>
 
-    <!------------------------ FOOTER ✅ ------------------------>
+    <!------------------------ FOOTER ------------------------>
     <footer class="footer section">
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">

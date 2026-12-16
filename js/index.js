@@ -12,38 +12,6 @@ CLOSE_MENU.addEventListener('click', () =>{
 NAV_POPUP.classList.remove('active')
 })
 
-/*
-
-    <!------------------------ HEADER ------------------------>
-    <header class="header">
-        <span class="header__logo">Ángela Ting</span>
-        <nav class="header__nav nav">
-            <ul class="nav__menu">
-                <li><a class="nav__link heading-h4" href="index.html" title="Home">HOME</a></li>
-                <li><a class="nav__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
-                <li><a class="nav__link heading-h4" href="work.html" title="Work">WORK</a></li>
-                <li><a class="nav__link heading-h4" href="interactive/interactive.html"
-                        title="Interactive work">INTERACTIVE</a>
-                </li>
-            </ul>
-            <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></button>
-
-            <!------------------------ NAV POP UP ------------------------>
-            <div id="nav-popup">
-                <button id="close-menu" class="popup-menu__close" href="#"><i class="ri-close-line"></i></button>
-                <ul class="popup-menu__nav anim-appear">
-                    <li><a class="popup-menu__link" href="index.html" title="Home">HOME</a></li>
-                    <li><a class="popup-menu__link" href="about.html" title="About me">ABOUT ME</a></li>
-                    <li><a class="popup-menu__link" href="work.html" title="Work">WORK</a></li>
-                    <li><a class="popup-menu__link" href="interactive/interactive.html"
-                            title="Interactive work">INTERACTIVE</a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-    </header>
-*/
-
 //WORK ILLUSTRATION 
 
 const illustration = [

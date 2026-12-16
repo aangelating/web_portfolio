@@ -33,7 +33,7 @@
 
 <body>
 
-    <!------------------------ HEADER ------------------------>
+    <!------------------------ HEADER ✅ ------------------------>
     <header class="header">
         <span class="header__logo">Ángela Ting</span>
         <nav class="header__nav nav">
@@ -45,11 +45,12 @@
                         title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
-            <a class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></a>
+            <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></button>
 
-            <!------------------------ NAV POP UP ------------------------>
-            <div class="popup-menu" id="nav-popup">
-                <a class="popup-menu__close" href="#"><i class="ri-close-line"></i></a>
+            <!------------------------ NAV POP UP con JavaScript ✅------------------------>
+            
+            <div class="nav-popup" id="nav-popup">
+                <button id="close-menu" class="popup-menu__close" href="#"><i class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
