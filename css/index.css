@@ -281,26 +281,25 @@ textarea {
     display: flex;
     align-items: center;
     gap: var(--size-md);
+
+    @media (max-width: 768px) {
+        display: none;
+    }
 }
 
 .nav__open {
     display: none;
-}
 
-@media (max-width: 768px) {
-    .nav__menu {
-        display: none;
-    }
-
-    .nav__open {
+    @media (max-width: 768px) {
         display: inline-flex;
         align-items: center;
         font-size: 1.2rem;
+        
     }
 }
 
 /**********POPUP***********/
-.popup-menu {
+.nav-popup {
     position: fixed;
     inset: 0;
     z-index: 10;
@@ -310,7 +309,7 @@ textarea {
     padding: var(--size-l);
     background-color: var(--color-bg-page);
 
-    &:target {
+    &.active {
         display: flex;
     }
 }
@@ -332,6 +331,7 @@ textarea {
     right: 1rem;
     display: inline-flex;
     font-size: 1.5rem;
+    
 }
 
 /********** HERO **********/
