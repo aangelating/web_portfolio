@@ -1,19 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ángela Ting — ROOM </title>
 
-  <link rel="stylesheet" href="../css/index.css">
-  <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
-  <script defer src="../js/index.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ángela Ting — ROOM </title>
+
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+    <script defer src="../js/room.js"></script>
 </head>
 
 <body>
 
-  
+
     <!------------------------ HEADER ✅------------------------>
     <header class="header">
         <span class="header__logo">Ángela Ting</span>
@@ -22,20 +23,23 @@
                 <li><a class="nav__link heading-h4" href="../index.html" title="Home">HOME</a></li>
                 <li><a class="nav__link heading-h4" href="../about.html" title="About me">ABOUT ME</a></li>
                 <li><a class="nav__link heading-h4" href="../work.html" title="Work">WORK</a></li>
-                <li><a class="nav__link heading-h4" href="../interactive/interactive.html" title="Interactive work">INTERACTIVE</a>
+                <li><a class="nav__link heading-h4" href="../interactive/interactive.html"
+                        title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
-             <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></button>
+            <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i
+                    class="ri-menu-line"></i></button>
 
             <!------------------------ NAV POP UP con JavaScript ✅------------------------>
-            
+
             <div class="nav-popup" id="nav-popup">
                 <button id="close-menu" class="popup-menu__close" href="#"><i class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
                     <li><a class="popup-menu__link" href="../work.html" title="Work">WORK</a></li>
-                    <li><a class="popup-menu__link" href="../interactive/interactive.html" title="Interactive work">INTERACTIVE</a>
+                    <li><a class="popup-menu__link" href="../interactive/interactive.html"
+                            title="Interactive work">INTERACTIVE</a>
                     </li>
                 </ul>
             </div>
@@ -43,13 +47,44 @@
         </nav>
 
     </header>
- <!------------------------ ROOM -------------------->
- 
+    <!------------------------ ROOM -------------------->
+
     <main>
-       
+        <div class="room__background">
+            <ul id="room-popup" class="room-popup">
+                <li class="room-popup_board">
+                    <a href="board.html">
+                        <picture>
+                            <source srcset="../media/interactive/room_board.avif" type="avif">
+                            <source src="../media/interactive/room_board.webp" type="webp">
+                            <img src="../media/interactive/room_board.png" alt="Board">
+                        </picture>
+                    </a>
+                </li>
+                 <li class="room-popup_table">
+                    <a href="desk.html">
+                        <picture>
+                            <source srcset="../media/interactive/table_room.avif" type="avif">
+                            <source src="../media/interactive/table_room.webp" type="webp">
+                            <img src="../media/interactive/table_room.png" alt="Table">
+                        </picture>
+                    </a>
+                </li>
+                 <li class="room-popup_illus">
+                    <a href="./work_illustration.html">
+                        <picture>
+                            <source srcset="../media/interactive/illus_room.avif" type="avif">
+                            <source src="../media/interactive/illus_room.webp" type="webp">
+                            <img src="../media/interactive/illus_room.png" alt="Table">
+                        </picture>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div id="transition" class="transition transition--close"></div>
     </main>
 
-   <!------------------------ FOOTER ✅ ------------------------>
+    <!------------------------ FOOTER ✅ ------------------------>
     <footer class="footer section">
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
