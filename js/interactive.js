@@ -22,10 +22,10 @@ window.addEventListener('scroll', () => {
     video.currentTime = scrollFraction * video.duration
 })
 
-let videoMovil = document.getElementById('video__movil')
+/*let videoMovil = document.getElementById('video__movil')
 
 window.addEventListener('scroll', () => {
     let maxScroll = document.documentElement.scrollHeight - window.innerHeight
     let scrollFraction = window.scrollY / maxScroll
     videoMovil.currentTime = scrollFraction * video.duration
-})
+})*/
