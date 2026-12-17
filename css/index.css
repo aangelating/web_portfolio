@@ -1400,9 +1400,7 @@ textarea {
 .web-video {
     min-height: 3000vh;
 }
-.video_movil{
-    display: none;
-}
+
 .web-video .video {
     display: block;
     width: 100%;
