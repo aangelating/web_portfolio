@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ángela Ting — INTERACTIVE HOME </title>
 
-  <link rel="stylesheet" href="../css/index.css">
-  <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
-  <script defer src="../js/interactive.js"></script>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ángela Ting — INTERACTIVE HOME </title>
+
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+    <script defer src="../js/interactive.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.31/dist/lenis.css">
+    <script src="https://unpkg.com/lenis@1.3.31/dist/lenis.min.js"></script>
+    <script>new Lenis({ autoRaf: true, autoToggle: true, anchors: true, allowNestedScroll: true, naiveDimensions: true, stopInertiaOnNavigate: true })</script>
 </head>
 
 <body>
@@ -21,20 +25,23 @@
                 <li><a class="nav__link heading-h4" href="../index.html" title="Home">HOME</a></li>
                 <li><a class="nav__link heading-h4" href="../about.html" title="About me">ABOUT ME</a></li>
                 <li><a class="nav__link heading-h4" href="../work.html" title="Work">WORK</a></li>
-                <li><a class="nav__link heading-h4" href="../interactive/interactive.html" title="Interactive work">INTERACTIVE</a>
+                <li><a class="nav__link heading-h4" href="../interactive/interactive.html"
+                        title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
-             <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></button>
+            <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i
+                    class="ri-menu-line"></i></button>
 
             <!------------------------ NAV POP UP con JavaScript ✅------------------------>
-            
+
             <div class="nav-popup" id="nav-popup">
                 <button id="close-menu" class="popup-menu__close" href="#"><i class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
                     <li><a class="popup-menu__link" href="../work.html" title="Work">WORK</a></li>
-                    <li><a class="popup-menu__link" href="../interactive/interactive.html" title="Interactive work">INTERACTIVE</a>
+                    <li><a class="popup-menu__link" href="../interactive/interactive.html"
+                            title="Interactive work">INTERACTIVE</a>
                     </li>
                 </ul>
             </div>
@@ -42,20 +49,22 @@
         </nav>
 
     </header>
- <!------------------------ INTERACTIVE -------------------->
- 
+    <!------------------------ INTERACTIVE -------------------->
+
     <main>
-    <div class="web-video">
-        <video id="video" class="video" muted playsinline preload="auto">
-            <source src="../media/interactive/web_portfolio_a.mp4" type="video/mp4">
-        </video>
-       <!--  <video id="video__movil" class="video__movil" muted playsinline preload="auto">
+        <div class="web-video">
+            <video id="video" class="video" muted playsinline preload="auto">
+                <source src="../media/interactive/web_portfolio_a.mp4" type="video/mp4">
+            </video>
+            <!--  <video id="video__movil" class="video__movil" muted playsinline preload="auto">
             <source src="../media/interactive/web_portfolio_movil.mp4" type="video/mp4">
         </video>--->
-    </div>
-</main>
+        </div>
+    </main>
 
-   <!------------------------ FOOTER ✅ ------------------------>
+     <!-------------------- Uso de lenis para suavizar el scroll -------------------->
+
+    <!------------------------ FOOTER ✅ ------------------------>
     <footer class="footer section">
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">

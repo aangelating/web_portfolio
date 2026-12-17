@@ -22,6 +22,8 @@ window.addEventListener('scroll', () => {
     video.currentTime = scrollFraction * video.duration
 })
 
+// que haya algo que indique que hay que hacer scroll?
+
 /*let videoMovil = document.getElementById('video__movil')
 
 window.addEventListener('scroll', () => {

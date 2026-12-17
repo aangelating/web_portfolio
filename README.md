@@ -145,3 +145,4 @@ Abre `index.html` en un navegador para ver la web. Google Fonts y Remix Icon se 
 - Email: [angelatingsintor@gmail.com](mailto:angelatingsintor@gmail.com)
 - [Instagram](https://www.instagram.com/ting24fps/)
 - [LinkedIn](https://www.linkedin.com/in/tingangela)
+
