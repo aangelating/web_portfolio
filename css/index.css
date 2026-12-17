@@ -1397,5 +1397,38 @@ textarea {
 }
 
 /**********************INTERACTIVO**************************/
+.web-video {
+    min-height: 3000vh;
+}
+.video_movil{
+    display: none;
+}
+.web-video.video {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: sticky;
+    top: 0;
+}
+
+@media (max-width: 768px) {
+
+   .video {
+   display: none;
+    }
+.web-video
+.video__movil{
+   display: block;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: sticky;
+    top: 0;
+    }
+
+}
+
 
 /**********************INTERACTIVO - BOARD **************************/
+
