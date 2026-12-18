@@ -43,45 +43,59 @@
                     </li>
                 </ul>
             </div>
-
         </nav>
-
     </header>
-    <!------------------------ DESK -------------------->
 
+    <!------------------------ DESK -------------------->
     <main>
-        <div class="desk__background">
-            <ul id="desk-popup" class="room-popup">
-                <li class="desk-popup_headphone">
-                    <a href="https://open.spotify.com/intl-es">
-                        <picture>
-                            <source srcset="../media/interactive/cascos.avif" type="avif">
-                            <source src="../media/interactive/cascos.webp" type="webp">
-                            <img src="../media/interactive/cascos.png" alt="Headphone">
-                        </picture>
-                    </a>
-                </li>
-                 <li class="desk-popup_calendar">
-                    <a href="#">
-                        <picture>
-                            <source srcset="../media/interactive/calendar.png" type="avif">
-                            <source src="../media/interactive/calendar.png" type="webp">
-                            <img src="../media/interactive/calendar.png" alt="Table">
-                        </picture>
-                    </a>
-                </li>
-                 <li class="desk-popup_tablet">
-                    <a href="desk.html">
-                        <picture>
-                            <source srcset="../media/interactive/table_room.avif" type="avif">
-                            <source src="../media/interactive/table_room.webp" type="webp">
-                            <img src="../media/interactive/table_room.png" alt="Table">
-                        </picture>
-                    </a>
-                </li>
-            </ul>
+        <div class="desk section">
+            <div class="desk__scene">
+                <img class="desk__background" src="../media/interactive/desk/desk.png" alt="Desk">
+                 <button class="desk__link desk__link--calendar" id="desk-calendar-popup">
+                            <picture>
+                                <source srcset="../media/interactive/desk/calendar.avif" type="image/avif">
+                                <source srcset="../media/interactive/desk/calendar.webp" type="image/webp">
+                                <img src="../media/interactive/desk/calendar.png" alt="Calendar">
+                            </picture>
+                        </button>
+                        <button class="desk__link desk__link--note" id="desk-note-popup">
+                            <picture>
+                                <source srcset="../media/interactive/desk/note.avif" type="image/avif">
+                                <source srcset="../media/interactive/desk/note.webp" type="image/webp">
+                                <img src="../media/interactive/desk/note.png" alt="Note">
+                            </picture>
+                        </button>
+                        <button class="desk__link desk__link--phone" id="desk-note-phone">
+                            <picture>
+                                <source srcset="../media/interactive/desk/phone.avif" type="image/avif">
+                                <source srcset="../media/interactive/desk/phone.webp" type="image/webp">
+                                <img src="../media/interactive/desk/phone.png" alt="Phone">
+                            </picture>
+                        </button>
+                <ul class="desk__objects">
+                    <li>
+                        <a class="desk__link desk__link--headphone" href="https://open.spotify.com/intl-es">
+                            <picture>
+                                <source srcset="../media/interactive/desk/headphone.avif" type="image/avif">
+                                <source srcset="../media/interactive/desk/headphone.webp" type="image/webp">
+                                <img src="../media/interactive/desk/headphone.png" alt="Headphone">
+                            </picture>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="desk__link desk__link--tablet"
+                            href="https://youtu.be/t9Xj24M3gv0?si=A4OJhLEm_GwCj87I ">
+                            <picture>
+                                <source srcset="../media/interactive/desk/tablet.avif" type="image/avif">
+                                <source srcset="../media/interactive/desk/tablet.webp" type="image/webp">
+                                <img src="../media/interactive/desk/tablet.png" alt="Tablet">
+                            </picture>
+                        </a>
+                    </li>
+                  
+                </ul>
+            </div>
         </div>
-        <div id="transition" class="transition transition--close"></div>
     </main>
 
     <!------------------------ FOOTER ✅ ------------------------>

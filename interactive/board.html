@@ -7,27 +7,32 @@
     <title>Ángela Ting — Interactive board </title>
 
     <link rel="stylesheet" href="../css/index.css">
-     <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
-    <script defer src="../js/index.js"></script>
+    <script defer src="../js/board.js"></script>
 
-    <meta name="description" content="Explore Ángela Ting’s interactive portfolio board, featuring illustration, 2D animation and creative projects.">
+    <meta name="description"
+        content="Explore Ángela Ting’s interactive portfolio board, featuring illustration, 2D animation and creative projects.">
 
-<!-- Open Graph / Facebook -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://angelatingportfolio.vercel.app/interactive/interactive.html">
-<meta property="og:title" content="Ángela Ting — Interactive Board">
-<meta property="og:description" content="Explore Ángela Ting’s interactive portfolio board, featuring illustration, 2D animation and creative projects.">
-<meta property="og:image" content="https://angelatingportfolio.vercel.app/media/interactive/board.JPG">
-<meta property="og:image:alt" content="An illustrated board with photos, notes and creative memories from Ángela Ting’s portfolio.">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://angelatingportfolio.vercel.app/interactive/interactive.html">
+    <meta property="og:title" content="Ángela Ting — Interactive Board">
+    <meta property="og:description"
+        content="Explore Ángela Ting’s interactive portfolio board, featuring illustration, 2D animation and creative projects.">
+    <meta property="og:image" content="https://angelatingportfolio.vercel.app/media/interactive/board.JPG">
+    <meta property="og:image:alt"
+        content="An illustrated board with photos, notes and creative memories from Ángela Ting’s portfolio.">
 
-<!-- X (Twitter) -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:url" content="https://angelatingportfolio.vercel.app/interactive/interactive.html">
-<meta name="twitter:title" content="Ángela Ting — Interactive Board">
-<meta name="twitter:description" content="Explore Ángela Ting’s interactive portfolio board, featuring illustration, 2D animation and creative projects.">
-<meta name="twitter:image" content="https://angelatingportfolio.vercel.app/media/interactive/board.JPG">
-<meta name="twitter:image:alt" content="An illustrated board with photos, notes and creative memories from Ángela Ting’s portfolio.">
+    <!-- X (Twitter) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://angelatingportfolio.vercel.app/interactive/interactive.html">
+    <meta name="twitter:title" content="Ángela Ting — Interactive Board">
+    <meta name="twitter:description"
+        content="Explore Ángela Ting’s interactive portfolio board, featuring illustration, 2D animation and creative projects.">
+    <meta name="twitter:image" content="https://angelatingportfolio.vercel.app/media/interactive/board.JPG">
+    <meta name="twitter:image:alt"
+        content="An illustrated board with photos, notes and creative memories from Ángela Ting’s portfolio.">
 
 </head>
 
@@ -46,10 +51,11 @@
                         title="Interactive work">INTERACTIVE</a>
                 </li>
             </ul>
-           <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i class="ri-menu-line"></i></button>
+            <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i
+                    class="ri-menu-line"></i></button>
 
             <!------------------------ NAV POP UP con JavaScript ✅------------------------>
-            
+
             <div class="nav-popup" id="nav-popup">
                 <button id="close-menu" class="popup-menu__close" href="#"><i class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
@@ -61,36 +67,132 @@
                     </li>
                 </ul>
             </div>
-
         </nav>
-
     </header>
-    <!------------------------ BOARD la board tiene que ser un div recortado y a ese meterle el relative ------------------->
-<main class="board">
-    <section class="board__scene" id="board" aria-label="Interactive board">
-        <img class="board__background" src="../media/interactive/board.PNG"
-            alt="Board">
-        <a class="board__hotspot board__hotspot--cerezo" href="#popup-cards">
-            <img class="board__hotspot__image" src="../media/interactive/cerezo.png" alt="Card">
-        </a>
-        <a class="board__hotspot board__hotspot--hello" href="#popup-about">
-            <img class="board__hotspot__image" src="../media/interactive/hello.png" alt="About me">
-        </a>
-        <a class="board__hotspot board__hotspot--tira-fotos" href="#popup-yuna">
-            <img class="board__hotspot__image" src="../media/interactive/tira-fotos.png" alt="Yuna">
-        </a>
-        <a class="board__hotspot board__hotspot--kraft" href="#popup-kraft">
-            <img class="board__hotspot__image" src="../media/interactive/kraft.png" alt="Kraft">
-        </a>
-        <a class="board__hotspot board__hotspot--tenerife" href="#popup-tenerife">
-            <img class="board__hotspot__image" src="../media/interactive/tenerife.png" alt="Tenerife">
-        </a>
-        <a class="board__hotspot board__hotspot--japan" href="#popup-japan" >
-            <img class="board__hotspot__image" src="../media/interactive/japan.png" alt="Japan trip">
-        </a>
 
-    </section>
-</main>
+    <!------------------------ BOARD  div recortado y a ese meterle el relative ------------------->
+    <main>
+        <section class="board">
+            <div class="board__scene">
+                <img class="board__background" src="../media/interactive/board/board.PNG"
+                    alt="Board with notes, photos and travel memories">
+                <button class="board__hotspot board__hotspot--cerezo" type="button" data-popup="popup-cards">
+                    <img src="../media/interactive/board/cerezo.png" alt="Contact card drawing">
+                </button>
+                <button class="board__hotspot board__hotspot--hello" type="button" data-popup="popup-about">
+                    <img src="../media/interactive/board/hello.png" alt="About Ángela">
+                </button>
+                <button class="board__hotspot board__hotspot--tira-fotos" type="button" data-popup="popup-yuna">
+                    <img src="../media/interactive/board/tira-fotos.png" alt="Yuna photos">
+                </button>
+                <button class="board__hotspot board__hotspot--kraft" type="button" data-popup="popup-kraft">
+                    <img src="../media/interactive/board/kraft.png" alt="Kraft project">
+                </button>
+                <button class="board__hotspot board__hotspot--tenerife" type="button" data-popup="popup-tenerife">
+                    <img src="../media/interactive/board/tenerife.png" alt="Tenerife">
+                </button>
+                <button class="board__hotspot board__hotspot--japan" type="button" data-popup="popup-japan">
+                    <img src="../media/interactive/board/japan.png" alt="Japan">
+                </button>
+            </div>
+
+            <!-- ============ POPUPS con JavaScript ============ -->
+            <div class="board__popup" id="popup-cards">
+                <div class="board__sheet board__sheet-cards">
+                    <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
+                    <picture>
+                        <source srcset="../media/interactive/board/card_front.avif" type="image/avif">
+                        <source srcset="../media/interactive/board/card_front.webp" type="image/webp">
+                        <img src="../media/interactive/board/card_front.jpg" alt="Ángela Ting contact card">
+                    </picture>
+                    <picture>
+                        <source srcset="../media/interactive/board/card_back.avif" type="image/avif">
+                        <source srcset="../media/interactive/board/card_back.webp" type="image/webp">
+                        <img src="../media/interactive/board/card_back.png" alt="Ángela Ting contact card back">
+                    </picture>
+                </div>
+            </div>
+            <div class="board__popup" id="popup-about">
+                <div class="board__sheet board__sheet-about">
+                    <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
+                    <h2 class="board__popup__title">Ángela Ting</h2>
+                    <div class="board_about_info">
+                        <p>I hold a Bachelor of Fine Arts from the Universitat Politècnica de València, and I’ve been
+                            drawing for as long as I can remember. That passion for illustration and art has taken me
+                            down different paths: 2D animation and frontend web design, with HTML, CSS, JavaScript and
+                            Figma.</p>
+                        <p>I love turning ideas into projects and guiding them from the first sketch to the final
+                            result, caring for every detail along the way. If you have an idea in mind, I’d love to help
+                            you bring it to life!</p>
+                    </div>
+                    <picture>
+                        <source srcset="../media/interactive/board/about_popup.avif" type="image/avif">
+                        <source srcset="../media/interactive/board/about_popup.webp" type="image/webp">
+                        <img src="../media/interactive/board/about_popup.png" alt="Photo about me">
+                    </picture>
+                </div>
+            </div>
+            <div class="board__popup" id="popup-yuna">
+                <div class="board__sheet">
+                    <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
+                    <h2 class="yuna-title">Yuna</h2>
+                    <p>Meet Yuna, a mischievous little cat who loves eating, sleeping and, above all, treats.</p>
+                    <picture>
+                        <source srcset="../media/interactive/board/yuna_popup.avif" type="image/avif">
+                        <source srcset="../media/interactive/board/yuna_popup.webp" type="image/webp">
+                        <img src="../media/interactive/board/yuna_popup.png" alt="Yuna photo">
+                    </picture>
+                </div>
+            </div>
+            <div class="board__popup" id="popup-kraft">
+                <div class="board__sheet">
+                    <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
+
+                    <div class="board_kraft_info">
+                        <p>After my trip to Japan, I began writing and developing Kraft, a 2D animated short film that
+                            has been selected and presented at various festivals and calls for projects.</p>
+                        <p>The production companies La Diferencia and Films on the Road are on board with the project.
+                        </p>
+                    </div>
+                    <picture>
+                        <source srcset="../media/interactive/board/kraft_popup.avif" type="image/avif">
+                        <source srcset="../media/interactive/board/kraft_popup.webp" type="image/webp">
+                        <img src="../media/interactive/board/kraft_popup.png" alt="Kraft">
+                    </picture>
+                </div>
+            </div>
+            <div class="board__popup" id="popup-tenerife">
+                <div class="board__sheet">
+                    <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
+                    <div class="board_tenerife_info">
+                        <p>In 2025, I had the opportunity to work as a clean-up artist for Pudoctopus (Crazy Meerkat) on
+                            several projects, including League of Legends and Marvel Cosmic Invasion, as well as an
+                            unannounced Netflix series.</p>
+                        <p>During that time, I lived in Tenerife, in the Canary Islands, where I got to explore many
+                            towns and cities, discover beautiful places and meet amazing people.</p>
+                    </div>
+                    <picture>
+                        <source srcset="../media/interactive/board/tenerife_popup.avif" type="image/avif">
+                        <source srcset="../media/interactive/board/tenerife_popup.webp" type="image/webp">
+                        <img src="../media/interactive/board/tenerife_popup.png" alt="Tenerife">
+                    </picture>
+                </div>
+            </div>
+            <div class="board__popup" id="popup-japan">
+                <div class="board__sheet">
+                    <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
+                    <p>I’m passionate about travelling and discovering new places. In 2024, I had the chance to travel
+                        to Japan, where I saw cities and a culture completely different from my own with my own eyes.
+                    </p>
+                    <picture>
+                        <source srcset="../media/interactive/board/japan_popup.avif" type="image/avif">
+                        <source srcset="../media/interactive/board/japan_popup.webp" type="image/webp">
+                        <img src="../media/interactive/board/japan_popup.png" alt="Japan">
+                    </picture>
+                </div>
+            </div>
+        </section>
+    </main>
     <!------------------------ FOOTER ✅ ------------------------>
     <footer class="footer section">
         <span class="footer__logo">Ángela Ting</span>

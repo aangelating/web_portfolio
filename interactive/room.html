@@ -50,37 +50,39 @@
     <!------------------------ ROOM -------------------->
 
     <main>
-        <div class="room__background">
-            <ul id="room-popup" class="room-popup">
-                <li class="room-popup_board">
-                    <a href="board.html">
-                        <picture>
-                            <source srcset="../media/interactive/room_board.avif" type="avif">
-                            <source src="../media/interactive/room_board.webp" type="webp">
-                            <img src="../media/interactive/room_board.png" alt="Board">
-                        </picture>
-                    </a>
+        <div class="room section">
+            <ul class="room__scene block">
+                <li>
+                    <a class="room__link room__link--board" href="board.html">
+                    <picture>
+                        <source srcset="../media/interactive/room/room_board.avif" type="image/avif">
+                        <source srcset="../media/interactive/room/room_board.webp" type="image/webp">
+                        <img src="../media/interactive/room/room_board.png" alt="Board">
+                    </picture>
+                </a>
                 </li>
-                 <li class="room-popup_table">
-                    <a href="desk.html">
-                        <picture>
-                            <source srcset="../media/interactive/table_room.avif" type="avif">
-                            <source src="../media/interactive/table_room.webp" type="webp">
-                            <img src="../media/interactive/table_room.png" alt="Table">
-                        </picture>
-                    </a>
+                <li>
+                    <a class="room__link room__link--desk" href="desk.html">
+                    <picture>
+                        <source srcset="../media/interactive/room/room_desk.avif" type="image/avif">
+                        <source srcset="../media/interactive/room/room_desk.webp" type="image/webp">
+                        <img src="../media/interactive/room/room_desk.png" alt="Desk">
+                    </picture>
+                </a>
                 </li>
-                 <li class="room-popup_illus">
-                    <a href="./work_illustration.html">
-                        <picture>
-                            <source srcset="../media/interactive/illus_room.avif" type="avif">
-                            <source src="../media/interactive/illus_room.webp" type="webp">
-                            <img src="../media/interactive/illus_room.png" alt="Table">
-                        </picture>
-                    </a>
+                <li>
+                    <a class="room__link room__link--illustrations" href="../work_illustration.html">
+                    <picture>
+                        <source srcset="../media/interactive/room/room_illustrations.avif" type="image/avif">
+                        <source srcset="../media/interactive/room/room_illustrations.webp" type="image/webp">
+                        <img src="../media/interactive/room/room_illustrations.png" alt="Illustration">
+                    </picture>
+                </a>
                 </li>
+                
             </ul>
         </div>
+
         <div id="transition" class="transition transition--close"></div>
     </main>
 

@@ -48,11 +48,3 @@ window.addEventListener('scroll', () => {
 })
 
 // que haya algo que indique que hay que hacer scroll?
-
-/*let videoMovil = document.getElementById('video__movil')
-
-window.addEventListener('scroll', () => {
-    let maxScroll = document.documentElement.scrollHeight - window.innerHeight
-    let scrollFraction = window.scrollY / maxScroll
-    videoMovil.currentTime = scrollFraction * video.duration
-})*/
