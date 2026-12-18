@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="../css/index.css">
     <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+     <script defer src="../js/index.js"></script>
     <script defer src="../js/room.js"></script>
 </head>
 
@@ -96,6 +97,70 @@
                 </ul>
             </div>
         </div>
+
+<!----------POP UP JAVASCRIPT------------>
+
+<!-- ============ POPUPS con JavaScript ============ -->
+            <div class="desk__popup" id="popup-desk">
+                <div class="desk__sheet desk__sheet-calendar">
+                    <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
+                      <!------------------------ FORM ----------------------->
+        <section class="contact section">
+            <div class="contact__block block">
+                <div class="contact__header">
+                    <h2 class="contact__title heading-h2">Let’s work together</h2>
+                    <p class="contact__info">An idea, a question, or a project to imagine. I’d love to hear from you.
+                    </p>
+                </div>
+                <form class="form" action="#" method="post">
+                    <div class="form__columns">
+                        <div class="form__field">
+                            <label class="form__label" for="name">Name</label>
+                            <input class="form__input" id="name" name="name" type="text" required>
+                        </div>
+                        <div class="form__field">
+                            <label class="form__label" for="surname">Last name</label>
+                            <input class="form__input" id="surname" name="surname" type="text" required>
+                        </div>
+                    </div>
+                    <div class="form__field">
+                        <label class="form__label" for="email">Email</label>
+                        <input class="form__input" id="email" name="email" type="email" required>
+                    </div>
+                    <div class="form__field">
+                        <label class="form__label" for="message">Message</label>
+                        <textarea class="form__input form__input--message" id="message" name="message" rows="1"
+                            required></textarea>
+                    </div>
+                    <p class="form__required font-link">All fields are required.</p>
+                    <button class="form__button" type="submit">Send message <i
+                            class="ri-arrow-right-up-line"></i></button>
+                </form>
+            </div>
+        </section>
+                </div>
+                 <div class="board__popup" id="popup-about">
+                <div class="board__sheet board__sheet-about">
+                    <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
+                    <h2 class="board__popup__title">Ángela Ting</h2>
+                    <div class="board_about_info">
+                        <p>I hold a Bachelor of Fine Arts from the Universitat Politècnica de València, and I’ve been
+                            drawing for as long as I can remember. That passion for illustration and art has taken me
+                            down different paths: 2D animation and frontend web design, with HTML, CSS, JavaScript and
+                            Figma.</p>
+                        <p>I love turning ideas into projects and guiding them from the first sketch to the final
+                            result, caring for every detail along the way. If you have an idea in mind, I’d love to help
+                            you bring it to life!</p>
+                    </div>
+                    <picture>
+                        <source srcset="../media/interactive/board/about_popup.avif" type="image/avif">
+                        <source srcset="../media/interactive/board/about_popup.webp" type="image/webp">
+                        <img src="../media/interactive/board/about_popup.png" alt="Photo about me">
+                    </picture>
+                </div>
+            </div>
+            </div>
+
     </main>
 
     <!------------------------ FOOTER ✅ ------------------------>
