@@ -13,7 +13,7 @@ CLOSE_MENU.addEventListener('click', () => {
     NAV_POPUP.classList.remove('active')
 })
 
-//INTERACTIVE 
+//INTERACTIVE ESCRITORIO
 
 let video = document.getElementById('video')
 
@@ -31,6 +31,8 @@ window.addEventListener('scroll', () => {
     }
 })
 
+//INTERACTIVE MOVIL
+
 let videoMovil = document.getElementById('video__movil')
 
 window.addEventListener('scroll', () => {
@@ -46,5 +48,3 @@ window.addEventListener('scroll', () => {
         }, 1000)
     }
 })
-
-// que haya algo que indique que hay que hacer scroll?

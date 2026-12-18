@@ -12,7 +12,7 @@ CLOSE_MENU.addEventListener('click', () => {
     NAV_POPUP.classList.remove('active')
 })
 
-//POPUP
+//POPUP 
 
 const hotspots = document.querySelectorAll('[data-popup]')
 const closeButtons = document.querySelectorAll('[data-close]')
