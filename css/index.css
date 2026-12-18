@@ -1639,3 +1639,44 @@ font: var(--font-angela-title-about);
 }
 
 /*************** DESK **********/
+.desk {
+    background-color: var(--color-room);
+}
+
+.desk__scene {
+    position: relative;
+    width: 100%;
+    max-width: var(--size-canvas);   
+    margin: 0 auto;
+}
+
+.desk__background {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.desk__hotspot {
+    --tilt: -2deg;
+    position: absolute;
+    z-index: 1;
+    padding: 0;                
+    border: 0;               
+    background: none;        
+    appearance: none;          
+    line-height: 0;           
+    cursor: pointer;
+    transform-origin: 50% 60%;
+    transition: transform 0.25s ease, filter 0.25s ease;
+
+    &:hover {
+    transform: translateY(-2%) rotate(var(--tilt)) scale(1.05);
+    filter: drop-shadow(0 0.4rem 0.5rem var(--color-shadow));
+}
+    }
+
+.desk__hotspot img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
