@@ -1301,7 +1301,7 @@ textarea {
     font-size: 2.5rem;
 }
 
-/* Mosaico */
+/* Mosaico*/
 .animation-projects__works {
     display: grid;
     grid-template-columns: repeat(39, minmax(0, 1fr));
@@ -1656,18 +1656,6 @@ font: var(--font-angela-title-about);
     height: auto;
 }
 
-   .room {
-    background-color: var(--color-room);
-}
-
-.room__scene {
-    position: relative;
-    width: 100%;
-    max-width: var(--size-canvas);
-    aspect-ratio: 1920 / 1559;
-    margin: 0 auto;
-}
-
 .desk__link {
     --tilt: -1deg;
     --scale: 1.04;
@@ -1721,3 +1709,4 @@ font: var(--font-angela-title-about);
     top: 15%;
     width: 29%;
 }
+
