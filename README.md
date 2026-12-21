@@ -102,7 +102,7 @@ En la PEC 5 se ha incorporado JavaScript al portfolio para añadir interacciones
 | Menú responsive | Páginas con navegación | El menú móvil se abre y se cierra mediante JavaScript. |
 | Galería dinámica | `work_illustration.html` | Las imágenes de las 15 ilustraciones se generan e insertan dinámicamente en el HTML mediante JavaScript. |
 | Popups interactivos | `interactive/room.html` | Los elementos del tablero permiten abrir y cerrar ventanas emergentes con información y contenido visual. |
-| Vídeo interactivo | `interactive/interactive.html` | La reproducción del vídeo está vinculada al desplazamiento de la página mediante JavaScript. |
+| Vídeo interactivo | `interactive/interactive.html` | La reproducción del vídeo está vinculada al desplazamiento de la página mediante JavaScript en la versión escritorio. |
 
 ### Organización del JavaScript
 
