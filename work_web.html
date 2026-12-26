@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ángela Ting — Web and frontend</title>
-    
+
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/angela_favicon.svg" type="image/svg+xml">
@@ -41,7 +41,8 @@
                 <li><a class="nav__link heading--navigation" href="about.html" title="About me">ABOUT ME</a></li>
                 <li><a class="nav__link heading--navigation" href="work.html" title="Work">WORK</a></li>
                 <li class="nav__item nav__item--dropdown">
-                    <a class="nav__link heading--navigation" href="interactive/interactive.html" title="Interactive work">
+                    <a class="nav__link heading--navigation" href="interactive/interactive.html"
+                        title="Interactive work">
                         INTERACTIVE
                     </a>
                     <ul class="nav__dropdown">
@@ -49,7 +50,8 @@
                             <a class="nav__dropdown-link" href="interactive/room.html" title="Interactive room">ROOM</a>
                         </li>
                         <li>
-                            <a class="nav__dropdown-link" href="interactive/board.html" title="Interactive board">BOARD</a>
+                            <a class="nav__dropdown-link" href="interactive/board.html"
+                                title="Interactive board">BOARD</a>
                         </li>
                         <li>
                             <a class="nav__dropdown-link" href="interactive/desk.html" title="Interactive desk">DESK</a>
@@ -57,12 +59,14 @@
                     </ul>
                 </li>
             </ul>
-            <button id="trigger-menu" class="nav__open" type="button" title="Open menu"><i class="ri-menu-line"></i></button>
+            <button id="trigger-menu" class="nav__open" type="button" title="Open menu"><i
+                    class="ri-menu-line"></i></button>
 
             <!------------------------ NAV POP UP con JavaScript ✅------------------------>
-            
+
             <div class="nav-popup" id="nav-popup">
-                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i class="ri-close-line"></i></button>
+                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i
+                        class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="about.html" title="About me">ABOUT ME</a></li>
@@ -73,13 +77,16 @@
                         </a>
                         <ul class="nav__dropdown">
                             <li>
-                                <a class="nav__dropdown-link" href="interactive/room.html" title="Interactive room">ROOM</a>
+                                <a class="nav__dropdown-link" href="interactive/room.html"
+                                    title="Interactive room">ROOM</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="interactive/board.html" title="Interactive board">BOARD</a>
+                                <a class="nav__dropdown-link" href="interactive/board.html"
+                                    title="Interactive board">BOARD</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="interactive/desk.html" title="Interactive desk">DESK</a>
+                                <a class="nav__dropdown-link" href="interactive/desk.html"
+                                    title="Interactive desk">DESK</a>
                             </li>
                         </ul>
                     </li>
@@ -95,10 +102,13 @@
                 <h1 class="work-nav__title"><a class="heading--title" title="All works" href="work.html">WORKS</a></h1>
             </div>
             <ul class="work-nav__list">
-                <li><a class="work-nav__link work-nav__link--active" title="Web projects" href="work_web.html">Web design and frontend</a>
+                <li><a class="work-nav__link work-nav__link--active" title="Web projects" href="work_web.html">Web
+                        design and frontend</a>
                 </li>
-                <li><a class="work-nav__link" title="Animation projects" href="work_animation.html">2D animation and DemoReel</a></li>
-                <li><a class="work-nav__link" title="Illustration projects" href="work_illustration.html">Illustrations</a></li>
+                <li><a class="work-nav__link" title="Animation projects" href="work_animation.html">2D animation and
+                        DemoReel</a></li>
+                <li><a class="work-nav__link" title="Illustration projects"
+                        href="work_illustration.html">Illustrations</a></li>
                 <li><a class="work-nav__link" title="Game projects" href="work_game.html">Game</a></li>
             </ul>
         </nav>
@@ -110,7 +120,13 @@
                     <li>
                         <article class="web-projects__card">
                             <a title="JOMO website" href="https://jomo-zeta.vercel.app/index.html" target="_blank"
-                        rel="noopener noreferrer"><img src="media/web_design/jomo.jpg" alt="Preview of JOMO" loading="lazy"></a>
+                                rel="noopener noreferrer">
+                                <picture>
+                                    <source srcset="media/web_design/jomo.avif" type="image/avif">
+                                    <source srcset="media/web_design/jomo.webp" type="image/webp">
+                                    <img src="media/web_design/jomo.jpg" alt="Preview of JOMO" loading="lazy">
+                                </picture>
+                            </a>
                             <div class="web-projects__jomo">
                                 <h2 class="web-projects__title">JOMO</h2>
                                 <span>(Joy Of Missing Out)</span>
@@ -125,8 +141,13 @@
                     <li>
                         <article class="web-projects__card">
                             <a title="NEURON website" href="https://neuron-pearl.vercel.app/" target="_blank"
-                        rel="noopener noreferrer"><img src="media/web_design/neuron.jpg"
-                                    alt="Preview of Neuron" loading="lazy"></a>
+                                rel="noopener noreferrer">
+                                <picture>
+                                    <source srcset="media/web_design/neuron.avif" type="image/avif">
+                                    <source srcset="media/web_design/neuron.webp" type="image/webp">
+                                    <img src="media/web_design/neuron.jpg" alt="Preview of Neuron" loading="lazy">
+                                </picture>
+                            </a>
                             <h2 class="web-projects__title">NEURON</h2>
                             <p class="web-projects__info">Website layout and development based on a previously provided
                                 design, using HTML, CSS and JavaScript. Implementation of the original visual concept,
@@ -137,9 +158,14 @@
                     <li>
                         <article class="web-projects__card">
                             <a title="Portfolio website" href="https://angelatingportfolio.vercel.app/" target="_blank"
-                        rel="noopener noreferrer"><img
-                                    src="media/web_design/web_portfolio.jpg" alt="Preview of web portfolio"
-                                    loading="lazy"></a>
+                                rel="noopener noreferrer">
+                                <picture>
+                                    <source srcset="media/web_design/web_portfolio.avif" type="image/avif">
+                                    <source srcset="media/web_design/web_portfolio.webp" type="image/webp">
+                                    <img src="media/web_design/web_portfolio.jpg" alt="Preview of web portfolio"
+                                        loading="lazy">
+                                </picture>
+                            </a>
                             <h2 class="web-projects__title">WEB_PORTFOLIO</h2>
                             <p class="web-projects__info">Design and development of a personal and professional website
                                 in
@@ -158,11 +184,11 @@
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/" title="Ángela Ting on Instagram" target="_blank"
-                        rel="noopener noreferrer">Instagram<i
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/"
+                        title="Ángela Ting on Instagram" target="_blank" rel="noopener noreferrer">Instagram<i
                             class="ri-arrow-right-up-line"></i></a></li>
-                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela" title="Ángela Ting on LinkedIn" target="_blank"
-                        rel="noopener noreferrer">LinkedIn<i
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela"
+                        title="Ángela Ting on LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn<i
                             class="ri-arrow-right-up-line"></i></a></li>
             </ul>
             <a class="footer__email" href="mailto:angelatingsintor@gmail.com"
