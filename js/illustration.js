@@ -25,11 +25,11 @@ illustration.forEach((element) => {
     illustrationCard.classList.add('illustrations-projects__card')
 
     illustrationCard.innerHTML = `
-        <a href="${element.url}">
+        <a href="${element.url}" title="${element.alt}">
             <picture>
                 <source srcset="${element.image}.avif" type="image/avif">
                 <source srcset="${element.image}.webp" type="image/webp">
-                <img src="${element.image}.jpg" alt="${element.alt}">
+                <img src="${element.image}.jpg" alt="${element.alt}" loading="lazy">
             </picture>
         </a>
     `

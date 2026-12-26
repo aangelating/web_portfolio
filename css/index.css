@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Afacad+Flux:wght@100..1000&display=swap');
-
 @keyframes open {
     from {height: 0vh;}
     to {height: 100vh;}
@@ -8,6 +6,14 @@
 @keyframes close {
     from {height: 100vh;}
     to {height: 0vh;}
+}
+
+@font-face {
+    font-family: "Afacad Flux";
+    src: url("../font/Afacad_Flux/AfacadFlux-VariableFont_slnt,wght.ttf") format("truetype");
+    font-weight: 100 1000;
+    font-style: normal;
+    font-display: swap;
 }
 
 @font-face {
@@ -35,7 +41,15 @@
     --color-card-shadow-hover: #38240924;
 
     --color-room:#F0DCC6; 
+    --color-transition: #000;
 
+    --color-phone-bg: #08090c;
+    --color-phone-screen: #786b52;
+    --color-phone-text: #fff8e7;
+    --color-phone-shadow: #201D1633;      /* rgba(32, 29, 22, 0.2) */
+    --color-phone-border: #FFF8E74D;      /* rgba(255, 248, 231, 0.3) */
+    --color-phone-panel: #342A16B8;       /* rgba(52, 42, 22, 0.72) */
+    --color-phone-highlight: #C9B78E47;   /* rgba(201, 183, 142, 0.28) */
     /* Espaciado */
     --size-xxs: 0.25rem;
     /* 4px */
@@ -132,6 +146,11 @@ a {
 ul,
 ol {
     list-style: none;
+}
+
+a:active,
+button:active {
+    opacity: 0.8;
 }
 
 /************************COMPONENTS*****************************/
@@ -1449,7 +1468,7 @@ textarea {
     position: fixed;
     bottom: 0; 
     left: 0;
-    background-color: black;
+    background-color: var(--color-transition);
     height: 0;
     width: 100vw;
 
@@ -1826,7 +1845,7 @@ font: var(--font-angela-title-about);
     width: min(90%, 400px);
     padding: 5px;
     border-radius: 53px;
-    background-color: #08090c;
+    background-color: var(--color-phone-bg);
 }
 
 .screen {
@@ -1835,8 +1854,8 @@ font: var(--font-angela-title-about);
     overflow: hidden;
     min-height: 44px;
     border-radius: 48px;
-    background-color: #786b52;
-    color: #fff8e7;
+    background-color: var(--color-phone-screen);
+    color: var(--color-phone-text);
 }
 
 .portrait {
@@ -1861,8 +1880,8 @@ font: var(--font-angela-title-about);
 .portrait::after {
     background: linear-gradient(
         to bottom,
-        rgba(32, 29, 22, 0.2) 50%,
-        #786b52 100%
+        var(--color-phone-shadow) 50%,
+        var(--color-phone-screen) 100%
     );
 }
 
@@ -1914,16 +1933,16 @@ font: var(--font-angela-title-about);
     place-items: center;
     width: 60px;
     height: 60px;
-    border: 1px solid rgba(255, 248, 231, 0.3);
+    border: 1px solid var(--color-phone-border);
     border-radius: 50%;
-    background-color: rgba(52, 42, 22, 0.72);
+    background-color: var(--color-phone-panel);
 }
 
 .contact-card {
     display: flex;
     padding: 10px;
     border-radius: 23px;
-    background-color: rgba(201, 183, 142, 0.28);
+    background-color: var(--color-phone-highlight);
     color: inherit;
     text-decoration: none;
 }
@@ -1951,7 +1970,7 @@ font: var(--font-angela-title-about);
 .desk__sheet--phone .popup-menu__close {
     top: 1rem;
     right: -2rem;
-    color: #fff8e7;
+    color: var(--color-phone-text);
 }
 
 /* RESPONSIVE */
@@ -1982,7 +2001,7 @@ font: var(--font-angela-title-about);
     .desk__sheet--phone .popup-menu__close {
     top: 1rem;
     right: 0.5rem;
-    color: #fff8e7;
+    color: var(--color-phone-text);
 }
 }
 
