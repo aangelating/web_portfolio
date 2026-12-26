@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ángela Ting — Game</title>
-    
+
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/angela_favicon.svg" type="image/svg+xml">
@@ -33,7 +33,7 @@
 
 <body>
 
-   <!------------------------ HEADER ✅ ------------------------>
+    <!------------------------ HEADER ✅ ------------------------>
     <header class="header">
         <a class="header__logo" title="Go to home" href="index.html">Ángela Ting</a>
         <nav class="header__nav nav">
@@ -42,7 +42,8 @@
                 <li><a class="nav__link heading--navigation" href="about.html" title="About me">ABOUT ME</a></li>
                 <li><a class="nav__link heading--navigation" href="work.html" title="Work">WORK</a></li>
                 <li class="nav__item nav__item--dropdown">
-                    <a class="nav__link heading--navigation" href="interactive/interactive.html" title="Interactive work">
+                    <a class="nav__link heading--navigation" href="interactive/interactive.html"
+                        title="Interactive work">
                         INTERACTIVE
                     </a>
                     <ul class="nav__dropdown">
@@ -50,7 +51,8 @@
                             <a class="nav__dropdown-link" href="interactive/room.html" title="Interactive room">ROOM</a>
                         </li>
                         <li>
-                            <a class="nav__dropdown-link" href="interactive/board.html" title="Interactive board">BOARD</a>
+                            <a class="nav__dropdown-link" href="interactive/board.html"
+                                title="Interactive board">BOARD</a>
                         </li>
                         <li>
                             <a class="nav__dropdown-link" href="interactive/desk.html" title="Interactive desk">DESK</a>
@@ -58,12 +60,14 @@
                     </ul>
                 </li>
             </ul>
-            <button id="trigger-menu" class="nav__open" type="button" title="Open menu"><i class="ri-menu-line"></i></button>
+            <button id="trigger-menu" class="nav__open" type="button" title="Open menu"><i
+                    class="ri-menu-line"></i></button>
 
             <!------------------------ NAV POP UP con JavaScript ✅------------------------>
-            
+
             <div class="nav-popup" id="nav-popup">
-                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i class="ri-close-line"></i></button>
+                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i
+                        class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="about.html" title="About me">ABOUT ME</a></li>
@@ -74,13 +78,16 @@
                         </a>
                         <ul class="nav__dropdown">
                             <li>
-                                <a class="nav__dropdown-link" href="interactive/room.html" title="Interactive room">ROOM</a>
+                                <a class="nav__dropdown-link" href="interactive/room.html"
+                                    title="Interactive room">ROOM</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="interactive/board.html" title="Interactive board">BOARD</a>
+                                <a class="nav__dropdown-link" href="interactive/board.html"
+                                    title="Interactive board">BOARD</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="interactive/desk.html" title="Interactive desk">DESK</a>
+                                <a class="nav__dropdown-link" href="interactive/desk.html"
+                                    title="Interactive desk">DESK</a>
                             </li>
                         </ul>
                     </li>
@@ -97,9 +104,12 @@
             </div>
             <ul class="work-nav__list">
                 <li><a class="work-nav__link" title="Web projects" href="work_web.html">Web design and frontend</a></li>
-                <li><a class="work-nav__link" title="Animation projects" href="work_animation.html">2D animation and DemoReel</a></li>
-                <li><a class="work-nav__link" title="Illustration projects" href="work_illustration.html">Illustrations</a></li>
-                <li><a class="work-nav__link work-nav__link--active" title="Game projects" href="work_game.html">Game</a></li>
+                <li><a class="work-nav__link" title="Animation projects" href="work_animation.html">2D animation and
+                        DemoReel</a></li>
+                <li><a class="work-nav__link" title="Illustration projects"
+                        href="work_illustration.html">Illustrations</a></li>
+                <li><a class="work-nav__link work-nav__link--active" title="Game projects"
+                        href="work_game.html">Game</a></li>
             </ul>
         </nav>
 
@@ -107,9 +117,13 @@
         <section class="game section">
             <div class="game__block block">
                 <div class="game__card">
-                    <a class="game__link" title="Catch the fish" href="work_game.html" target="_blank"
-                        rel="noopener noreferrer"><img src="media/catch_fish.jpg"
-                            alt="Catch the fish game"></a>
+                    <a class="game__link" title="Catch the fish" href="work_game.html">
+                        <picture>
+                            <source srcset="media/catch_fish.avif" type="image/avif">
+                            <source srcset="media/catch_fish.webp" type="image/webp">
+                            <img src="media/catch_fish.jpg" alt="Catch the fish game">
+                        </picture>
+                    </a>
                     <h2 class="game__title">Catch the fish</h2>
                     <p class="game__info">Design and development of a six-level mini-game, covering the entire creative
                         process, from initial concept development and visual design to programming and final
@@ -124,11 +138,11 @@
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/" title="Ángela Ting on Instagram" target="_blank"
-                        rel="noopener noreferrer">Instagram<i
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/"
+                        title="Ángela Ting on Instagram" target="_blank" rel="noopener noreferrer">Instagram<i
                             class="ri-arrow-right-up-line"></i></a></li>
-                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela" title="Ángela Ting on LinkedIn" target="_blank"
-                        rel="noopener noreferrer">LinkedIn<i
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela"
+                        title="Ángela Ting on LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn<i
                             class="ri-arrow-right-up-line"></i></a></li>
             </ul>
             <a class="footer__email" href="mailto:angelatingsintor@gmail.com"
