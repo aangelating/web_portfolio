@@ -218,14 +218,6 @@ li{
     font: var(--font-work-title);
 }
 
-.work-card__title {
-    font: var(--font-work-card-title);
-}
-
-.work-card__description {
-    font: var(--font-work-card-description);
-}
-
 .about__tagline-lead,
 .about__tagline-highlight {
     font: inherit;
@@ -300,7 +292,7 @@ textarea {
 
 .popup-menu__link,
 .breadcrumb__link {
-    opacity: 50%;
+    opacity: 70%;
 
     &:hover {
         color: var(--color-text-accent);
@@ -968,10 +960,6 @@ textarea {
     grid-row: 2;
 }
 
-.work-card__title {
-    font: var(--font-work-card-title);
-}
-
 .work-card__description {
     max-height: 0;
     overflow: hidden;
@@ -1448,43 +1436,35 @@ textarea {
     min-height: 3000vh;
 }
 
-.video {
-    display: block;
+.video,
+.video__movil {
     width: 100%;
-    height: 100vh;
+    height: 100svh;
     object-fit: cover;
     position: sticky;
     top: 0;
 }
 
-.web-video {
+.video {
     display: block;
-    width: 100%;
-    height: 100vh;
-    object-fit: cover;
-    position: sticky;
-    top: 0;
 }
 
 .video__movil {
     display: none;
 }
 
-
 @media (max-width: 768px) {
- .video {
+    .web-video {
+        min-height: 100svh;
+    }
+
+    .video {
         display: none;
     }
 
-.video__movil{
-    display: block;
-    width: 100%;
-    height: 100vh;
-    object-fit: cover;
-    position: sticky;
-    top: 0;
+    .video__movil {
+        display: block;
     }
-   
 }
 
 /***********TRANSICION DE INTERACTIVO A ROOM **************/
@@ -1652,17 +1632,16 @@ textarea {
     border-radius: var(--radius-sm);
 }
 
-.board__popup__title{
+.board__title{
 font: var(--font-angela-title-about);
 }
 
-.board_about_info, .board_kraft_info,
-.board_tenerife_info{
+.board__info{
     display: flex;
     flex-direction: column;
     gap: var(--size-md);
 }
-.yuna-title{
+.board__subtitle{
     font: var(--font-title);
     color: var(--color-text-accent);
 }
@@ -1849,10 +1828,12 @@ font: var(--font-angela-title-about);
 
 .desk__sheet--spotify iframe {
     display: block;
-    width: 100%;
+    width: 80%;
+    margin: 0 auto;
     border: 0;
     border-radius: var(--radius-md);
 }
+
 
 /* PHONE */
 
@@ -1909,19 +1890,6 @@ font: var(--font-angela-title-about);
         var(--color-phone-screen) 100%
     );
 }
-
-.status-bar {
-    position: absolute;
-    inset: .75rem 1.75rem auto;
-    height: 2.1875rem;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: .9375rem;
-    font-weight: 600;
-}
-
-
 
 .content {
     padding: 24.125rem 1.25rem 4.125rem;
@@ -1998,14 +1966,6 @@ font: var(--font-angela-title-about);
     color: var(--color-phone-text);
 }
 
-.desk__sheet--spotify iframe {
-    display: block;
-    width: 80%;
-    margin: 0 auto;
-    border: 0;
-    border-radius: var(--radius-md);
-}
-
 /* RESPONSIVE */
 
 @media (max-width: 420px) {
@@ -2077,4 +2037,24 @@ font: var(--font-angela-title-about);
 .nav__dropdown-link:hover,
 .nav__dropdown-link:focus-visible {
     color: var(--color-text);
+}
+
+.phone {
+    margin: 0 auto;
+}
+
+.board__title {
+    font: var(--font-angela-title-about);
+    font-size: clamp(3rem, 12vw, 5rem);
+}
+
+.board__hotspot picture {
+    display: block;
+}
+
+.popup-menu__nav .nav__dropdown {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
 }
