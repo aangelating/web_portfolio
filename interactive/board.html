@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="../css/index.css">
     <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
-     <script defer src="../js/index.js"></script>
+    <script defer src="../js/index.js"></script>
     <script defer src="../js/board.js"></script>
 
     <meta name="description"
@@ -42,14 +42,27 @@
 
     <!------------------------ HEADER ✅------------------------>
     <header class="header">
-        <span class="header__logo">Ángela Ting</span>
+        <a class="header__logo" href="../index.html">Ángela Ting</a>
         <nav class="header__nav nav">
             <ul class="nav__menu">
                 <li><a class="nav__link heading-h4" href="../index.html" title="Home">HOME</a></li>
                 <li><a class="nav__link heading-h4" href="../about.html" title="About me">ABOUT ME</a></li>
                 <li><a class="nav__link heading-h4" href="../work.html" title="Work">WORK</a></li>
-                <li><a class="nav__link heading-h4" href="../interactive/interactive.html"
-                        title="Interactive work">INTERACTIVE</a>
+                <li class="nav__item nav__item--dropdown">
+                    <a class="nav__link heading-h4" href="../interactive/interactive.html" title="Interactive work">
+                        INTERACTIVE
+                    </a>
+                    <ul class="nav__dropdown">
+                        <li>
+                            <a class="nav__dropdown-link" href="../interactive/room.html">ROOM</a>
+                        </li>
+                        <li>
+                            <a class="nav__dropdown-link" href="../interactive/board.html">BOARD</a>
+                        </li>
+                        <li>
+                            <a class="nav__dropdown-link" href="../interactive/desk.html">DESK</a>
+                        </li>
+                    </ul>
                 </li>
             </ul>
             <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i
@@ -63,8 +76,21 @@
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
                     <li><a class="popup-menu__link" href="../work.html" title="Work">WORK</a></li>
-                    <li><a class="popup-menu__link" href="../interactive/interactive.html"
-                            title="Interactive work">INTERACTIVE</a>
+                    <li class="nav__item nav__item--dropdown">
+                        <a class="popup-menu__link" href="../interactive/interactive.html" title="Interactive work">
+                            INTERACTIVE
+                        </a>
+                        <ul class="nav__dropdown">
+                            <li>
+                                <a class="nav__dropdown-link" href="../interactive/room.html">ROOM</a>
+                            </li>
+                            <li>
+                                <a class="nav__dropdown-link" href="../interactive/board.html">BOARD</a>
+                            </li>
+                            <li>
+                                <a class="nav__dropdown-link" href="../interactive/desk.html">DESK</a>
+                            </li>
+                        </ul>
                     </li>
                 </ul>
             </div>
@@ -116,7 +142,7 @@
             <div class="board__popup" id="popup-about">
                 <div class="board__sheet board__sheet-about">
                     <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
-                    <h2 class="board__popup__title">Ángela Ting</h2>
+                    <h1 class="board__popup__title">Ángela Ting</h1>
                     <div class="board_about_info">
                         <p>I hold a Bachelor of Fine Arts from the Universitat Politècnica de València, and I’ve been
                             drawing for as long as I can remember. That passion for illustration and art has taken me
@@ -199,10 +225,10 @@
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/">Instagram<i
-                            class="ri-arrow-right-up-line"></i></a></li>
-                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela">LinkedIn<i
-                            class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/" target="_blank"
+                        rel="noopener noreferrer">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela" target="_blank"
+                        rel="noopener noreferrer">LinkedIn<i class="ri-arrow-right-up-line"></i></a></li>
             </ul>
             <a class="footer__email" href="mailto:angelatingsintor@gmail.com"
                 title="Email Ángela Ting">angelatingsintor@gmail.com</a>

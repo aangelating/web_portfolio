@@ -4,13 +4,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ángela Ting — ROOM </title>
+    <title>Ángela Ting — Interactive Room </title>
 
     <link rel="stylesheet" href="../css/index.css">
     <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
-     <script defer src="../js/index.js"></script>
+    <script defer src="../js/index.js"></script>
     <script defer src="../js/room.js"></script>
+
+    <meta name="description"
+        content="Explore Ángela Ting’s interactive portfolio room, featuring illustration, 2D animation and creative projects.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://angelatingportfolio.vercel.app/interactive/room.html">
+    <meta property="og:title" content="Ángela Ting — Interactive Room">
+    <meta property="og:description"
+        content="Explore Ángela Ting’s interactive portfolio room, featuring illustration, 2D animation and creative projects.">
+    <meta property="og:image" content="https://angelatingportfolio.vercel.app/media/interactive/room/room_board.png">
+    <meta property="og:image:alt"
+        content="An illustrated interactive room featuring links to Ángela Ting’s creative projects.">
+
+    <!-- X (Twitter) -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://angelatingportfolio.vercel.app/interactive/room.html">
+    <meta name="twitter:title" content="Ángela Ting — Interactive Room">
+    <meta name="twitter:description"
+        content="Explore Ángela Ting’s interactive portfolio room, featuring illustration, 2D animation and creative projects.">
+    <meta name="twitter:image" content="https://angelatingportfolio.vercel.app/media/interactive/room/room_board.png">
+    <meta name="twitter:image:alt"
+        content="An illustrated interactive room featuring links to Ángela Ting’s creative projects.">
+
 </head>
 
 <body>
@@ -18,14 +42,27 @@
 
     <!------------------------ HEADER ✅------------------------>
     <header class="header">
-        <span class="header__logo">Ángela Ting</span>
+        <a class="header__logo" href="../index.html">Ángela Ting</a>
         <nav class="header__nav nav">
             <ul class="nav__menu">
                 <li><a class="nav__link heading-h4" href="../index.html" title="Home">HOME</a></li>
                 <li><a class="nav__link heading-h4" href="../about.html" title="About me">ABOUT ME</a></li>
                 <li><a class="nav__link heading-h4" href="../work.html" title="Work">WORK</a></li>
-                <li><a class="nav__link heading-h4" href="../interactive/interactive.html"
-                        title="Interactive work">INTERACTIVE</a>
+                <li class="nav__item nav__item--dropdown">
+                    <a class="nav__link heading-h4" href="../interactive/interactive.html" title="Interactive work">
+                        INTERACTIVE
+                    </a>
+                    <ul class="nav__dropdown">
+                        <li>
+                            <a class="nav__dropdown-link" href="../interactive/room.html">ROOM</a>
+                        </li>
+                        <li>
+                            <a class="nav__dropdown-link" href="../interactive/board.html">BOARD</a>
+                        </li>
+                        <li>
+                            <a class="nav__dropdown-link" href="../interactive/desk.html">DESK</a>
+                        </li>
+                    </ul>
                 </li>
             </ul>
             <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i
@@ -39,8 +76,21 @@
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
                     <li><a class="popup-menu__link" href="../work.html" title="Work">WORK</a></li>
-                    <li><a class="popup-menu__link" href="../interactive/interactive.html"
-                            title="Interactive work">INTERACTIVE</a>
+                    <li class="nav__item nav__item--dropdown">
+                        <a class="popup-menu__link" href="../interactive/interactive.html" title="Interactive work">
+                            INTERACTIVE
+                        </a>
+                        <ul class="nav__dropdown">
+                            <li>
+                                <a class="nav__dropdown-link" href="../interactive/room.html">ROOM</a>
+                            </li>
+                            <li>
+                                <a class="nav__dropdown-link" href="../interactive/board.html">BOARD</a>
+                            </li>
+                            <li>
+                                <a class="nav__dropdown-link" href="../interactive/desk.html">DESK</a>
+                            </li>
+                        </ul>
                     </li>
                 </ul>
             </div>
@@ -55,32 +105,32 @@
             <ul class="room__scene">
                 <li>
                     <a class="room__link room__link--board" href="board.html">
-                    <picture>
-                        <source srcset="../media/interactive/room/room_board.avif" type="image/avif">
-                        <source srcset="../media/interactive/room/room_board.webp" type="image/webp">
-                        <img src="../media/interactive/room/room_board.png" alt="Board">
-                    </picture>
-                </a>
+                        <picture>
+                            <source srcset="../media/interactive/room/room_board.avif" type="image/avif">
+                            <source srcset="../media/interactive/room/room_board.webp" type="image/webp">
+                            <img src="../media/interactive/room/room_board.png" alt="Board">
+                        </picture>
+                    </a>
                 </li>
                 <li>
                     <a class="room__link room__link--desk" href="desk.html">
-                    <picture>
-                        <source srcset="../media/interactive/room/room_desk.avif" type="image/avif">
-                        <source srcset="../media/interactive/room/room_desk.webp" type="image/webp">
-                        <img src="../media/interactive/room/room_desk.png" alt="Desk">
-                    </picture>
-                </a>
+                        <picture>
+                            <source srcset="../media/interactive/room/room_desk.avif" type="image/avif">
+                            <source srcset="../media/interactive/room/room_desk.webp" type="image/webp">
+                            <img src="../media/interactive/room/room_desk.png" alt="Desk">
+                        </picture>
+                    </a>
                 </li>
                 <li>
                     <a class="room__link room__link--illustrations" href="../work_illustration.html">
-                    <picture>
-                        <source srcset="../media/interactive/room/room_illustrations.avif" type="image/avif">
-                        <source srcset="../media/interactive/room/room_illustrations.webp" type="image/webp">
-                        <img src="../media/interactive/room/room_illustrations.png" alt="Illustration">
-                    </picture>
-                </a>
+                        <picture>
+                            <source srcset="../media/interactive/room/room_illustrations.avif" type="image/avif">
+                            <source srcset="../media/interactive/room/room_illustrations.webp" type="image/webp">
+                            <img src="../media/interactive/room/room_illustrations.png" alt="Illustration">
+                        </picture>
+                    </a>
                 </li>
-                
+
             </ul>
         </div>
 
@@ -92,10 +142,10 @@
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/">Instagram<i
-                            class="ri-arrow-right-up-line"></i></a></li>
-                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela">LinkedIn<i
-                            class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/" target="_blank"
+                        rel="noopener noreferrer">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela" target="_blank"
+                        rel="noopener noreferrer">LinkedIn<i class="ri-arrow-right-up-line"></i></a></li>
             </ul>
             <a class="footer__email" href="mailto:angelatingsintor@gmail.com"
                 title="Email Ángela Ting">angelatingsintor@gmail.com</a>
