@@ -1,21 +1,23 @@
-<!DOCTYPE html>
-<html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ángela Ting — Interactive Home </title>
+    <title>Ángela Ting — Interactive Home</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
 
     <link rel="stylesheet" href="../css/index.css">
     <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.31/dist/lenis.css">
+
+    <script defer src="https://unpkg.com/lenis@1.3.31/dist/lenis.min.js"></script>
     <script defer src="../js/interactive.js"></script>
     <script defer src="../js/index.js"></script>
 
-    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.31/dist/lenis.css">
-    <script src="https://unpkg.com/lenis@1.3.31/dist/lenis.min.js"></script>
-    <script>new Lenis({ autoRaf: true, autoToggle: true, anchors: true, allowNestedScroll: true, naiveDimensions: true, stopInertiaOnNavigate: true })</script>
-
+    <!-- Primary Meta Tags -->
     <meta name="description"
         content="Explore Ángela Ting’s interactive portfolio home, featuring illustration, 2D animation and creative projects.">
 
@@ -25,7 +27,7 @@
     <meta property="og:title" content="Ángela Ting — Interactive Home">
     <meta property="og:description"
         content="Explore Ángela Ting’s interactive portfolio home, featuring illustration, 2D animation and creative projects.">
-    <meta property="og:image" content="https://angelatingportfolio.vercel.app/media/interactive/compri_b.jpg">
+    <meta property="og:image" content="https://angelatingportfolio.vercel.app/media/share.jpg">
     <meta property="og:image:alt"
         content="An animated interactive portfolio home introducing Ángela Ting’s creative work.">
 
@@ -35,7 +37,7 @@
     <meta name="twitter:title" content="Ángela Ting — Interactive Home">
     <meta name="twitter:description"
         content="Explore Ángela Ting’s interactive portfolio home, featuring illustration, 2D animation and creative projects.">
-    <meta name="twitter:image" content="https://angelatingportfolio.vercel.app/media/interactive/compri_b.jpg">
+    <meta name="twitter:image" content="https://angelatingportfolio.vercel.app/media/share.jpg">
     <meta name="twitter:image:alt"
         content="An animated interactive portfolio home introducing Ángela Ting’s creative work.">
 
@@ -68,13 +70,13 @@
                     </ul>
                 </li>
             </ul>
-            <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i
+            <button id="trigger-menu" class="nav__open" type="button" title="Open menu"><i
                     class="ri-menu-line"></i></button>
 
             <!------------------------ NAV POP UP con JavaScript ✅------------------------>
 
             <div class="nav-popup" id="nav-popup">
-                <button id="close-menu" class="popup-menu__close" href="#"><i class="ri-close-line"></i></button>
+                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
@@ -103,15 +105,14 @@
     <!------------------------ INTERACTIVE -------------------->
     <main>
         <div class="web-video">
-            <video loading="lazy" id="video" class="video" muted playsinline preload="auto">
+            <video id="video" class="video" muted playsinline preload="metadata">
                 <source src="../media/interactive/compri_b.webm" type="video/webm">
                 <source src="../media/interactive/compri_b.mp4" type="video/mp4">
             </video>
-            <video id="video__movil" class="video__movil" muted playsinline preload="auto">
+            <video id="video__movil" class="video__movil" muted playsinline preload="metadata">
                 <source src="../media/interactive/web_portfolio_b_suave.webm" type="video/webm">
                 <source src="../media/interactive/web_portfolio_b_suave.mp4" type="video/mp4">
-            </video>
-        </div>
+            </video>        </div>
         <div id="transition" class="transition"></div>
     </main>
     <!-------------------- Uso de lenis para suavizar el scroll -------------------->

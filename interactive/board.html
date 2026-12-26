@@ -12,26 +12,27 @@
     <script defer src="../js/index.js"></script>
     <script defer src="../js/board.js"></script>
 
+    <!-- Primary Meta Tags -->
     <meta name="description"
         content="Explore Ángela Ting’s interactive portfolio board, featuring illustration, 2D animation and creative projects.">
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://angelatingportfolio.vercel.app/interactive/interactive.html">
+    <meta property="og:url" content="https://angelatingportfolio.vercel.app/interactive/board.html">
     <meta property="og:title" content="Ángela Ting — Interactive Board">
     <meta property="og:description"
         content="Explore Ángela Ting’s interactive portfolio board, featuring illustration, 2D animation and creative projects.">
-    <meta property="og:image" content="https://angelatingportfolio.vercel.app/media/interactive/board.JPG">
+    <meta property="og:image" content="https://angelatingportfolio.vercel.app/media/share.jpg">
     <meta property="og:image:alt"
         content="An illustrated board with photos, notes and creative memories from Ángela Ting’s portfolio.">
 
     <!-- X (Twitter) -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://angelatingportfolio.vercel.app/interactive/interactive.html">
+    <meta name="twitter:url" content="https://angelatingportfolio.vercel.app/interactive/board.html">
     <meta name="twitter:title" content="Ángela Ting — Interactive Board">
     <meta name="twitter:description"
         content="Explore Ángela Ting’s interactive portfolio board, featuring illustration, 2D animation and creative projects.">
-    <meta name="twitter:image" content="https://angelatingportfolio.vercel.app/media/interactive/board.JPG">
+    <meta name="twitter:image" content="https://angelatingportfolio.vercel.app/media/share.jpg">
     <meta name="twitter:image:alt"
         content="An illustrated board with photos, notes and creative memories from Ángela Ting’s portfolio.">
 
@@ -54,24 +55,28 @@
                     </a>
                     <ul class="nav__dropdown">
                         <li>
-                            <a class="nav__dropdown-link" href="../interactive/room.html" title="Interactive room">ROOM</a>
+                            <a class="nav__dropdown-link" href="../interactive/room.html"
+                                title="Interactive room">ROOM</a>
                         </li>
                         <li>
-                            <a class="nav__dropdown-link" href="../interactive/board.html" title="Interactive board">BOARD</a>
+                            <a class="nav__dropdown-link" href="../interactive/board.html"
+                                title="Interactive board">BOARD</a>
                         </li>
                         <li>
-                            <a class="nav__dropdown-link" href="../interactive/desk.html" title="Interactive desk">DESK</a>
+                            <a class="nav__dropdown-link" href="../interactive/desk.html"
+                                title="Interactive desk">DESK</a>
                         </li>
                     </ul>
                 </li>
             </ul>
-            <button id="trigger-menu" class="nav__open" href="#nav-popup" title="nav-open"><i
+            <button id="trigger-menu" class="nav__open" type="button" title="Open menu"><i
                     class="ri-menu-line"></i></button>
 
             <!------------------------ NAV POP UP con JavaScript ✅------------------------>
 
             <div class="nav-popup" id="nav-popup">
-                <button id="close-menu" class="popup-menu__close" href="#"><i class="ri-close-line"></i></button>
+                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i
+                        class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
@@ -82,13 +87,16 @@
                         </a>
                         <ul class="nav__dropdown">
                             <li>
-                                <a class="nav__dropdown-link" href="../interactive/room.html" title="Interactive room">ROOM</a>
+                                <a class="nav__dropdown-link" href="../interactive/room.html"
+                                    title="Interactive room">ROOM</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="../interactive/board.html" title="Interactive board">BOARD</a>
+                                <a class="nav__dropdown-link" href="../interactive/board.html"
+                                    title="Interactive board">BOARD</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="../interactive/desk.html" title="Interactive desk">DESK</a>
+                                <a class="nav__dropdown-link" href="../interactive/desk.html"
+                                    title="Interactive desk">DESK</a>
                             </li>
                         </ul>
                     </li>
@@ -101,8 +109,12 @@
     <main>
         <section class="board">
             <div class="board__scene">
-                <img class="board__background" src="../media/interactive/board/board.png"
-                    alt="Board with notes, photos and travel memories">
+                <picture>
+                    <source srcset="../media/interactive/board/board.avif" type="image/avif">
+                    <source srcset="../media/interactive/board/board.webp" type="image/webp">
+                    <img class="board__background" src="../media/interactive/board/board.png"
+                        alt="Board with notes, photos and travel memories">
+                </picture>
                 <button class="board__hotspot board__hotspot--cerezo" type="button" data-popup="popup-cards">
                     <img src="../media/interactive/board/cerezo.png" alt="Contact card drawing">
                 </button>
@@ -110,7 +122,7 @@
                     <img src="../media/interactive/board/hello.png" alt="About Ángela">
                 </button>
                 <button class="board__hotspot board__hotspot--tira-fotos" type="button" data-popup="popup-yuna">
-                    <img src="../media/interactive/board/tira-fotos.png" alt="Yuna photos">
+                    <img src="../media/interactive/board/tira_fotos.png" alt="Yuna photos">
                 </button>
                 <button class="board__hotspot board__hotspot--kraft" type="button" data-popup="popup-kraft">
                     <img src="../media/interactive/board/kraft.png" alt="Kraft project">
@@ -125,7 +137,7 @@
 
             <!-- ============ POPUPS con JavaScript ============ -->
             <div class="board__popup" id="popup-cards">
-                <div class="board__sheet board__sheet-cards">
+                <div class="board__sheet board__sheet--cards">
                     <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
                     <picture>
                         <source srcset="../media/interactive/board/card_front.avif" type="image/avif">
@@ -140,7 +152,7 @@
                 </div>
             </div>
             <div class="board__popup" id="popup-about">
-                <div class="board__sheet board__sheet-about">
+                <div class="board__sheet">
                     <button class="popup-menu__close" data-close="Close popup"><i class="ri-close-line"></i></button>
                     <h1 class="board__popup__title">Ángela Ting</h1>
                     <div class="board_about_info">
@@ -225,10 +237,12 @@
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/" title="Ángela Ting on Instagram" target="_blank"
-                        rel="noopener noreferrer">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
-                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela" title="Ángela Ting on LinkedIn" target="_blank"
-                        rel="noopener noreferrer">LinkedIn<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/"
+                        title="Ángela Ting on Instagram" target="_blank" rel="noopener noreferrer">Instagram<i
+                            class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela"
+                        title="Ángela Ting on LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn<i
+                            class="ri-arrow-right-up-line"></i></a></li>
             </ul>
             <a class="footer__email" href="mailto:angelatingsintor@gmail.com"
                 title="Email Ángela Ting">angelatingsintor@gmail.com</a>
