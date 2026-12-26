@@ -11,3 +11,4 @@ NAV_POPUP.classList.add('active')
 CLOSE_MENU.addEventListener('click', () =>{
 NAV_POPUP.classList.remove('active')
 })
+

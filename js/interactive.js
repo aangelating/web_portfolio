@@ -18,7 +18,7 @@ window.addEventListener('scroll', () => {
     let scrollFraction = window.scrollY / maxScroll
     video.currentTime = scrollFraction * video.duration
 
-    if (video.currentTime == video.duration) {
+    if (video.currentTime >= video.duration - 0.1) {
         TRANSITION.classList.add('transition--open')
         setTimeout(() => {
             location.href = './room.html'
