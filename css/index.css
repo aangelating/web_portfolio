@@ -186,21 +186,21 @@ button:active {
 
 h1,
 .heading--title {
-    font: var(--font-h1);
+    font: var(--font-title);
 }
 
 h2,
 .heading--subtitle {
-    font: var(--font-h2);
+    font: var(--font-subtitle);
 }
 
 h3{
-    font: var(--font-h3);
+    font: var(--font-heading);
 }
 
 h4,
 .heading--navigation {
-    font: var(--font-h4);
+    font: var(--font-navegation);
 }
 
 /* Texto, enlaces y componentes de Work */
@@ -229,6 +229,16 @@ li{
 .about__tagline-lead,
 .about__tagline-highlight {
     font: inherit;
+}
+
+/* No visible */
+.visually-hidden {
+    position: absolute;
+    width: 0.0625rem;
+    height: 0.0625rem;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
 }
 
 /* Etiquetas visibles de los campos */
@@ -396,7 +406,7 @@ textarea {
 
 .popup-menu__link {
     color: var(--color-text);
-    font: var(--font-h2);
+    font: var(--font-subtitle);
 }
 
 .popup-menu__close {
@@ -457,7 +467,7 @@ textarea {
 
 .hero__eyebrow {
     margin: 0;
-    font: var(--font-h2);
+    font: var(--font-subtitle);
     color: var(--color-text-accent);
 }
 
@@ -487,7 +497,7 @@ textarea {
 
 .hero__description {
     margin: 0;
-    font: var(--font-h2);
+    font: var(--font-subtitle);
     font-size: 1.25rem;
     line-height: 1.2;
     text-align: center;
@@ -686,7 +696,7 @@ textarea {
 }
 
 .about__eyebrow {
-    font: var(--font-h2);
+    font: var(--font-subtitle);
     color: var(--color-text-accent);
 }
 
@@ -1033,7 +1043,7 @@ textarea {
 
 .work-nav__link--active {
     color: var(--color-text);
-    font: var(--font-h3);
+    font: var(--font-heading);
 }
 
 @media (max-width: 768px) {
@@ -1485,7 +1495,7 @@ textarea {
     left: 0;
     background-color: var(--color-transition);
     height: 0;
-    width: 100vw;
+    width: 100%;
 
     &.transition--open {
         animation-name: open;
@@ -1653,7 +1663,7 @@ font: var(--font-angela-title-about);
     gap: var(--size-md);
 }
 .yuna-title{
-    font: var(--font-h1);
+    font: var(--font-title);
     color: var(--color-text-accent);
 }
 
