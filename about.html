@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ángela Ting — About me</title>
 
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="stylesheet" href="css/index.css">
     <link rel="icon" href="media/angela_favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
@@ -38,11 +39,11 @@
         <a class="header__logo" title="Go to home" href="index.html">Ángela Ting</a>
         <nav class="header__nav nav">
             <ul class="nav__menu">
-                <li><a class="nav__link heading-h4" href="index.html" title="Home">HOME</a></li>
-                <li><a class="nav__link heading-h4" href="about.html" title="About me">ABOUT ME</a></li>
-                <li><a class="nav__link heading-h4" href="work.html" title="Work">WORK</a></li>
+                <li><a class="nav__link heading--navigation" href="index.html" title="Home">HOME</a></li>
+                <li><a class="nav__link heading--navigation" href="about.html" title="About me">ABOUT ME</a></li>
+                <li><a class="nav__link heading--navigation" href="work.html" title="Work">WORK</a></li>
                 <li class="nav__item nav__item--dropdown">
-                    <a class="nav__link heading-h4" href="interactive/interactive.html" title="Interactive work">
+                    <a class="nav__link heading--navigation" href="interactive/interactive.html" title="Interactive work">
                         INTERACTIVE
                     </a>
                     <ul class="nav__dropdown">
@@ -128,15 +129,15 @@
                             </li>
                         </ul>
                         <ul class="about__social">
-                            <li class="about__social-item"><a class="about__social-link"
+                            <li><a class="about__social-link"
                                     href="https://www.instagram.com/ting24fps/" title="Ángela Ting on Instagram" target="_blank"
                         rel="noopener noreferrer">Instagram <i
                                         class="ri-arrow-right-up-line" aria-hidden="true"></i></a></li>
-                            <li class="about__social-item"><a class="about__social-link" title="Open CV"
+                            <li><a class="about__social-link" title="Open CV"
                                     href="https://drive.google.com/file/d/1h4nb3tXbtoRcFrZ9-duJVt5q9ESJ39sA/view?usp=sharing" target="_blank"
                         rel="noopener noreferrer">CV
                                     <i class="ri-arrow-right-up-line" aria-hidden="true"></i></a></li>
-                            <li class="about__social-item"><a class="about__social-link"
+                            <li><a class="about__social-link"
                                     href="https://www.linkedin.com/in/tingangela" title="Ángela Ting on LinkedIn" target="_blank"
                         rel="noopener noreferrer">LinkedIn <i
                                         class="ri-arrow-right-up-line" aria-hidden="true"></i></a></li>
@@ -146,7 +147,7 @@
                 <picture class="about__image">
                     <source srcset="media/about.avif" type="image/avif">
                     <source srcset="media/about.webp" type="image/webp">
-                    <img class="about__photo" src="media/about.jpg" alt="Portrait of Ángela Ting">
+                    <img src="media/about.jpg" alt="Portrait of Ángela Ting">
                 </picture>
             </div>
         </section>
@@ -155,7 +156,7 @@
         <section class="contact section">
             <div class="contact__block block">
                 <div class="contact__header">
-                    <h2 class="contact__title heading-h2">Let’s work together</h2>
+                    <h2 class="heading--subtitle">Let’s work together</h2>
                     <p class="contact__info">An idea, a question, or a project to imagine. I’d love to hear from you.
                     </p>
                 </div>

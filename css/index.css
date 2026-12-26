@@ -10,8 +10,24 @@
 
 @font-face {
     font-family: "Afacad Flux";
-    src: url("../font/Afacad_Flux/AfacadFlux-VariableFont_slnt,wght.ttf") format("truetype");
-    font-weight: 100 1000;
+    src: url("../font/Afacad_Flux/static/AfacadFlux-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Afacad Flux";
+    src: url("../font/Afacad_Flux/static/AfacadFlux-SemiBold.ttf") format("truetype");
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Afacad Flux";
+    src: url("../font/Afacad_Flux/static/AfacadFlux-Bold.ttf") format("truetype");
+    font-weight: 700;
     font-style: normal;
     font-display: swap;
 }
@@ -94,10 +110,10 @@
     /* Tipografía */
 
     /* Afacad Flux: encabezados y texto */
-    --font-h1: 400 clamp(2.5rem, 5vw, 4rem) / 1.125 "Afacad Flux", sans-serif;
-    --font-h2: 400 clamp(1.75rem, 3vw, 2rem) / 1.25 "Afacad Flux", sans-serif;
-    --font-h3: 400 clamp(1.25rem, 2.5vw, 1.5rem) / 1.333 "Afacad Flux", sans-serif;
-    --font-h4: 400 clamp(1.125rem, 2vw, 1.25rem) / 1.4 "Afacad Flux", sans-serif;
+    --font-title: 400 clamp(2.5rem, 5vw, 4rem) / 1.125 "Afacad Flux", sans-serif;
+    --font-subtitle: 400 clamp(1.75rem, 3vw, 2rem) / 1.25 "Afacad Flux", sans-serif;
+    --font-heading: 400 clamp(1.25rem, 2.5vw, 1.5rem) / 1.333 "Afacad Flux", sans-serif;
+    --font-navegation: 400 clamp(1.125rem, 2vw, 1.25rem) / 1.4 "Afacad Flux", sans-serif;
     --font-p: 400 clamp(1rem, 1.5vw, 1rem) / 1.5 "Afacad Flux", sans-serif;
     --font-link: 400 clamp(0.8125rem, 1.3vw, 0.875rem) / 1.429 "Afacad Flux", sans-serif;
     --font-btn: 600 clamp(0.8125rem, 1.3vw, 0.875rem) / 1.429 "Afacad Flux", sans-serif;
@@ -169,22 +185,21 @@ button:active {
 /* Encabezados */
 
 h1,
-.heading-h1 {
+.heading--title {
     font: var(--font-h1);
 }
 
 h2,
-.heading-h2 {
+.heading--subtitle {
     font: var(--font-h2);
 }
 
-h3,
-.heading-h3 {
+h3{
     font: var(--font-h3);
 }
 
 h4,
-.heading-h4 {
+.heading--navigation {
     font: var(--font-h4);
 }
 
@@ -483,7 +498,7 @@ textarea {
     flex-wrap: wrap;
     justify-content: center;
     gap: var(--size-xxl);
-    margin-top: var(--size-xxl);
+    margin: var(--size-xxl) 0 0;
 }
 
 .hero__button {
@@ -517,7 +532,7 @@ textarea {
     }
 
     .hero__header {
-        margin-bottom: -1.5rem;
+        margin: 0 -1.5rem;
     }
 
     .hero__title {
@@ -549,7 +564,7 @@ textarea {
     }
 
     .hero__header {
-        margin-bottom: -1rem;
+        margin: 0 0 -1rem;
     }
 
     .hero__eyebrow {
@@ -663,7 +678,7 @@ textarea {
     justify-content: center;
     align-items: baseline;
     gap: var(--size-s);
-    margin-bottom: -1rem;
+    margin: 0 0 -1rem;
 }
 
 .about__title {
@@ -1842,9 +1857,9 @@ font: var(--font-angela-title-about);
 /* CONTACT PHONE DESIGN */
 
 .phone {
-    width: min(90%, 400px);
-    padding: 5px;
-    border-radius: 53px;
+    width: min(90%, 25rem);
+    padding: .3125rem;
+    border-radius: 3.3125rem;
     background-color: var(--color-phone-bg);
 }
 
@@ -1852,8 +1867,8 @@ font: var(--font-angela-title-about);
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    min-height: 44px;
-    border-radius: 48px;
+    min-height: 2.75rem;
+    border-radius: 3rem;
     background-color: var(--color-phone-screen);
     color: var(--color-phone-text);
 }
@@ -1861,7 +1876,7 @@ font: var(--font-angela-title-about);
 .portrait {
     position: absolute;
     inset: 0 0 auto;
-    height: 535px;
+    height: 33.4375rem;
     z-index: -1;
 }
 
@@ -1887,24 +1902,24 @@ font: var(--font-angela-title-about);
 
 .status-bar {
     position: absolute;
-    inset: 12px 28px auto;
-    height: 35px;
+    inset: .75rem 1.75rem auto;
+    height: 2.1875rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-size: 15px;
+    font-size: .9375rem;
     font-weight: 600;
 }
 
 
 
 .content {
-    padding: 386px 20px 66px;
+    padding: 24.125rem 1.25rem 4.125rem;
 }
 
 .content h2 {
-    margin: 0 0 22px;
-    font-size: 43px;
+    margin: 0 0 1.375rem;
+    font-size: 2.6875rem;
     line-height: 1.2;
     font-weight: 700;
     text-align: center;
@@ -1913,17 +1928,17 @@ font: var(--font-angela-title-about);
 .socials {
     display: flex;
     justify-content: center;
-    gap: clamp(6px, 5.6vw, 22px);
-    margin-bottom: 31px;
+    gap: clamp(.375rem, 5.6vw, 1.375rem);
+    margin: 0 0 1.9375rem;
 }
 
 .social {
     display: grid;
     justify-items: center;
-    gap: 7px;
-    width: 70px;
-    font-size: 13px;
-    line-height: 16px;
+    gap: .4375rem;
+    width: 4.375rem;
+    font-size: .8125rem;
+    line-height: 1rem;
     color: inherit;
     text-decoration: none;
 }
@@ -1931,17 +1946,17 @@ font: var(--font-angela-title-about);
 .social-circle {
     display: grid;
     place-items: center;
-    width: 60px;
-    height: 60px;
-    border: 1px solid var(--color-phone-border);
+    width: 3.75rem;
+    height: 3.75rem;
+    border: .0625rem solid var(--color-phone-border);
     border-radius: 50%;
     background-color: var(--color-phone-panel);
 }
 
 .contact-card {
     display: flex;
-    padding: 10px;
-    border-radius: 23px;
+    padding: .625rem;
+    border-radius: 1.4375rem;
     background-color: var(--color-phone-highlight);
     color: inherit;
     text-decoration: none;
@@ -1950,13 +1965,13 @@ font: var(--font-angela-title-about);
 .email {
     display: flex;
     flex-direction: column;
-    gap: 7px;
-    margin-bottom: 29px;
+    gap: .4375rem;
+    margin: 0 0 1.8125rem;
 }
 
 .email span {
-    font-size: 18px;
-    line-height: 16px;
+    font-size: 1.125rem;
+    line-height: 1rem;
 }
 
 /* CLOSE BUTTON */

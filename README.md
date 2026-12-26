@@ -76,7 +76,7 @@ flowchart TD
 | Detalle de ilustración | `illustrations-card` | Las 15 páginas de ilustración |
 | Breadcrumb | `breadcrumb` | Las 15 páginas de ilustración |
 
-Clases de utilidad compartidas entre páginas: `section`, `block`, `heading-h1` a `heading-h4` y `font-link`. No forman parte de ningún bloque BEM y definen el ancho del layout o la tipografía.
+Clases de utilidad compartidas entre páginas: `section`, `block`, `heading--title` a `heading--navigation` y `font-link`. No forman parte de ningún bloque BEM y definen el ancho del layout o la tipografía.
 
 ## Cambios respecto a Figma
 
