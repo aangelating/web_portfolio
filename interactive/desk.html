@@ -49,18 +49,22 @@
                 <li><a class="nav__link heading--navigation" href="../about.html" title="About me">ABOUT ME</a></li>
                 <li><a class="nav__link heading--navigation" href="../work.html" title="Work">WORK</a></li>
                 <li class="nav__item nav__item--dropdown">
-                    <a class="nav__link heading--navigation" href="../interactive/interactive.html" title="Interactive work">
+                    <a class="nav__link heading--navigation" href="../interactive/interactive.html"
+                        title="Interactive work">
                         INTERACTIVE
                     </a>
                     <ul class="nav__dropdown">
                         <li>
-                            <a class="nav__dropdown-link" href="../interactive/room.html" title="Interactive room">ROOM</a>
+                            <a class="nav__dropdown-link" href="../interactive/room.html"
+                                title="Interactive room">ROOM</a>
                         </li>
                         <li>
-                            <a class="nav__dropdown-link" href="../interactive/board.html" title="Interactive board">BOARD</a>
+                            <a class="nav__dropdown-link" href="../interactive/board.html"
+                                title="Interactive board">BOARD</a>
                         </li>
                         <li>
-                            <a class="nav__dropdown-link" href="../interactive/desk.html" title="Interactive desk">DESK</a>
+                            <a class="nav__dropdown-link" href="../interactive/desk.html"
+                                title="Interactive desk">DESK</a>
                         </li>
                     </ul>
                 </li>
@@ -71,7 +75,8 @@
             <!------------------------ NAV POP UP con JavaScript ✅------------------------>
 
             <div class="nav-popup" id="nav-popup">
-                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i class="ri-close-line"></i></button>
+                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i
+                        class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
@@ -82,13 +87,16 @@
                         </a>
                         <ul class="nav__dropdown">
                             <li>
-                                <a class="nav__dropdown-link" href="../interactive/room.html" title="Interactive room">ROOM</a>
+                                <a class="nav__dropdown-link" href="../interactive/room.html"
+                                    title="Interactive room">ROOM</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="../interactive/board.html" title="Interactive board">BOARD</a>
+                                <a class="nav__dropdown-link" href="../interactive/board.html"
+                                    title="Interactive board">BOARD</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="../interactive/desk.html" title="Interactive desk">DESK</a>
+                                <a class="nav__dropdown-link" href="../interactive/desk.html"
+                                    title="Interactive desk">DESK</a>
                             </li>
                         </ul>
                     </li>
@@ -99,7 +107,7 @@
 
     <!------------------------ DESK -------------------->
 
-    <main>
+      <main>
         <div class="desk">
             <div class="desk__scene">
 
@@ -110,56 +118,61 @@
                     <img src="../media/interactive/desk/desk.png" alt="My creative desk">
                 </picture>
 
-                <!-- CALENDAR: CONTACT FORM -->
-                <button class="desk__link desk__link--calendar" type="button" data-popup="popup-calendar"
-                    aria-label="Open contact form" title="Open contact form">
-                    <picture>
-                        <source srcset="../media/interactive/desk/calendar.avif" type="image/avif">
-                        <source srcset="../media/interactive/desk/calendar.webp" type="image/webp">
-                        <img src="../media/interactive/desk/calendar.png" alt="Calendar" loading="lazy">
-                    </picture>
-                </button>
-
-
-                <!-- NOTE: POST-IT -->
-                <button class="desk__link desk__link--note" type="button" data-popup="popup-note"
-                    aria-label="Open post-it" title="Open post-it">
-                    <picture>
-                        <source srcset="../media/interactive/desk/note.avif" type="image/avif">
-                        <source srcset="../media/interactive/desk/note.webp" type="image/webp">
-                        <img src="../media/interactive/desk/note.png" alt="Note" loading="lazy">
-                    </picture>
-                </button>
-
-                <!-- PHONE: CONTACT CARD -->
-                <button class="desk__link desk__link--phone" type="button" data-popup="popup-phone"
-                    aria-label="Open contact card" title="Open contact card">
-                    <picture>
-                        <source srcset="../media/interactive/desk/phone.avif" type="image/avif">
-                        <source srcset="../media/interactive/desk/phone.webp" type="image/webp">
-                        <img src="../media/interactive/desk/phone.png" alt="Phone" loading="lazy">
-                    </picture>
-                </button>
-
-                <!-- HEADPHONES AND TABLET -->
+                <!-- DESK OBJECTS -->
                 <ul class="desk__objects">
+                    <!-- CALENDAR: CONTACT FORM -->
+                    <li>
+                        <button class="desk__link desk__link--calendar" type="button" data-popup="popup-calendar"
+                            aria-label="Open contact form" title="Open contact form">
+                            <picture>
+                                <source srcset="../media/interactive/desk/calendar.avif" type="image/avif">
+                                <source srcset="../media/interactive/desk/calendar.webp" type="image/webp">
+                                <img src="../media/interactive/desk/calendar.png" alt="Calendar">
+                            </picture>
+                        </button>
+                    </li>
+                    <!-- NOTE: POST-IT -->
+                    <li>
+                        <button class="desk__link desk__link--note" type="button" data-popup="popup-note"
+                            aria-label="Open post-it" title="Open post-it">
+                            <picture>
+                                <source srcset="../media/interactive/desk/note.avif" type="image/avif">
+                                <source srcset="../media/interactive/desk/note.webp" type="image/webp">
+                                <img src="../media/interactive/desk/note.png" alt="Note">
+                            </picture>
+                        </button>
+                    </li>
+                    <!-- PHONE: CONTACT CARD -->
+                    <li>
+                        <button class="desk__link desk__link--phone" type="button" data-popup="popup-phone"
+                            aria-label="Open contact card" title="Open contact card">
+                            <picture>
+                                <source srcset="../media/interactive/desk/phone.avif" type="image/avif">
+                                <source srcset="../media/interactive/desk/phone.webp" type="image/webp">
+                                <img src="../media/interactive/desk/phone.png" alt="Phone">
+                            </picture>
+                        </button>
+                    </li>
+                    <!-- HEADPHONES: SPOTIFY -->
                     <li>
                         <button class="desk__link desk__link--headphone" type="button" data-popup="popup-spotify"
                             aria-label="Open Spotify playlist" title="Open Spotify playlist">
                             <picture>
                                 <source srcset="../media/interactive/desk/headphone.avif" type="image/avif">
                                 <source srcset="../media/interactive/desk/headphone.webp" type="image/webp">
-                                <img src="../media/interactive/desk/headphone.png" alt="Headphones" loading="lazy">
+                                <img src="../media/interactive/desk/headphone.png" alt="Headphones">
                             </picture>
                         </button>
                     </li>
+                    <!-- TABLET: YOUTUBE -->
                     <li>
-                        <a class="desk__link desk__link--tablet" title="Watch on YouTube" href="https://youtu.be/t9Xj24M3gv0?si=A4OJhLEm_GwCj87I"
-                            target="_blank" rel="noopener noreferrer">
+                        <a class="desk__link desk__link--tablet" title="Watch on YouTube"
+                            href="https://youtu.be/t9Xj24M3gv0?si=A4OJhLEm_GwCj87I" target="_blank"
+                            rel="noopener noreferrer">
                             <picture>
                                 <source srcset="../media/interactive/desk/tablet.avif" type="image/avif">
                                 <source srcset="../media/interactive/desk/tablet.webp" type="image/webp">
-                                <img src="../media/interactive/desk/tablet.png" alt="Tablet" loading="lazy">
+                                <img src="../media/interactive/desk/tablet.png" alt="Tablet">
                             </picture>
                         </a>
                     </li>
@@ -170,7 +183,7 @@
         <!-- POPUP: CONTACT FORM -->
         <div class="desk__popup" id="popup-calendar">
             <div class="desk__sheet">
-                <button class="popup-menu__close" data-close aria-label="Close popup" title="Close popup">
+                <button class="popup-menu__close" type="button" data-close aria-label="Close popup" title="Close popup">
                     <i class="ri-close-line"></i>
                 </button>
                 <section class="contact section">
@@ -215,7 +228,7 @@
         <!-- POPUP: POST-IT -->
         <div class="desk__popup" id="popup-note">
             <div class="desk__sheet desk__sheet--image">
-                <button class="popup-menu__close" data-close aria-label="Close popup" title="Close popup">
+                <button class="popup-menu__close" type="button" data-close aria-label="Close popup" title="Close popup">
                     <i class="ri-close-line"></i>
                 </button>
                 <picture>
@@ -229,7 +242,7 @@
         <!-- POPUP: PHONE CONTACT CARD -->
         <div class="desk__popup" id="popup-phone">
             <div class="desk__sheet desk__sheet--phone">
-                <button class="popup-menu__close" data-close aria-label="Close popup" title="Close popup">
+                <button class="popup-menu__close" type="button" data-close aria-label="Close popup" title="Close popup">
                     <i class="ri-close-line"></i>
                 </button>
                 <div class="phone">
@@ -238,24 +251,24 @@
                         <div class="content">
                             <h2>Ángela Ting</h2>
                             <nav class="socials" aria-label="Social profiles and CV">
-                                <a class="social" href="https://www.instagram.com/ting24fps/" title="Ángela Ting on Instagram" target="_blank"
-                                    rel="noopener noreferrer">
+                                <a class="social" href="https://www.instagram.com/ting24fps/"
+                                    title="Ángela Ting on Instagram" target="_blank" rel="noopener noreferrer">
                                     <span class="social-circle"><i class="ri-instagram-line"></i></span>
                                     Instagram
                                 </a>
-                                <a class="social" href="https://www.linkedin.com/in/tingangela" title="Ángela Ting on LinkedIn" target="_blank"
-                                    rel="noopener noreferrer">
+                                <a class="social" href="https://www.linkedin.com/in/tingangela"
+                                    title="Ángela Ting on LinkedIn" target="_blank" rel="noopener noreferrer">
                                     <span class="social-circle"><i class="ri-linkedin-box-fill"></i></span>
                                     LinkedIn
                                 </a>
                                 <a class="social"
                                     href="https://drive.google.com/file/d/1h4nb3tXbtoRcFrZ9-duJVt5q9ESJ39sA/view?usp=sharing"
-                                    title="Open CV"
-                                    target="_blank" rel="noopener noreferrer">
+                                    title="Open CV" target="_blank" rel="noopener noreferrer">
                                     <span class="social-circle">CV</span>CV
                                 </a>
                             </nav>
-                           <a class="contact-card email" title="Email Ángela Ting" href="mailto:angelatingsintor@gmail.com">
+                            <a class="contact-card email" title="Email Ángela Ting"
+                                href="mailto:angelatingsintor@gmail.com">
                                 <span>Email</span>
                                 <span>angelatingsintor@gmail.com</span>
                             </a>
@@ -266,17 +279,14 @@
         </div>
 
         <!-- POPUP: SPOTIFY -->
-
         <div class="desk__popup" id="popup-spotify">
-
             <div class="desk__sheet desk__sheet--spotify">
-
-                <button class="popup-menu__close" data-close aria-label="Close popup" title="Close popup">
+                <button class="popup-menu__close" type="button" data-close aria-label="Close popup" title="Close popup">
                     <i class="ri-close-line"></i>
                 </button>
-                <iframe data-testid="embed-iframe" title="Spotify playlist" style="border-radius:12px"
-                    src="https://open.spotify.com/embed/playlist/1nHIgqdNi9i9IBv7du0iAn?utm_source=generator&si=1a88c29e61864b5b"
-                    width="80%" height="352" frameBorder="0" allowfullscreen=""
+                <iframe data-testid="embed-iframe" title="Spotify playlist"
+                    src="https://open.spotify.com/embed/playlist/1nHIgqdNi9i9IBv7du0iAn?utm_source=generator&amp;si=1a88c29e61864b5b"
+                    height="352" allowfullscreen
                     allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                     loading="lazy"></iframe>
             </div>
@@ -288,10 +298,12 @@
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
             <ul class="footer__social">
-                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/" title="Ángela Ting on Instagram" target="_blank"
-                        rel="noopener noreferrer">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
-                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela" title="Ángela Ting on LinkedIn" target="_blank"
-                        rel="noopener noreferrer">LinkedIn<i class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/"
+                        title="Ángela Ting on Instagram" target="_blank" rel="noopener noreferrer">Instagram<i
+                            class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela"
+                        title="Ángela Ting on LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn<i
+                            class="ri-arrow-right-up-line"></i></a></li>
             </ul>
             <a class="footer__email" href="mailto:angelatingsintor@gmail.com"
                 title="Email Ángela Ting">angelatingsintor@gmail.com</a>

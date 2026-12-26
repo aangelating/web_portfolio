@@ -1998,6 +1998,14 @@ font: var(--font-angela-title-about);
     color: var(--color-phone-text);
 }
 
+.desk__sheet--spotify iframe {
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    border: 0;
+    border-radius: var(--radius-md);
+}
+
 /* RESPONSIVE */
 
 @media (max-width: 420px) {
