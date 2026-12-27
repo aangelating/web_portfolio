@@ -35,6 +35,4 @@ illustration.forEach((element) => {
 
     illustrationContent.appendChild(illustrationCard)
 
-    //console.log(element.title)
-
 })
