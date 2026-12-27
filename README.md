@@ -1,19 +1,19 @@
 # Ángela Ting — Portfolio
-
+ 
 Un portfolio multidisciplinar que muestra mi trabajo en diseño web, desarrollo front-end, animación 2D e ilustración.
-
+ 
 - **Web publicada:** [angelatingportfolio.vercel.app](https://angelatingportfolio.vercel.app/)
 - **GitHub:** [aangelating/web_portfolio](https://github.com/aangelating/web_portfolio)
 - **Figma:** [Diseño del portfolio](https://www.figma.com/design/9RrNb4P8AtAL7apk1HcG2B/angela_ting_potfolio_vo02?node-id=106-454)
-
+ 
 ## Descripción del proyecto
-
+ 
 Esta web reúne mis proyectos seleccionados, mi trayectoria creativa y mis áreas de trabajo. Su dirección visual se desarrolló en Figma para la PEC 3 y se trasladó a una maqueta multipágina en HTML y CSS para la PEC 4.
-
+ 
 El diseño está pensado para escritorio, con ajustes responsive para tablet y móvil. Para la PEC 5 se ha incorporado JavaScript para añadir interactividad al portfolio, incluyendo un menú responsive, una galería de ilustraciones generada dinámicamente, popups interactivos y un vídeo cuya reproducción está vinculada al desplazamiento de la página.
-
+ 
 ## Páginas
-
+ 
 | Página | Descripción |
 |---|---|
 | `index.html` | Inicio: presentación y enlaces a About y Works |
@@ -22,51 +22,64 @@ El diseño está pensado para escritorio, con ajustes responsive para tablet y m
 | `work_web.html` | Proyectos de diseño web y front-end |
 | `work_animation.html` | Animación 2D: DemoReel y mosaico de proyectos |
 | `work_illustration.html` | Galería de ilustraciones generada dinámicamente mediante JavaScript |
-| `work_game.html` | Presentación del proyecto de juego. El minijuego "Catch the Fish" está pendiente de desarrollo |
+| `work_game.html` | Presentación del proyecto de juego y acceso a Catch the Fish, minijuego actualmente en proceso |
 | `cards_illustration/illus_*.html` | Una página por cada una de las 15 ilustraciones |
 | `interactive/interactive.html` | Experiencia interactiva con vídeo vinculado al scroll |
-| `interactive/room.html` | Escenario interactivo con un tablero y elementos que abren ventanas emergentes |
-| `interactive/desk.html` | Espacio interactivo en desarrollo, con popups y enlaces a páginas web externas |
-
+| `interactive/room.html` | Escenario interactivo con enlaces a Board, Desk y la galería de ilustraciones |
+| `interactive/board.html` | Tablero con elementos que abren ventanas emergentes |
+| `interactive/desk.html` | Escritorio interactivo con popups (formulario visual, post-it, redes sociales y playlist de Spotify) y enlace a YouTube |
+| `interactive/game_catch_fish.html` | Actualmente pagina con "Work in progress..." y una imagen, minijuego de varios niveles en proceso|
+ 
 ## Mapa de páginas y navegación
-
+ 
 ```mermaid
 flowchart TD
-    header["Navegación del header<br>(en las páginas que la incluyen)"]
+    header["Header y navegación"]
     header --> index
     header --> about
     header --> work
     header --> interactive
-
+ 
     index["index.html<br>Inicio"]
     about["about.html<br>Sobre mí"]
     work["work.html<br>Trabajos"]
     interactive["interactive/interactive.html<br>Vídeo interactivo"]
-    room["interactive/room.html<br>Room / Board"]
+    room["interactive/room.html<br>Room"]
     desk["interactive/desk.html<br>Desk"]
-
+ 
+    board["interactive/board.html<br>Board"]
+ 
+    header --> room
+    header --> board
+    header --> desk
+    interactive -- "al terminar el vídeo" --> room
+    room --> board
+    room --> desk
+    room --> illustration
+    game --> fish["interactive/game_catch_fish.html"]
+ 
     index -- "botones del hero" --> about
     index -- "botones del hero" --> work
-
+ 
     work -- "tarjetas de trabajos" --> web
     work -- "tarjetas de trabajos" --> animation
     work -- "tarjetas de trabajos" --> illustration
     work -- "tarjetas de trabajos" --> game
-
+ 
     subgraph works["Páginas de trabajos (enlazadas entre sí con work-nav)"]
         web["work_web.html"]
         animation["work_animation.html"]
         illustration["work_illustration.html"]
         game["work_game.html"]
     end
-
+ 
     illustration -- "clic en una imagen" --> cards["15 páginas de ilustración<br>cards_illustration/illus_*.html"]
     cards -- "breadcrumb" --> illustration
     cards -- "breadcrumb" --> work
 ```
-
+ 
 ## Componentes reutilizables
-
+ 
 | Componente | Bloque BEM | Se usa en |
 |---|---|---|
 | Header con navegación y menú móvil | `header`, `nav`, `popup-menu` | Páginas del portfolio |
@@ -75,13 +88,13 @@ flowchart TD
 | Tarjetas de proyecto | `work-card`, `web-projects__card`, `game__card` | Páginas Works, Web y Game |
 | Detalle de ilustración | `illustrations-card` | Las 15 páginas de ilustración |
 | Breadcrumb | `breadcrumb` | Las 15 páginas de ilustración |
-
-Clases de utilidad compartidas entre páginas: `section`, `block`, `heading--title` a `heading--navegation` y `font-link`. No forman parte de ningún bloque BEM y definen el ancho del layout o la tipografía.
-
+ 
+Clases de utilidad compartidas entre páginas: `section`, `block`, `heading--title` a `heading--navigation` y `font-link`. No forman parte de ningún bloque BEM y definen el ancho del layout o la tipografía.
+ 
 ## Cambios respecto a Figma
-
+ 
 El diseño sigue el de la PEC 3. Los cambios siguientes se hicieron para adaptarlo al navegador y a las interacciones previstas:
-
+ 
 - **Menú móvil:** el diseño de Figma muestra el menú, pero no cómo se abre. Se ha implementado un menú popup a pantalla completa que se abre y se cierra mediante JavaScript.
 - **Tarjetas de Works:** la descripción de cada tarjeta aparece al pasar el ratón o al enfocarla con el teclado. En pantallas táctiles sin hover, las descripciones permanecen visibles.
 - **Comportamiento responsive:** el diseño se centra en escritorio. Por debajo de 1024px, las tarjetas de Works pasan a dos columnas y el mosaico de ilustraciones pasa a una sola columna. Por debajo de 768px, el mosaico de animación, las tarjetas de proyecto y el footer se apilan en una columna, y la navegación del header se sustituye por el botón de menú.
@@ -90,50 +103,38 @@ El diseño sigue el de la PEC 3. Los cambios siguientes se hicieron para adaptar
 - **Metadatos de página:** las páginas incluyen título, meta descripción, etiquetas Open Graph y Twitter, y favicon.
 - **Room / Board:** se ha modificado la navegación respecto al diseño inicial de Figma. La experiencia ya no utiliza desplazamiento horizontal; el contenido se organiza para acceder a los distintos elementos interactivos mediante popups.
 - **Desk:** se ha replanteado la interacción respecto a la propuesta inicial. Ya no se abrirá un teléfono ni un escritorio de ordenador. En su lugar, se podrán abrir ventanas emergentes con contenido o acceder a páginas web externas, como YouTube y otros recursos.
-
+ 
 ## Interactividad con JavaScript
-
+ 
 En la PEC 5 se ha incorporado JavaScript al portfolio para añadir interacciones y animaciones que mejoran la navegación y la experiencia de usuario.
-
+ 
 ### Interacciones implementadas
-
+ 
 | Interacción | Página | Funcionamiento |
 |---|---|---|
 | Menú responsive | Páginas con navegación | El menú móvil se abre y se cierra mediante JavaScript. |
 | Galería dinámica | `work_illustration.html` | Las imágenes de las 15 ilustraciones se generan e insertan dinámicamente en el HTML mediante JavaScript. |
-| Popups interactivos | `interactive/room.html` | Los elementos del tablero permiten abrir y cerrar ventanas emergentes con información y contenido visual. |
+| Popups del tablero | `interactive/board.html` | Los elementos del tablero abren y cierran ventanas emergentes con información e imágenes. |
+| Popups del escritorio | `interactive/desk.html` | Los objetos abren ventanas emergentes que se cierran con el botón, con Escape o haciendo clic fuera. |
+| Título animado | `interactive/game_catch_fish.html` | El título se escribe letra a letra. |
 | Vídeo interactivo | `interactive/interactive.html` | La reproducción del vídeo está vinculada al desplazamiento de la página mediante JavaScript en la versión escritorio. |
-
+ 
 ### Organización del JavaScript
-
+ 
 El código se organiza en archivos externos según su funcionalidad:
-
+ 
 - `js/index.js`: controla la apertura y el cierre del menú responsive.
 - `js/illustration.js`: genera dinámicamente la galería de ilustraciones.
 - `js/board.js`: controla la apertura y el cierre de los popups del tablero.
+- `js/desk.js`: controla los popups del escritorio.
+- `js/game.js`: anima la escritura del título de la pantalla del juego.
 - `js/interactive.js`: controla la reproducción del vídeo en función del scroll.
+ 
+La librería Lenis, que gestiona el desplazamiento suave de la página interactiva, se carga desde CDN y se inicializa en `js/interactive.js`.
 
-La inicialización de Lenis se mantiene en el HTML de la página interactiva siguiendo las indicaciones del profesor. Esta librería permite gestionar el desplazamiento suave de la página.
-
-### Estado de desarrollo
-
-- **Room / Board:** `interactive/room.html`. Interacción del tablero y sus popups implementada. Pendiente de revisión.
-- **Interactive:** `interactive/interactive.html`. Vídeo vinculado al scroll implementado. Pendiente de revisión.
-- **Desk:** `interactive/desk.html`. En desarrollo. Se prevé incorporar popups y enlaces a páginas web externas.
-
-## Trabajo pendiente
-
-- Revisar y comprobar el funcionamiento de las interacciones JavaScript implementadas.
-- Completar la sección `interactive/desk.html` y sus elementos interactivos.
-- Revisar el comportamiento de las interacciones en escritorio, tablet y móvil.
-- Comprobar la accesibilidad y la navegación mediante teclado.
-- Desarrollar el minijuego "Catch the Fish" para `work_game.html`. La programación se realizará con ayuda de IA y el desarrollo visual se hará manualmente.
-- Actualizar la documentación final con las funcionalidades definitivas.
-
-El formulario de contacto de `about.html` sigue siendo únicamente visual y no envía datos.
-
+ 
 ## Estructura del proyecto
-
+ 
 ```text
 ├── index.html
 ├── about.html
@@ -146,6 +147,8 @@ El formulario de contacto de `about.html` sigue siendo únicamente visual y no e
 │   └── illus_*.html
 ├── interactive/
 │   ├── room.html
+│   ├── board.html
+│   ├── game_catch_fish.html
 │   ├── desk.html
 │   └── interactive.html
 ├── css/
@@ -154,16 +157,19 @@ El formulario de contacto de `about.html` sigue siendo únicamente visual y no e
 │   ├── index.js
 │   ├── illustration.js
 │   ├── board.js
+│   ├── desk.js
+│   ├── game.js
 │   └── interactive.js
 ├── font/
 └── media/
     ├── animation/
     ├── illustration/
+    ├── interactive/
     └── web_design/
 ```
-
+ 
 ## Convenciones de código
-
+ 
 - HTML semántico con un solo `h1` por página.
 - Nomenclatura BEM: `bloque__elemento--modificador`.
 - Todos los colores están definidos como propiedades personalizadas de CSS en `:root`.
@@ -171,25 +177,38 @@ El formulario de contacto de `about.html` sigue siendo únicamente visual y no e
 - Sin declaraciones `!important`.
 - Las galerías y las páginas de detalle de ilustraciones usan `<picture>` con fuentes AVIF, WebP y JPG cuando están disponibles.
 - JavaScript organizado en archivos externos, utilizando eventos y manipulación del DOM para implementar las interacciones.
-
+ 
 ## Tecnologías y recursos
-
+ 
 - HTML5.
 - CSS3: Flexbox, Grid, propiedades personalizadas, anidamiento nativo de CSS, media queries y transiciones.
 - JavaScript: eventos, manipulación del DOM y generación dinámica de contenido.
 - Lenis para gestionar el desplazamiento suave de la página interactiva.
 - Remix Icon.
-- Afacad Flux mediante Google Fonts.
-- LTCosmetic como archivo de fuente local.
+- Afacad Flux y LTCosmetic como fuentes locales con `@font-face`.
+- Spotify (reproductor incrustado).
 - Figma para el diseño visual.
 - Vercel para el alojamiento.
-
+ 
 ## Vista previa en local
+ 
+Abre `index.html` en un navegador para ver la web. Remix Icon, Lenis y el reproductor de Spotify se cargan desde servicios externos, por lo que se necesita conexión a internet.
+ 
+## Uso de IA
+ 
+- Disposición de las imágenes en la rejilla de `work_illustration.html` (comentado en `css/index.css`).
+- Ajustes de imágenes en tamaño y formato para respetar los límites de peso establecidos.
 
-Abre `index.html` en un navegador para ver la web. Google Fonts y Remix Icon se cargan desde servicios externos, por lo que se necesita conexión a internet.
+### Estado del proyecto
 
+El portfolio está finalizado para la entrega final. Se han implementado las interacciones JavaScript y se ha revisado su funcionamiento y adaptación responsive.
+
+El único elemento pendiente de desarrollo es el minijuego **Catch the Fish**, cuya programación se realizará con ayuda de IA y cuyo desarrollo visual se llevará a cabo manualmente.
+
+Los formularios de contacto de `about.html` y `interactive/desk.html` son únicamente visuales y no envían datos.
+ 
 ## Contacto
-
+ 
 - Email: [angelatingsintor@gmail.com](mailto:angelatingsintor@gmail.com)
 - [Instagram](https://www.instagram.com/ting24fps/)
 - [LinkedIn](https://www.linkedin.com/in/tingangela)

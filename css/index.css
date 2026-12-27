@@ -115,8 +115,8 @@
     --font-title: 400 clamp(2.5rem, 5vw, 4rem) / 1.125 "Afacad Flux", sans-serif;
     --font-subtitle: 400 clamp(1.75rem, 3vw, 2rem) / 1.25 "Afacad Flux", sans-serif;
     --font-heading: 400 clamp(1.25rem, 2.5vw, 1.5rem) / 1.333 "Afacad Flux", sans-serif;
-    --font-navegation: 400 clamp(1.125rem, 2vw, 1.25rem) / 1.4 "Afacad Flux", sans-serif;
-    --font-p: 400 clamp(1rem, 1.5vw, 1rem) / 1.5 "Afacad Flux", sans-serif;
+    --font-navigation: 400 clamp(1.125rem, 2vw, 1.25rem) / 1.4 "Afacad Flux", sans-serif;
+    --font-p: 400 1rem / 1.5 "Afacad Flux", sans-serif;
     --font-link: 400 clamp(0.8125rem, 1.3vw, 0.875rem) / 1.429 "Afacad Flux", sans-serif;
     --font-btn: 600 clamp(0.8125rem, 1.3vw, 0.875rem) / 1.429 "Afacad Flux", sans-serif;
     --font-footer: 400 0.90rem / 1.333 "Afacad Flux", sans-serif;
@@ -233,9 +233,8 @@ h3{
     font: var(--font-heading);
 }
 
-h4,
-.heading--navegation {
-    font: var(--font-navegation);
+.heading--navigation {
+    font: var(--font-navigation);
 }
 
 /* Texto, enlaces y componentes de Work */
@@ -1311,6 +1310,10 @@ textarea {
     gap: var(--size-xl);
 }
 
+.breadcrumb__list{
+    display: flex;
+}
+
 .illustrations-card__picture {
     flex: 0 1 40%;
     width: 40%;
@@ -1960,7 +1963,7 @@ font-size: var(--fs-board-title);
     margin: 0 auto;
 }
 
-.screen {
+.phone__screen {
     position: relative;
     isolation: isolate;
     overflow: hidden;
@@ -1970,7 +1973,7 @@ font-size: var(--fs-board-title);
     color: var(--color-phone-text);
 }
 
-.portrait {
+.phone__portrait {
     position: absolute;
     inset: 0 0 auto;
     height: 33.4375rem;
@@ -1985,14 +1988,14 @@ font-size: var(--fs-board-title);
 }
 
 
-.portrait {
+.phone__portrait {
     &::before{
        background: url("../media/about.jpg") center / cover no-repeat;
     filter: grayscale(100%); 
     }
 }
 
-.portrait{
+.phone__portrait{
     &::after {
     background: linear-gradient(
         to bottom,
@@ -2002,11 +2005,11 @@ font-size: var(--fs-board-title);
 }
 }
 
-.content {
+.phone__content {
     padding: 24.125rem 1.25rem 4.125rem;
 }
 
-.content h2 {
+.phone__content h2 {
     margin: 0 0 1.375rem;
    font-size: var(--fs-phone-title);
     line-height: 1.2;
@@ -2014,14 +2017,14 @@ font-size: var(--fs-board-title);
     text-align: center;
 }
 
-.socials {
+.phone__socials {
     display: flex;
     justify-content: center;
     gap: clamp(.375rem, 5.6vw, 1.375rem);
     margin: 0 0 1.9375rem;
 }
 
-.social {
+.phone__social {
     display: grid;
     justify-items: center;
     gap: .4375rem;
@@ -2032,7 +2035,7 @@ font-size: var(--fs-board-title);
     text-decoration: none;
 }
 
-.social-circle {
+.phone__social-circle{
     display: grid;
     place-items: center;
     width: 3.75rem;
@@ -2042,7 +2045,7 @@ font-size: var(--fs-board-title);
     background-color: var(--color-phone-panel);
 }
 
-.contact-card {
+.phone__contact-card{
     display: flex;
     padding: .625rem;
     border-radius: 1.4375rem;
@@ -2051,14 +2054,14 @@ font-size: var(--fs-board-title);
     text-decoration: none;
 }
 
-.email {
+.phone__email {
     display: flex;
     flex-direction: column;
     gap: .4375rem;
     margin: 0 0 1.8125rem;
 }
 
-.email span {
+.phone__email span {
     font-size: var(--fs-phone-email);
     line-height: 1rem;
 }
@@ -2086,17 +2089,17 @@ font-size: var(--fs-board-title);
         padding: .625rem;
     }
 
-    .screen {
+    .phone__screen {
         min-height: 37.5rem;
     }
 
-    .content {
+    .phone__content {
         display: flex;
         flex-direction: column;
         justify-content: end;
     }
 
-    .content h2 {
+    .phone__content h2 {
         font-size: var(--fs-phone-title-small);
     }
 
