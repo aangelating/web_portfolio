@@ -199,7 +199,7 @@ h3{
 }
 
 h4,
-.heading--navigation {
+.heading--navegation {
     font: var(--font-navegation);
 }
 
@@ -1305,6 +1305,22 @@ textarea {
     font: var(--font-link);
 }
 
+.game__title{
+    white-space: nowrap;     
+    display: flex;
+    font: var(--font-title);
+    color: var(--color-text);
+    padding: var(--size-xl);
+} 
+
+@media (max-width: 768px) {
+    .title{
+        display: flex;
+        justify-content: center;
+        padding: var(--size-xl);
+    }
+}
+
 /********** ANIMATION PROJECTS **********/
 .animation-projects__block {
     display: flex;
@@ -1450,6 +1466,10 @@ textarea {
 
 .video {
     display: block;
+}
+
+.video--oculto {
+    display: none;
 }
 
 .video__movil {
@@ -1644,11 +1664,6 @@ font: var(--font-angela-title-about);
 font-size: clamp(3rem, 12vw, 5rem);
 }
 
-.board__info{
-    display: flex;
-    flex-direction: column;
-    gap: var(--size-md);
-}
 .board__subtitle{
     font: var(--font-title);
     color: var(--color-text-accent);

@@ -51,22 +51,26 @@
         <a class="header__logo" title="Go to home" href="../index.html">Ángela Ting</a>
         <nav class="header__nav nav">
             <ul class="nav__menu">
-                <li><a class="nav__link heading-small" href="../index.html" title="Home">HOME</a></li>
-                <li><a class="nav__link heading-small" href="../about.html" title="About me">ABOUT ME</a></li>
-                <li><a class="nav__link heading-small" href="../work.html" title="Work">WORK</a></li>
+                <li><a class="nav__link heading--navegation" href="../index.html" title="Home">HOME</a></li>
+                <li><a class="nav__link heading--navegation" href="../about.html" title="About me">ABOUT ME</a></li>
+                <li><a class="nav__link heading--navegation" href="../work.html" title="Work">WORK</a></li>
                 <li class="nav__item nav__item--dropdown">
-                    <a class="nav__link heading-small" href="../interactive/interactive.html" title="Interactive work">
+                    <a class="nav__link heading--navegation" href="../interactive/interactive.html"
+                        title="Interactive work">
                         INTERACTIVE
                     </a>
                     <ul class="nav__dropdown">
                         <li>
-                            <a class="nav__dropdown-link" href="../interactive/room.html" title="Interactive room">ROOM</a>
+                            <a class="nav__dropdown-link" href="../interactive/room.html"
+                                title="Interactive room">ROOM</a>
                         </li>
                         <li>
-                            <a class="nav__dropdown-link" href="../interactive/board.html" title="Interactive board">BOARD</a>
+                            <a class="nav__dropdown-link" href="../interactive/board.html"
+                                title="Interactive board">BOARD</a>
                         </li>
                         <li>
-                            <a class="nav__dropdown-link" href="../interactive/desk.html" title="Interactive desk">DESK</a>
+                            <a class="nav__dropdown-link" href="../interactive/desk.html"
+                                title="Interactive desk">DESK</a>
                         </li>
                     </ul>
                 </li>
@@ -77,7 +81,8 @@
             <!------------------------ NAV POP UP con JavaScript ✅------------------------>
 
             <div class="nav-popup" id="nav-popup">
-                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i class="ri-close-line"></i></button>
+                <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i
+                        class="ri-close-line"></i></button>
                 <ul class="popup-menu__nav anim-appear">
                     <li><a class="popup-menu__link" href="../index.html" title="Home">HOME</a></li>
                     <li><a class="popup-menu__link" href="../about.html" title="About me">ABOUT ME</a></li>
@@ -88,13 +93,16 @@
                         </a>
                         <ul class="nav__dropdown">
                             <li>
-                                <a class="nav__dropdown-link" href="../interactive/room.html" title="Interactive room">ROOM</a>
+                                <a class="nav__dropdown-link" href="../interactive/room.html"
+                                    title="Interactive room">ROOM</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="../interactive/board.html" title="Interactive board">BOARD</a>
+                                <a class="nav__dropdown-link" href="../interactive/board.html"
+                                    title="Interactive board">BOARD</a>
                             </li>
                             <li>
-                                <a class="nav__dropdown-link" href="../interactive/desk.html" title="Interactive desk">DESK</a>
+                                <a class="nav__dropdown-link" href="../interactive/desk.html"
+                                    title="Interactive desk">DESK</a>
                             </li>
                         </ul>
                     </li>
@@ -103,31 +111,44 @@
         </nav>
     </header>
 
-    <!------------------------ INTERACTIVE -------------------->
+    <!------------------------ INTERACTIVE - uso de lenis para suavizar el scroll -------------------->
     <main>
-    <h1 class="visually-hidden">Interactive home</h1>
-        <div class="web-video">
-            <video id="video" class="video" muted playsinline preload="metadata">
-                <source src="../media/interactive/compri_b.webm" type="video/webm">
-                <source src="../media/interactive/compri_b.mp4" type="video/mp4">
-            </video>
-            <video id="video__movil" class="video__movil" muted playsinline preload="metadata">
-                <source src="../media/interactive/web_portfolio_b_suave.webm" type="video/webm">
-                <source src="../media/interactive/web_portfolio_b_suave.mp4" type="video/mp4">
-            </video>        </div>
-        <div id="transition" class="transition"></div>
-    </main>
-    <!-------------------- Uso de lenis para suavizar el scroll -------------------->
+        <section>
+            <h1 class="visually-hidden">Interactive home</h1>
+            <div class="web-video">
 
+            <!------------------------ Video activo, para que se vaya cargando el video caminando -------->
+                <video id="video_cargado" class="video" muted playsinline preload="metadata">
+                    <source src="../media/interactive/video_activo.webm" type="video/webm">
+                    <source src="../media/interactive/video_activo.mp4" type="video/mp4">
+                </video>
+                <video id="video" class="video video--oculto" muted playsinline preload="metadata">
+                    <source src="../media/interactive/video_caminando.webm" type="video/webm">
+                    <source src="../media/interactive/video_caminado.mp4" type="video/mp4">
+                </video>
+
+                <!------------------------ Video movil reproducción automatica -------->
+                <video id="video__movil" class="video__movil" muted playsinline preload="metadata">
+                    <source src="../media/interactive/video_movil.webm" type="video/webm">
+                    <source src="../media/interactive/video_movil.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div id="transition" class="transition"></div>
+        </section>
+
+    </main>
+   
     <!------------------------ FOOTER ✅ ------------------------>
     <footer class="footer section">
         <span class="footer__logo">Ángela Ting</span>
         <div class="footer__contact">
-                        <ul class="footer__social">
-                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/" title="Ángela Ting on Instagram" target="_blank"
-                        rel="noopener noreferrer">Instagram<i class="ri-arrow-right-up-line"></i></a></li>
-                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela" title="Ángela Ting on LinkedIn" target="_blank"
-                        rel="noopener noreferrer">LinkedIn<i class="ri-arrow-right-up-line"></i></a></li>
+            <ul class="footer__social">
+                <li class="footer__media"><a href="https://www.instagram.com/ting24fps/"
+                        title="Ángela Ting on Instagram" target="_blank" rel="noopener noreferrer">Instagram<i
+                            class="ri-arrow-right-up-line"></i></a></li>
+                <li class="footer__media"><a href="https://www.linkedin.com/in/tingangela"
+                        title="Ángela Ting on LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn<i
+                            class="ri-arrow-right-up-line"></i></a></li>
             </ul>
 
             <a class="footer__email" href="mailto:angelatingsintor@gmail.com"
