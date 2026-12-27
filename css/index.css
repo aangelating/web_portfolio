@@ -135,9 +135,7 @@
     --fs-popup-close: 1.5rem;
     --fs-hero-tagline-lead: 4rem;
     --fs-hero-tagline-highlight: 4rem;
-    --fs-hero-description: 1.25rem;
-    --fs-hero-title: 7rem;
-    --fs-about-title: 5rem;
+    --fs-hero-description: 1.25rem; 
     --fs-about-tagline: 3.5rem;
     --fs-about-description: 1.3rem;
     --fs-animation-title: 2.5rem;
@@ -1343,19 +1341,20 @@ textarea {
     font: var(--font-link);
 }
 
-.game__title{
-    white-space: nowrap;     
+.game__progress-title{ 
+    white-space: nowrap;   
     display: flex;
     font: var(--font-title);
     color: var(--color-text);
-    padding: var(--size-xl);
 } 
 
 @media (max-width: 768px) {
-    .title{
+    .game__progress-title{
+        white-space: nowrap;     
         display: flex;
         justify-content: center;
         padding: var(--size-xl);
+        font: var(--font-title);
     }
 }
 

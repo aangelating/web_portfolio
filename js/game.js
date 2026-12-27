@@ -1,6 +1,6 @@
 //ESCRITURA 
 
-const titulo = document.querySelector('.game__title');
+const titulo = document.querySelector('.game__progress-title');
 const texto = titulo.textContent; // guarda el texto
 titulo.textContent = '';          // lo vacía
 
