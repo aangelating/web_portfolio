@@ -1,5 +1,4 @@
-
-/* POPUPS */
+// POPUPS 
 
 const hotspots = document.querySelectorAll('[data-popup]')
 const closeButtons = document.querySelectorAll('[data-close]')
