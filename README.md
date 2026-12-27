@@ -28,7 +28,7 @@ El diseño está pensado para escritorio, con ajustes responsive para tablet y m
 | `interactive/room.html` | Escenario interactivo con enlaces a Board, Desk y la galería de ilustraciones |
 | `interactive/board.html` | Tablero con elementos que abren ventanas emergentes |
 | `interactive/desk.html` | Escritorio interactivo con popups (formulario visual, post-it, redes sociales y playlist de Spotify) y enlace a YouTube |
-| `interactive/game_catch_fish.html` | Actualmente pagina con "Work in progress..." y una imagen, minijuego de varios niveles en proceso|
+| `interactive/game_catch_fish.html` | Página de progreso del minijuego Catch the Fish, con el mensaje «Work in progress...» y una imagen. El minijuego de seis niveles está pendiente de desarrollo. |
  
 ## Mapa de páginas y navegación
  
@@ -89,8 +89,8 @@ flowchart TD
 | Detalle de ilustración | `illustrations-card` | Las 15 páginas de ilustración |
 | Breadcrumb | `breadcrumb` | Las 15 páginas de ilustración |
  
-Clases de utilidad compartidas entre páginas: `section`, `block`, `heading--title` a `heading--navigation` y `font-link`. No forman parte de ningún bloque BEM y definen el ancho del layout o la tipografía.
- 
+Clases compartidas entre páginas: `section`, `block`, `heading--title`, `heading--navigation` y `font-link`. Se reutilizan para mantener una estructura común en las distintas páginas y aplicar estilos relacionados con el layout y la tipografía.
+
 ## Cambios respecto a Figma
  
 El diseño sigue el de la PEC 3. Los cambios siguientes se hicieron para adaptarlo al navegador y a las interacciones previstas:
@@ -101,9 +101,9 @@ El diseño sigue el de la PEC 3. Los cambios siguientes se hicieron para adaptar
 - **Tipografía fluida:** los encabezados y los textos usan `clamp()` para escalar entre los tamaños de móvil y de escritorio.
 - **Páginas de ilustración:** cada ilustración tiene su propia página y su breadcrumb, lo que facilita la navegación por la galería y da a cada pieza su propia dirección y su propia vista previa al compartirla en redes.
 - **Metadatos de página:** las páginas incluyen título, meta descripción, etiquetas Open Graph y Twitter, y favicon.
-- **Room / Board:** se ha modificado la navegación respecto al diseño inicial de Figma. La experiencia ya no utiliza desplazamiento horizontal; el contenido se organiza para acceder a los distintos elementos interactivos mediante popups.
-- **Desk:** se ha replanteado la interacción respecto a la propuesta inicial. Ya no se abrirá un teléfono ni un escritorio de ordenador. En su lugar, se podrán abrir ventanas emergentes con contenido o acceder a páginas web externas, como YouTube y otros recursos.
- 
+- **Room:** se ha modificado la navegación respecto al diseño inicial de Figma. La escena permite acceder a Board, Desk y la galería de ilustraciones mediante elementos interactivos. Los enlaces conducen a `interactive/board.html`, `interactive/desk.html` y `work_illustration.html`, respectivamente.
+- **Desk:** se ha replanteado la interacción respecto a la propuesta inicial. El escritorio funciona como una escena interactiva desde la que se pueden abrir ventanas emergentes con contenido, consultar redes sociales y acceder a páginas web externas, como YouTube.
+
 ## Interactividad con JavaScript
  
 En la PEC 5 se ha incorporado JavaScript al portfolio para añadir interacciones y animaciones que mejoran la navegación y la experiencia de usuario.
@@ -197,16 +197,16 @@ Abre `index.html` en un navegador para ver la web. Remix Icon, Lenis y el reprod
 ## Uso de IA
  
 - Disposición de las imágenes en la rejilla de `work_illustration.html` (comentado en `css/index.css`).
-- Ajustes de imágenes en tamaño y formato para respetar los límites de peso establecidos.
+- Imagenes, ayuda para ajustar el tamaño y el formato de los archivos y respetar los límites de peso establecidos.
 
 ### Estado del proyecto
 
-El portfolio está finalizado para la entrega final. Se han implementado las interacciones JavaScript y se ha revisado su funcionamiento y adaptación responsive.
+El portfolio está finalizado para la entrega final. Se han implementado las interacciones JavaScript y se ha comprobado su funcionamiento y adaptación responsive.
 
 El único elemento pendiente de desarrollo es el minijuego **Catch the Fish**, cuya programación se realizará con ayuda de IA y cuyo desarrollo visual se llevará a cabo manualmente.
 
 Los formularios de contacto de `about.html` y `interactive/desk.html` son únicamente visuales y no envían datos.
- 
+
 ## Contacto
  
 - Email: [angelatingsintor@gmail.com](mailto:angelatingsintor@gmail.com)
