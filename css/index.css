@@ -130,6 +130,41 @@
     --font-work-intro: 400 clamp(1.5rem, 2.78vw, 2.5rem) / 1.2 "Afacad Flux", sans-serif;
     --font-work-card-title: 700 clamp(1.25rem, 1.95vw, 1.75rem) / 1.214 "Afacad Flux", sans-serif;
     --font-work-card-description: 400 clamp(1rem, 1.39vw, 1.25rem) / 1.5 "Afacad Flux", sans-serif;
+
+           /* Tamaños de fuente: base */
+    --fs-popup-close: 1.5rem;
+    --fs-hero-tagline-lead: 4rem;
+    --fs-hero-tagline-highlight: 4rem;
+    --fs-hero-description: 1.25rem;
+    --fs-hero-title: 7rem;
+    --fs-about-title: 5rem;
+    --fs-about-tagline: 3.5rem;
+    --fs-about-description: 1.3rem;
+    --fs-animation-title: 2.5rem;
+    --fs-board-title: clamp(3rem, 12vw, 5rem);
+    --fs-phone-title: 2.6875rem;
+    --fs-phone-social: 0.8125rem;
+    --fs-phone-email: 1.125rem;
+
+    /* Tamaños de fuente: tablet */
+    --fs-hero-title-tablet: 4rem;
+    --fs-hero-tagline-lead-tablet: 2.5rem;
+    --fs-hero-tagline-highlight-tablet: 3rem;
+    --fs-about-title-tablet: 4rem;
+    --fs-about-tagline-tablet: 3rem;
+
+    /* Tamaños de fuente: móvil */
+    --fs-hero-eyebrow-mobile: 1.5625rem;
+    --fs-hero-title-mobile: 3rem;
+    --fs-hero-description-mobile: 1rem;
+    --fs-hero-tagline-lead-mobile: 2rem;
+    --fs-hero-tagline-highlight-mobile: 2rem;
+    --fs-about-title-mobile: 3rem;
+    --fs-about-tagline-mobile: 2rem;
+
+    /* Tamaños de fuente: móvil pequeño */
+    --fs-phone-title-small: 1.4rem;
+    
 }
 
 /************************GENERAL*****************************/
@@ -369,7 +404,7 @@ textarea {
 
 .nav__open,
 .popup-menu__close {
-    font-size: 1.5rem;
+    font-size: var(--fs-popup-close);
     line-height: 1;
 }
 
@@ -476,20 +511,20 @@ textarea {
 }
 
 .hero__tagline-lead {
-    font-size: 4rem;
+    font-size: var(--fs-hero-tagline-lead);
     line-height: 1;
     color: var(--color-text-accent);
 }
 
 .hero__tagline-highlight {
-    font-size: 4rem;
+    font-size: var(--fs-hero-tagline-highlight);
     line-height: 1;
 }
 
 .hero__description {
     margin: 0;
     font: var(--font-subtitle);
-    font-size: 1.25rem;
+    font-size: var(--fs-hero-description);
     line-height: 1.2;
     text-align: center;
 }
@@ -537,15 +572,15 @@ textarea {
     }
 
     .hero__title {
-        font-size: 4rem;
+        font-size: var(--fs-hero-title-tablet);
     }
 
     .hero__tagline-lead {
-        font-size: 2.5rem;
+        font-size: var(--fs-hero-tagline-lead-tablet);
     }
 
     .hero__tagline-highlight {
-        font-size: 3rem;
+        font-size: var(--fs-hero-tagline-highlight-tablet);
     }
 }
 
@@ -569,20 +604,23 @@ textarea {
     }
 
     .hero__eyebrow {
-        font-size: 1.5625rem;
+        font-size: var(--fs-hero-eyebrow-mobile);
     }
 
     .hero__title {
-        font-size: 3rem;
+        font-size: var(--fs-hero-title-mobile);
     }
 
     .hero__description {
-        font-size: 1rem
+        font-size: var(--fs-hero-description-mobile);
     }
 
-    .hero__tagline-lead,
+    .hero__tagline-lead {
+        font-size: var(--fs-hero-tagline-lead-mobile);
+    }
+
     .hero__tagline-highlight {
-        font-size: 2rem;
+        font-size: var(--fs-hero-tagline-highlight-mobile);
     }
 }
 
@@ -697,7 +735,7 @@ textarea {
     justify-content: center;
     align-items: baseline;
     gap: var(--size-s);
-    font-size: 3.5rem;
+    font-size: var(--fs-about-tagline);
 }
 
 .about__tagline-highlight {
@@ -706,7 +744,7 @@ textarea {
 
 .about__description {
     text-align: center;
-    font-size: 1.3rem;
+    font-size: var(--fs-about-description);
 }
 
 .about__text {
@@ -774,11 +812,11 @@ textarea {
     }
 
     .about__title {
-        font-size: 4rem;
+       font-size: var(--fs-about-title-tablet);
     }
 
     .about__tagline {
-        font-size: 3rem;
+        font-size: var(--fs-about-tagline-tablet);
     }
 }
 
@@ -788,11 +826,11 @@ textarea {
     }
 
     .about__title {
-        font-size: 3rem;
+        font-size: var(--fs-about-title-mobile);
     }
 
     .about__tagline {
-        font-size: 2rem;
+        font-size: var(--fs-about-tagline-mobile);
     }
 
     .about__tools,
@@ -1349,7 +1387,7 @@ textarea {
 }
 
 .animation-projects__title {
-    font-size: 2.5rem;
+    font-size: var(--fs-animation-title);
 }
 
 /* Mosaico*/
@@ -1661,7 +1699,7 @@ textarea {
 
 .board__title{
 font: var(--font-angela-title-about);
-font-size: clamp(3rem, 12vw, 5rem);
+font-size: var(--fs-board-title);
 }
 
 .board__subtitle{
@@ -1921,7 +1959,7 @@ font-size: clamp(3rem, 12vw, 5rem);
 
 .content h2 {
     margin: 0 0 1.375rem;
-    font-size: 2.6875rem;
+   font-size: var(--fs-phone-title);
     line-height: 1.2;
     font-weight: 700;
     text-align: center;
@@ -1939,7 +1977,7 @@ font-size: clamp(3rem, 12vw, 5rem);
     justify-items: center;
     gap: .4375rem;
     width: 4.375rem;
-    font-size: .8125rem;
+    font-size: var(--fs-phone-social);
     line-height: 1rem;
     color: inherit;
     text-decoration: none;
@@ -1972,7 +2010,7 @@ font-size: clamp(3rem, 12vw, 5rem);
 }
 
 .email span {
-    font-size: 1.125rem;
+    font-size: var(--fs-phone-email);
     line-height: 1rem;
 }
 
@@ -2012,7 +2050,7 @@ font-size: clamp(3rem, 12vw, 5rem);
     }
 
     .content h2 {
-        font-size: 1.4rem;
+        font-size: var(--fs-phone-title-small);
     }
 
     .desk__sheet--phone .popup-menu__close {
