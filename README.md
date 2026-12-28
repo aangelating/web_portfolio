@@ -193,11 +193,14 @@ La librería Lenis, que gestiona el desplazamiento suave de la página interacti
 ## Vista previa en local
  
 Abre `index.html` en un navegador para ver la web. Remix Icon, Lenis y el reproductor de Spotify se cargan desde servicios externos, por lo que se necesita conexión a internet.
- 
+
 ## Uso de IA
- 
-- Disposición de las imágenes en la rejilla de `work_illustration.html` (comentado en `css/index.css`).
-- Imagenes, ayuda para ajustar el tamaño y el formato de los archivos y respetar los límites de peso establecidos.
+
+- Disposición de las imágenes en la rejilla de `work_illustration.html`: se pidió a una IA una propuesta de `grid-column` / `grid-row` para 15 tarjetas en una rejilla de 42 columnas sin huecos ni solapamientos y con paso a una columna en móvil. Está comentado en `css/index.css:1209`; las posiciones finales están ajustadas a mano.
+- Apoyo puntual para ajustar tamaños y formatos de imagen (AVIF/WebP/JPG) y respetar los límites de peso y resolución.
+- Revisión final de la entrega frente a la rúbrica del proyecto: comprobación de requisitos y detección de errores, sin generación de código.
+
+El resto del HTML, CSS, JavaScript, ilustraciones y animaciones está hecho manualmente. El minijuego **Catch the Fish** no está programado: su página es solo un aviso de «Work in progress...». No se han usado generadores de código para crear el portfolio completo.
 
 ### Estado del proyecto
 
