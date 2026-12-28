@@ -196,17 +196,26 @@ Abre `index.html` en un navegador para ver la web. Remix Icon, Lenis y el reprod
 
 ## Uso de IA
 
-- Disposición de las imágenes en la rejilla de `work_illustration.html`: se pidió a una IA una propuesta de `grid-column` / `grid-row` para 15 tarjetas en una rejilla de 42 columnas sin huecos ni solapamientos y con paso a una columna en móvil. Está comentado en `css/index.css:1209`; las posiciones finales están ajustadas a mano.
+- Disposición de las imágenes en la rejilla de `work_illustration.html`: se pidió a una IA una propuesta de `grid-column` / `grid-row` para 15 tarjetas en una rejilla de 42 columnas sin huecos ni solapamientos y con paso a una columna en móvil. Está comentado en `css/index.css:1349`; las posiciones finales están ajustadas a mano.
 - Apoyo puntual para ajustar tamaños y formatos de imagen (AVIF/WebP/JPG) y respetar los límites de peso y resolución.
+- Revisión de los valores de espaciado fuera de `:root` en `css/index.css` para sustituirlos a mano por variables CSS.
 - Revisión final de la entrega frente a la rúbrica del proyecto: comprobación de requisitos y detección de errores, sin generación de código.
 
-El resto del HTML, CSS, JavaScript, ilustraciones y animaciones está hecho manualmente. El minijuego **Catch the Fish** no está programado: su página es solo un aviso de «Work in progress...». No se han usado generadores de código para crear el portfolio completo.
+El resto del HTML, CSS, JavaScript, ilustraciones y animaciones está hecho manualmente. El minijuego **Catch the Fish** no está actualmente desarrollado: su página es solo un aviso de «Work in progress...». No se han usado generadores de código para crear el portfolio completo.
+
+### Estado del proyecto
+
+El portfolio está finalizado para la entrega final. Se han implementado las interacciones JavaScript y queda comprobado su uso en navegadores y móviles.
+
+El único elemento pendiente de desarrollo es el minijuego **Catch the Fish**, cuya programación se realizará con ayuda de IA y cuyo desarrollo visual se llevará a cabo manualmente.
+
+Los formularios de contacto de `about.html` y `interactive/desk.html` son únicamente visuales y no envían datos.
 
 ### Estado del proyecto
 
 El portfolio está finalizado para la entrega final. Se han implementado las interacciones JavaScript y se ha comprobado su funcionamiento y adaptación responsive.
 
-El único elemento pendiente de desarrollo es el minijuego **Catch the Fish**, cuya programación se realizará con ayuda de IA y cuyo desarrollo visual se llevará a cabo manualmente.
+El único elemento pendiente de desarrollo es el minijuego **Catch the Fish**, cuya programación se realizará a posterior de la entrega final y con ayuda de IA pero, cuyo desarrollo visual se llevará a cabo manualmente.
 
 Los formularios de contacto de `about.html` y `interactive/desk.html` son únicamente visuales y no envían datos.
 

@@ -108,7 +108,7 @@
      --size-s-neg: -1rem;
      /* -16px */
 
-     
+
      /* Estructura */
      --size-canvas: 90rem;
      /* 1440px */
@@ -1326,7 +1326,7 @@
 
  .illustrations-projects__card {
      display: block;
-     padding: .75rem;
+     padding: var(--size-illustration-card-padding);
  }
 
  .illustrations-projects__card img {
@@ -2142,7 +2142,7 @@
 
  .phone {
      width: min(90%, 25rem);
-     padding: .3125rem;
+     padding: var(--size-phone-padding);
      border-radius: 3.3125rem;
      background-color: var(--color-phone-bg);
      margin: 0 auto;
@@ -2189,11 +2189,11 @@
  }
 
  .phone__content {
-     padding: 24.125rem 1.25rem 4.125rem;
+     padding: var(--size-phone-content-top) var(--size-phone-content-x) var(--size-phone-content-bottom);
  }
 
  .phone__content h2 {
-     margin: 0 0 1.375rem;
+  margin: 0 0 var(--size-phone-title-gap);
      font-size: var(--fs-phone-title);
      line-height: 1.2;
      font-weight: 700;
@@ -2203,14 +2203,14 @@
  .phone__socials {
      display: flex;
      justify-content: center;
-     gap: clamp(.375rem, 5.6vw, 1.375rem);
-     margin: 0 0 1.9375rem;
+       gap: clamp(var(--size-phone-social-gap-min), 5.6vw, var(--size-phone-social-gap-max));
+   margin: 0 0 var(--size-phone-socials-gap);
  }
 
  .phone__social {
      display: grid;
      justify-items: center;
-     gap: .4375rem;
+    padding: var(--size-phone-card-padding);
      width: 4.375rem;
      font-size: var(--fs-phone-social);
      line-height: 1rem;
@@ -2238,7 +2238,7 @@
 
  .phone__contact-card {
      display: flex;
-     padding: .625rem;
+    padding: var(--size-phone-card-padding);
      border-radius: 1.4375rem;
      background-color: var(--color-phone-highlight);
      color: inherit;
@@ -2257,8 +2257,8 @@
  .phone__email {
      display: flex;
      flex-direction: column;
-     gap: .4375rem;
-     margin: 0 0 1.8125rem;
+    padding: var(--size-phone-card-padding);
+     margin: 0 0 var(--size-work-intro-gap);
  }
 
  .phone__email span {
@@ -2286,7 +2286,7 @@
      }
 
      .desk__sheet--phone {
-         padding: .625rem;
+        padding: var(--size-phone-card-padding);
      }
 
      .phone__screen {
