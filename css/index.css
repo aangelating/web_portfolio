@@ -194,8 +194,7 @@ a {
     text-decoration: none;
 }
 
-ul,
-ol {
+ul{
     list-style: none;
 }
 
@@ -227,10 +226,6 @@ h1,
 h2,
 .heading--subtitle {
     font: var(--font-subtitle);
-}
-
-h3{
-    font: var(--font-heading);
 }
 
 .heading--navigation {
@@ -276,7 +271,6 @@ label {
 
 /* Campos del formulario */
 input,
-select,
 textarea {
     box-sizing: border-box;
     width: 100%;
