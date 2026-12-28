@@ -1588,7 +1588,7 @@
  .animation-projects__card {
      min-width: 0;
      min-height: 0;
-     padding: 0.375rem;
+       padding: var(--size-animation-card-padding);
  }
 
  .animation-projects__card picture {
@@ -2193,7 +2193,7 @@
  }
 
  .phone__content h2 {
-  margin: 0 0 var(--size-phone-title-gap);
+     margin: 0 0 var(--size-phone-title-gap);
      font-size: var(--fs-phone-title);
      line-height: 1.2;
      font-weight: 700;
@@ -2203,14 +2203,14 @@
  .phone__socials {
      display: flex;
      justify-content: center;
-       gap: clamp(var(--size-phone-social-gap-min), 5.6vw, var(--size-phone-social-gap-max));
-   margin: 0 0 var(--size-phone-socials-gap);
+     gap: clamp(var(--size-phone-social-gap-min), 5.6vw, var(--size-phone-social-gap-max));
+     margin: 0 0 var(--size-phone-socials-gap);
  }
 
  .phone__social {
      display: grid;
      justify-items: center;
-    padding: var(--size-phone-card-padding);
+     gap: var(--size-phone-icon-gap);
      width: 4.375rem;
      font-size: var(--fs-phone-social);
      line-height: 1rem;
@@ -2238,7 +2238,7 @@
 
  .phone__contact-card {
      display: flex;
-    padding: var(--size-phone-card-padding);
+     padding: var(--size-phone-card-padding);
      border-radius: 1.4375rem;
      background-color: var(--color-phone-highlight);
      color: inherit;
@@ -2257,7 +2257,7 @@
  .phone__email {
      display: flex;
      flex-direction: column;
-    padding: var(--size-phone-card-padding);
+     gap: var(--size-phone-icon-gap);
      margin: 0 0 var(--size-work-intro-gap);
  }
 
@@ -2286,7 +2286,7 @@
      }
 
      .desk__sheet--phone {
-        padding: var(--size-phone-card-padding);
+         padding: var(--size-phone-card-padding);
      }
 
      .phone__screen {

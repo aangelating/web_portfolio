@@ -205,14 +205,6 @@ El resto del HTML, CSS, JavaScript, ilustraciones y animaciones está hecho manu
 
 ### Estado del proyecto
 
-El portfolio está finalizado para la entrega final. Se han implementado las interacciones JavaScript y queda comprobado su uso en navegadores y móviles.
-
-El único elemento pendiente de desarrollo es el minijuego **Catch the Fish**, cuya programación se realizará con ayuda de IA y cuyo desarrollo visual se llevará a cabo manualmente.
-
-Los formularios de contacto de `about.html` y `interactive/desk.html` son únicamente visuales y no envían datos.
-
-### Estado del proyecto
-
 El portfolio está finalizado para la entrega final. Se han implementado las interacciones JavaScript y se ha comprobado su funcionamiento y adaptación responsive.
 
 El único elemento pendiente de desarrollo es el minijuego **Catch the Fish**, cuya programación se realizará a posterior de la entrega final y con ayuda de IA pero, cuyo desarrollo visual se llevará a cabo manualmente.
