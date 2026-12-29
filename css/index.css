@@ -76,13 +76,9 @@
      --color-phone-screen: #786b52;
      --color-phone-text: #fff8e7;
      --color-phone-shadow: #201D1633;
-     /* rgba(32, 29, 22, 0.2) */
      --color-phone-border: #FFF8E74D;
-     /* rgba(255, 248, 231, 0.3) */
      --color-phone-panel: #342A16B8;
-     /* rgba(52, 42, 22, 0.72) */
-     --color-phone-highlight: #C9B78E47;
-     /* rgba(201, 183, 142, 0.28) */
+     --color-phone-highlight: #C9B78E0D;
 
      /* Espaciado */
      --size-xxs: 0.25rem;
@@ -1164,13 +1160,17 @@
      .work-cards__column li,
      .work-cards__row li {
          flex: 1;
-         min-height: 0;
      }
 
      .work-cards__column .work-card,
      .work-cards__row .work-card {
          width: 100%;
          height: 100%;
+     }
+
+     .work-card__description {
+         max-height: none;
+         opacity: 1;
      }
  }
 
@@ -1588,7 +1588,7 @@
  .animation-projects__card {
      min-width: 0;
      min-height: 0;
-       padding: var(--size-animation-card-padding);
+     padding: var(--size-animation-card-padding);
  }
 
  .animation-projects__card picture {
