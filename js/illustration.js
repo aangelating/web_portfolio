@@ -1,4 +1,5 @@
-// WORK ILLUSTRATION
+// WORK ILLUSTRATION: genera las 15 tarjetas de la galería desde un único listado,
+// cada ilustración comparte ficha con su información correspondiente.
 const illustration = [
     { image: 'media/illustration/cake', alt: 'Watercolor cake', url: 'cards_illustration/illus_cake.html'},
     { image: 'media/illustration/amsterdam_a', alt: 'Amsterdam 01 2025', url: 'cards_illustration/illus_amsterdam_a.html'},
@@ -17,8 +18,10 @@ const illustration = [
     { image: 'media/illustration/carousel', alt: 'Carousel', url: 'cards_illustration/illus_carousel.html'}
 ]
 
+// Contenedor de la rejilla donde se insertan las tarjetas de la galería.
 const illustrationContent = document.getElementById('illustrations-projects__grid')
 
+// Recorre el listado para construir una tarjeta por ilustración con AVIF, WebP y JPG.
 illustration.forEach((element) => {
     let illustrationCard = document.createElement('li')
     illustrationCard.classList.add('illustrations-projects__card')

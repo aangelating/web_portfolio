@@ -78,7 +78,7 @@
      --color-phone-shadow: #201D1633;
      --color-phone-border: #FFF8E74D;
      --color-phone-panel: #342A16B8;
-     --color-phone-highlight: #C9B78E0D;
+
 
      /* Espaciado */
      --size-xxs: 0.25rem;
@@ -769,6 +769,8 @@
      &:active {
          color: var(--color-text-accent);
      }
+
+     transition: color 0.3s ease;
  }
 
  @media (max-width: 768px) {
@@ -1738,6 +1740,7 @@
  /********************** ROOM **************************/
  .room {
      background-color: var(--color-room);
+     overflow-x: clip;
  }
 
  .room__scene {
@@ -2216,6 +2219,7 @@
      line-height: 1rem;
      color: inherit;
      text-decoration: none;
+     transition: opacity 0.3s ease;
 
      &:hover {
          opacity: 0.75;
@@ -2239,10 +2243,12 @@
  .phone__contact-card {
      display: flex;
      padding: var(--size-phone-card-padding);
+     border: .0625rem solid var(--color-phone-border);
      border-radius: 1.4375rem;
-     background-color: var(--color-phone-highlight);
+     background-color: var(--color-phone-panel);
      color: inherit;
      text-decoration: none;
+     transition: opacity 0.3s ease;
 
      &:hover {
          opacity: 0.75;
@@ -2303,9 +2309,13 @@
          font-size: var(--fs-phone-title-small);
      }
 
+     .phone__socials {
+         gap: var(--size-phone-icon-gap);
+     }
+
      .desk__sheet--phone .popup-menu__close {
          top: 1rem;
-         right: 0.5rem;
+         right: -0.5rem;
          color: var(--color-phone-text);
      }
  }

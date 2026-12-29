@@ -1,9 +1,11 @@
-// POPUPS 
+// POPUPS DEL ESCRITORIO: cada objeto abre su ventana y se cierra igual que en board.js
 
+// Botones interactivos del desk ; data-popup indica la ficha que deben abrir.
 const hotspots = document.querySelectorAll('[data-popup]')
+// Botones de cierre presentes en todas las ventanas emergentes.
 const closeButtons = document.querySelectorAll('[data-close]')
-const popups = document.querySelectorAll('.desk__popup')
 
+// Abre la ficha vinculada al botón.
 hotspots.forEach((button) => {
     button.addEventListener('click', () => {
         const popup = document.getElementById(button.dataset.popup)
@@ -14,24 +16,10 @@ hotspots.forEach((button) => {
     })
 })
 
+// Cierra la ficha.
 closeButtons.forEach((button) => {
     button.addEventListener('click', () => {
         button.closest('.desk__popup').classList.remove('active')
     })
 })
 
-popups.forEach((popup) => {
-    popup.addEventListener('click', (event) => {
-        if (event.target === popup) {
-            popup.classList.remove('active')
-        }
-    })
-})
-
-document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape') {
-        popups.forEach((popup) => {
-            popup.classList.remove('active')
-        })
-    }
-})

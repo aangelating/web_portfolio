@@ -114,8 +114,8 @@ En la PEC 5 se ha incorporado JavaScript al portfolio para añadir interacciones
 |---|---|---|
 | Menú responsive | Páginas con navegación | El menú móvil se abre y se cierra mediante JavaScript. |
 | Galería dinámica | `work_illustration.html` | Las imágenes de las 15 ilustraciones se generan e insertan dinámicamente en el HTML mediante JavaScript. |
-| Popups del tablero | `interactive/board.html` | Los elementos del tablero abren y cierran ventanas emergentes con información e imágenes. |
-| Popups del escritorio | `interactive/desk.html` | Los objetos abren ventanas emergentes que se cierran con el botón, con Escape o haciendo clic fuera. |
+| Popups del tablero | `interactive/board.html` | Los elementos del tablero abren ventanas emergentes con información e imágenes, que se cierran con el botón de cierre. |
+| Popups del escritorio | `interactive/desk.html` | Los objetos abren ventanas emergentes que se cierran con el botón de cierre. |
 | Título animado | `interactive/game_catch_fish.html` | El título se escribe letra a letra. |
 | Vídeo interactivo | `interactive/interactive.html` | La reproducción del vídeo está vinculada al desplazamiento de la página mediante JavaScript en la versión escritorio. |
  

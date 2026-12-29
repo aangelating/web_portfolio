@@ -1,20 +1,26 @@
 <!DOCTYPE html>
+<!-- ESTRUCTURA GENERAL: ficha de detalle de la ilustración "Tulips", plantilla
+     que se repite en las 15 páginas de cards_illustration/. Consta de cabecera
+     con navegación y menú móvil, breadcrumb, tarjeta de la obra y footer. -->
 <html lang="en">
 
 <head>
+    <!-- Metadatos de la página, estilos compartidos y carga diferida del menú móvil. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ángela Ting — Illustration - Tulips</title>
 
+    <!-- Anticipa la conexión con el CDN para reducir la espera al cargar los iconos. -->
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
     <link rel="stylesheet" href="../css/index.css">
     <link rel="icon" href="../media/angela_favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
+    <!-- defer carga el script al terminar el HTML, sin bloquear el renderizado. -->
     <script defer src="../js/index.js"></script>
 
     <meta name="description" content="Tulips, an illustration by Ángela Ting from 2026.">
 
-    <!-- Open Graph / Facebook -->
+     <!-- Open Graph / Facebook: controla la vista previa al compartir el enlace. -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://angelatingportfolio.vercel.app/cards_illustration/illus_tulips.html">
     <meta property="og:title" content="Ángela Ting — Tulips">
@@ -22,7 +28,7 @@
     <meta property="og:image" content="https://angelatingportfolio.vercel.app/media/illustration/tulips.jpg">
     <meta property="og:image:alt" content="Tulips">
 
-    <!-- X (Twitter) -->
+     <!-- X (Twitter): tarjeta ampliada con la imagen de la ilustración. -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://angelatingportfolio.vercel.app/cards_illustration/illus_tulips.html">
     <meta name="twitter:title" content="Ángela Ting — Tulips">
@@ -48,6 +54,8 @@
                         title="Interactive work">
                         INTERACTIVE
                     </a>
+                    <!-- Submenú desplegable de la parte interactiva: se muestra al pasar el ratón o al
+                         enfocarlo con el teclado, sin needing JavaScript. -->
                     <ul class="nav__dropdown">
                         <li>
                             <a class="nav__dropdown-link" href="../interactive/room.html"
@@ -68,7 +76,6 @@
                     class="ri-menu-line"></i></button>
 
             <!------------------------ NAV POP UP con JavaScript  ------------------------>
-
             <div class="nav-popup" id="nav-popup">
                 <button id="close-menu" class="popup-menu__close" type="button" title="Close menu"><i
                         class="ri-close-line"></i></button>
@@ -101,7 +108,7 @@
     </header>
     <main>
 
-        <!------------------------ ILLUSTRATIONS NAV ------------------------>
+        <!------------------------ ILLUSTRATIONS NAV - INICIO BREADCRUMB:------------------------>
         <nav class="breadcrumb section">
             <ul class="breadcrumb__list block">
                     <li><a class="breadcrumb__link" title="Back to works" href="../work.html">Works</a></li>
