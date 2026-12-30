@@ -96,7 +96,7 @@ Clases compartidas entre páginas: `section`, `block`, `heading--title`, `headin
 El diseño sigue el de la PEC 3. Los cambios siguientes se hicieron para adaptarlo al navegador y a las interacciones previstas:
  
 - **Menú móvil:** el diseño de Figma muestra el menú, pero no cómo se abre. Se ha implementado un menú popup a pantalla completa que se abre y se cierra mediante JavaScript.
-- **Tarjetas de Works:** la descripción de cada tarjeta aparece al pasar el ratón o al enfocarla con el teclado. En pantallas táctiles sin hover, las descripciones permanecen visibles.
+- **Tarjetas de Works:** la descripción de cada tarjeta aparece al pasar el ratón o al enfocarla con el teclado. Por debajo de 1024px, las descripciones permanecen visibles en tablet y móvil.
 - **Comportamiento responsive:** el diseño se centra en escritorio. Por debajo de 1024px, las tarjetas de Works pasan a dos columnas y el mosaico de ilustraciones pasa a una sola columna. Por debajo de 768px, el mosaico de animación, las tarjetas de proyecto y el footer se apilan en una columna, y la navegación del header se sustituye por el botón de menú.
 - **Tipografía fluida:** los encabezados y los textos usan `clamp()` para escalar entre los tamaños de móvil y de escritorio.
 - **Páginas de ilustración:** cada ilustración tiene su propia página y su breadcrumb, lo que facilita la navegación por la galería y da a cada pieza su propia dirección y su propia vista previa al compartirla en redes.
@@ -137,6 +137,7 @@ La librería Lenis, que gestiona el desplazamiento suave de la página interacti
  
 ```text
 ├── index.html
+├── README.md
 ├── about.html
 ├── work.html
 ├── work_web.html
@@ -173,7 +174,7 @@ La librería Lenis, que gestiona el desplazamiento suave de la página interacti
 - HTML semántico con un solo `h1` por página.
 - Nomenclatura BEM: `bloque__elemento--modificador`.
 - Todos los colores están definidos como propiedades personalizadas de CSS en `:root`.
-- Las medidas usan `rem`, `em`, `vh`, `vw` o porcentajes; `px` se usa solo en los breakpoints de las media queries.
+- Las medidas usan `rem`, `em`, `vh`, `svh`, `vw` o porcentajes; `px` se usa solo en los breakpoints de las media queries.
 - Sin declaraciones `!important`.
 - Las galerías y las páginas de detalle de ilustraciones usan `<picture>` con fuentes AVIF, WebP y JPG cuando están disponibles.
 - JavaScript organizado en archivos externos, utilizando eventos y manipulación del DOM para implementar las interacciones.
@@ -183,10 +184,10 @@ La librería Lenis, que gestiona el desplazamiento suave de la página interacti
 - HTML5.
 - CSS3: Flexbox, Grid, propiedades personalizadas, anidamiento nativo de CSS, media queries y transiciones.
 - JavaScript: eventos, manipulación del DOM y generación dinámica de contenido.
-- Lenis para gestionar el desplazamiento suave de la página interactiva.
-- Remix Icon.
-- Afacad Flux y LTCosmetic como fuentes locales con `@font-face`.
-- Spotify (reproductor incrustado).
+- Lenis 1.3.31 para gestionar el desplazamiento suave de la página interactiva: `https://unpkg.com/lenis@1.3.31/dist/lenis.css` y `https://unpkg.com/lenis@1.3.31/dist/lenis.min.js` (`interactive/interactive.html:15,17`).
+- Remix Icon 4.9.1 para los iconos: `https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css` (los 27 HTML).
+- Afacad Flux y LTCosmetic como fuentes locales con `@font-face` (`css/index.css:23-51`).
+- Spotify (reproductor incrustado en `interactive/desk.html`): `https://open.spotify.com/embed/playlist/1nHIgqdNi9i9IBv7du0iAn?utm_source=generator&si=1a88c29e61864b5b`.
 - Figma para el diseño visual.
 - Vercel para el alojamiento.
  
@@ -196,10 +197,17 @@ Abre `index.html` en un navegador para ver la web. Remix Icon, Lenis y el reprod
 
 ## Uso de IA
 
-- Disposición de las imágenes en la rejilla de `work_illustration.html`: se pidió a una IA una propuesta de `grid-column` / `grid-row` para 15 tarjetas en una rejilla de 42 columnas sin huecos ni solapamientos y con paso a una columna en móvil. Está comentado en `css/index.css:1349`; las posiciones finales están ajustadas a mano.
-- Apoyo puntual para ajustar tamaños y formatos de imagen (AVIF/WebP/JPG) y respetar los límites de peso y resolución.
-- Revisión de los valores de espaciado fuera de `:root` en `css/index.css` para sustituirlos a mano por variables CSS.
-- Revisión final de la entrega frente a la rúbrica del proyecto: comprobación de requisitos y detección de errores, sin generación de código.
+- Disposición de las imágenes en la rejilla de `work_illustration.html`: se pidió a una IA una propuesta de `grid-column` / `grid-row` para 15 tarjetas en una rejilla de 42 columnas sin huecos ni solapamientos y con paso a una columna en móvil. Está comentado en `css/index.css:1351`; las posiciones finales están ajustadas a mano.
+- Apoyo puntual para revisar la carpeta `media/`, ajustar tamaños y formatos de imagen (AVIF/WebP/JPG) y respetar los límites de peso y resolución.
+- Revisión de los valores de espaciado fuera de `:root` en `css/index.css` para marcar los que podían convertirse en variables y sustituirlos a mano.
+- Diagnóstico y ajuste del vídeo de la experiencia interactiva (`interactive/interactive.html`, `js/interactive.js`) para mejorar su fluidez y reducir su peso sin perder calidad.
+
+Prompts utilizados (reconstruidos de forma aproximada, no son el texto literal guardado; también están recogidos en la memoria PDF):
+
+- «Con el diseño de Figma de la captura, quiero que me dispongas las imágenes en aproximación para mantener su posición y sea fiel al diseño.»
+- «Analiza la carpeta media y dime qué archivos no cumplen en tamaño y proporciones con la rúbrica. Luego haz los ajustes para que cumplan y no pierdan calidad.»
+- «Analiza el vídeo, por qué no funciona correctamente. No mantiene la fluidez al comprimirse y quiero que no pese tanto ni pierda calidad.»
+- «Analiza el CSS únicamente sin cambiarme nada del diseño, solo quiero que lo que marques lo que no está dentro del :root y sea variable, lo añadiré yo luego a mano.»
 
 El resto del HTML, CSS, JavaScript, ilustraciones y animaciones está hecho manualmente. El minijuego **Catch the Fish** no está actualmente desarrollado: su página es solo un aviso de «Work in progress...». No se han usado generadores de código para crear el portfolio completo.
 
